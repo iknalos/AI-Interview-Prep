@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-27",
- "generatedAt": "2026-11-27T16:48:02+00:00",
- "sourceCount": 9,
+ "generated": "2026-11-28",
+ "generatedAt": "2026-11-28T15:39:55+00:00",
+ "sourceCount": 10,
  "items": [
   {
    "id": "3c6728c1bfd19879",
@@ -27,6 +27,17 @@
     "research",
     "llm",
     "reasoning"
+   ]
+  },
+  {
+   "id": "dd94f7af62fb3fa3",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "published": "2026-11-24",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -77,14 +88,15 @@
    ]
   },
   {
-   "id": "fd5b6cb638c7b8d7",
-   "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-   "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
+   "id": "a9416658da2d0a3e",
+   "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+   "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
-   "published": "2026-11-27",
+   "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+   "published": "2026-11-28",
    "tags": [
-    "industry"
+    "industry",
+    "llm"
    ]
   },
   {
@@ -132,6 +144,18 @@
    "tags": [
     "research",
     "llm"
+   ]
+  },
+  {
+   "id": "9dddeb89e408dae0",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "published": "2026-11-23",
+   "tags": [
+    "labs",
+    "agents"
    ]
   },
   {
@@ -183,16 +207,14 @@
    ]
   },
   {
-   "id": "aa54bd3bfedd93dd",
-   "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-   "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache appeared...",
+   "id": "fd5b6cb638c7b8d7",
+   "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
+   "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+   "url": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
    "published": "2026-11-27",
    "tags": [
-    "industry",
-    "llm",
-    "serving"
+    "industry"
    ]
   },
   {
@@ -245,6 +267,17 @@
    ]
   },
   {
+   "id": "0c3c8b23c6caec3f",
+   "title": "Introducing Gemini 4 Neon",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "published": "2026-11-18",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
    "id": "d3aa48daa62df585",
    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
    "summary": "",
@@ -294,16 +327,16 @@
    ]
   },
   {
-   "id": "5b8e45afc5e1044c",
-   "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-   "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
+   "id": "aa54bd3bfedd93dd",
+   "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+   "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache appeared...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-   "published": "2026-11-26",
+   "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+   "published": "2026-11-27",
    "tags": [
     "industry",
-    "evaluation",
-    "reasoning"
+    "llm",
+    "serving"
    ]
   },
   {
@@ -352,6 +385,17 @@
    "published": "2026-11-19",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "652211f5c064d475",
+   "title": "Genie 4 is now available",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "published": "2026-11-18",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -407,14 +451,16 @@
    ]
   },
   {
-   "id": "a20caa5f2b42fa7f",
-   "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
-   "summary": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified. The post ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework appeared...",
+   "id": "5b8e45afc5e1044c",
+   "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
+   "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
-   "published": "2026-11-25",
+   "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
+   "published": "2026-11-26",
    "tags": [
-    "industry"
+    "industry",
+    "evaluation",
+    "reasoning"
    ]
   },
   {
@@ -465,6 +511,17 @@
    ]
   },
   {
+   "id": "4bad5afe01a19f79",
+   "title": "Introducing Gemini 4 Hydrogen",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "published": "2026-11-12",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
    "id": "37b5c9ba93266751",
    "title": "Where scientists draw the line on AI agents",
    "summary": "",
@@ -510,17 +567,14 @@
    ]
   },
   {
-   "id": "8976cfccd2b7eeec",
-   "title": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
-   "summary": "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker. The post Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking appeared first...",
+   "id": "a20caa5f2b42fa7f",
+   "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
+   "summary": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified. The post ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework appeared...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
-   "published": "2026-11-24",
+   "url": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
+   "published": "2026-11-25",
    "tags": [
-    "industry",
-    "rag",
-    "llm",
-    "fine-tuning"
+    "industry"
    ]
   },
   {
@@ -567,6 +621,17 @@
    "published": "2026-11-11",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "5b916f1bea878c9c",
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "published": "2026-11-11",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -617,15 +682,17 @@
    ]
   },
   {
-   "id": "b013f0fbfb8e21b8",
-   "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
-   "summary": "OpenAI and Cisco released Shirudo, a pre-release, BSD-licensed eBPF runtime for Linux. AI agents write signed \"shields\" that block exploit paths on running systems while teams test and roll out real patches. The post OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime...",
+   "id": "8976cfccd2b7eeec",
+   "title": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
+   "summary": "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker. The post Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking appeared first...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
+   "url": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
    "published": "2026-11-24",
    "tags": [
     "industry",
-    "agents"
+    "rag",
+    "llm",
+    "fine-tuning"
    ]
   },
   {
@@ -650,76 +717,6 @@
    "published": "2026-11-25",
    "tags": [
     "paper"
-   ]
-  },
-  {
-   "id": "f8a4e02f42124693",
-   "title": "Connected intelligence for in-house legal",
-   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "published": "2026-11-23",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "5f5a5a012b729bd1",
-   "title": "Exploring the world's languages with Language Explorer",
-   "summary": "Natural Language Processing",
-   "source": "Google Research",
-   "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-   "published": "2026-11-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "d8d6777ecf090783",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "published": "2026-11-25",
-   "tags": [
-    "open-source",
-    "serving"
-   ]
-  },
-  {
-   "id": "988e365297de4536",
-   "title": "Gradient-based Planning for World Models at Longer Horizons",
-   "summary": ".grasp-results-table table { font-size: 0.875rem; line-height: 1.35; width: 100%; } .grasp-results-table th, .grasp-results-table td { padding: 0.35rem 0.5rem; } /* Consistent whitespace between major sections (this post is long and hr-heavy) */ article.post-content h2 { margin-top: 2.75rem; margin-bottom: 0.75rem; } article.post-content...",
-   "source": "BAIR",
-   "url": "http://bair.berkeley.edu/blog/2026/04/20/grasp/",
-   "published": "2026-04-20",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "4665289b81f88c7a",
-   "title": "AI helps researchers investigate how thousands of medical studies share code",
-   "summary": "An MIT and Dana-Farber Institute-led team used large language models to examine nearly 4,000 studies and hundreds of code repositories, revealing gaps in the information needed to scrutinize and reuse published research.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
-   "published": "2026-11-19",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "28c7ee44d88bdbf2",
-   "title": "Controlling Reasoning Effort in LLMs",
-   "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
-   "published": "2026-07-18",
-   "tags": [
-    "newsletter",
-    "llm",
-    "reasoning"
    ]
   }
  ]
