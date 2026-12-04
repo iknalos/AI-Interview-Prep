@@ -1,49 +1,39 @@
 {
- "generated": "2026-12-03",
- "generatedAt": "2026-12-03T07:45:58+00:00",
- "sourceCount": 11,
+ "generated": "2026-12-04",
+ "generatedAt": "2026-12-04T15:00:57+00:00",
+ "sourceCount": 9,
  "items": [
   {
-   "id": "f2921a4160401be4",
-   "title": "The demand for frontier intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "id": "ec02305e0a9f653f",
+   "title": "How we measure alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "published": "2026-12-02",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "published": "2026-12-03",
    "tags": [
     "labs",
-    "reasoning"
+    "fine-tuning",
+    "evaluation"
    ]
   },
   {
-   "id": "ea67f2ffed49b156",
-   "title": "Bringing climate risk into focus with GenFocal",
-   "summary": "Climate & Sustainability",
+   "id": "eb8cf1f971d13e98",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "summary": "Generative AI",
    "source": "Google Research",
-   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-   "published": "2026-11-30",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "published": "2026-12-03",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "5568840391b08b4b",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "published": "2026-12-01",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "89c5d2b005a4a44c",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "id": "dbb2285f26a4166a",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "published": "2026-12-03",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04",
    "tags": [
     "open-source"
    ]
@@ -62,25 +52,14 @@
    ]
   },
   {
-   "id": "78add1e324d46d15",
-   "title": "Children, AI, and chatbots",
-   "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+   "id": "16b402df928cfce8",
+   "title": "Could AI be used to predict pregnancy complications?",
+   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-   "published": "2026-12-01",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "published": "2026-12-03",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "5cc76b6f6547d2f5",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "summary": "What else reaches back in time besides AI?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "published": "2026-11-30",
-   "tags": [
-    "newsletter"
    ]
   },
   {
@@ -97,48 +76,158 @@
    ]
   },
   {
-   "id": "70661a92592e6e68",
-   "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-   "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on MarkTechPost .",
+   "id": "29c0bcb090907fa3",
+   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+   "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
-   "published": "2026-12-03",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "published": "2026-12-04",
    "tags": [
     "industry",
-    "agents"
-   ]
-  },
-  {
-   "id": "d0e85b3e45dafa0d",
-   "title": "Grounded Policy Learning for Computer Use Agents",
-   "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.04357v1",
-   "published": "2026-12-02",
-   "tags": [
-    "paper",
     "llm",
-    "agents"
+    "evaluation"
    ]
   },
   {
-   "id": "fdd3b361c716660d",
-   "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-   "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.04361v1",
-   "published": "2026-12-02",
+   "id": "18dbbdeba4e6f5cb",
+   "title": "Linear? Representation? Hypothesis?",
+   "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.06321v1",
+   "published": "2026-12-03",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "94e1925493f4c6d4",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "id": "731899355809f37a",
+   "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+   "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.06311v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "fine-tuning",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "cf4c73d79350a6db",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "published": "2026-12-02",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published": "2026-12-03",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "ea67f2ffed49b156",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "published": "2026-11-30",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "c794660dc50f3523",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "published": "2026-12-03",
+   "tags": [
+    "open-source",
+    "llm",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "5d9edf20f6313367",
+   "title": "BAIR at CoRL 2026",
+   "summary": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with...",
+   "source": "BAIR",
+   "url": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+   "published": "2026-11-09",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "cf55e81e5da8aece",
+   "title": "Seeing the future with enterprise AI",
+   "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "published": "2026-12-03",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "d1a3b4fa5d93fb49",
+   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+   "published": "2026-10-24",
+   "tags": [
+    "newsletter",
+    "fine-tuning",
+    "evaluation",
+    "serving"
+   ]
+  },
+  {
+   "id": "499e7c15b6e1998e",
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+   "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "published": "2026-12-04",
+   "tags": [
+    "industry",
+    "llm",
+    "agents"
+   ]
+  },
+  {
+   "id": "d841d0fc12a0db9b",
+   "title": "Learning to Learn Experiential Knowledge",
+   "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.06319v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "llm"
+   ]
+  },
+  {
+   "id": "4bdec284b9748d01",
+   "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+   "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.06308v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "llm",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "66a22631f3539625",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "published": "2026-12-03",
    "tags": [
     "labs"
    ]
@@ -157,155 +246,12 @@
    ]
   },
   {
-   "id": "64c64f6e043c2a3e",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "published": "2026-12-01",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "622a06fa28d80911",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "id": "89c5d2b005a4a44c",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "published": "2026-12-02",
-   "tags": [
-    "open-source",
-    "agents"
-   ]
-  },
-  {
-   "id": "5d9edf20f6313367",
-   "title": "BAIR at CoRL 2026",
-   "summary": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with...",
-   "source": "BAIR",
-   "url": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
-   "published": "2026-11-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "6c68edb83f2ac10f",
-   "title": "A new form of memory helps robots learn complex skills",
-   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-   "published": "2026-12-01",
-   "tags": [
-    "research",
-    "llm",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "3120537bb3c8bcd5",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "summary": "Could the scientific method be emergent?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "published": "2026-11-23",
-   "tags": [
-    "newsletter",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "d1a3b4fa5d93fb49",
-   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
-   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-   "published": "2026-10-24",
-   "tags": [
-    "newsletter",
-    "fine-tuning",
-    "evaluation",
-    "serving"
-   ]
-  },
-  {
-   "id": "345d785fbcc422c4",
-   "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
-   "summary": "The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B. The post The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving...",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
-   "published": "2026-12-02",
-   "tags": [
-    "industry",
-    "serving"
-   ]
-  },
-  {
-   "id": "5026fb88a7b40742",
-   "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-   "summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.04322v1",
-   "published": "2026-12-02",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "d9bb341accdba03e",
-   "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-   "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.04353v1",
-   "published": "2026-12-02",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "a7ba952ed867e5a7",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "published": "2026-12-02",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "bcf32450cab1acca",
-   "title": "Supercharging transformer residual connections",
-   "summary": "Algorithms & Theory",
-   "source": "Google Research",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "published": "2026-11-23",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "dd94f7af62fb3fa3",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "published": "2026-11-24",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "1892b127ca8ef8d1",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "published": "2026-12-02",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "published": "2026-12-03",
    "tags": [
     "open-source"
    ]
@@ -322,25 +268,14 @@
    ]
   },
   {
-   "id": "2c22c277e8043683",
-   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-   "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+   "id": "78add1e324d46d15",
+   "title": "Children, AI, and chatbots",
+   "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-   "published": "2026-11-30",
+   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+   "published": "2026-12-01",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "862f2dd49595bba2",
-   "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-   "summary": "Plus: CucumberVision!",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-   "published": "2026-11-16",
-   "tags": [
-    "newsletter"
    ]
   },
   {
@@ -356,47 +291,159 @@
    ]
   },
   {
-   "id": "6391efac9d625d28",
-   "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-   "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy It Most AWS bills are not driven by...",
+   "id": "32e73a9ebefebdbe",
+   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+   "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
-   "published": "2026-12-02",
+   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "published": "2026-12-04",
    "tags": [
     "industry",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "643d95c9e03d4677",
-   "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
-   "summary": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.04321v1",
-   "published": "2026-12-02",
-   "tags": [
-    "paper",
     "llm",
+    "evaluation",
     "serving"
    ]
   },
   {
-   "id": "e303f85067597d01",
-   "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-   "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning...",
+   "id": "6a56871471e17918",
+   "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+   "summary": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.06258v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "llm",
+    "evaluation",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "ee2adf767537185b",
+   "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+   "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.04348v1",
-   "published": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.06309v1",
+   "published": "2026-12-03",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "97eeb16efc6f3bb5",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "id": "f2921a4160401be4",
+   "title": "The demand for frontier intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published": "2026-12-02",
+   "tags": [
+    "labs",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "bcf32450cab1acca",
+   "title": "Supercharging transformer residual connections",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "published": "2026-11-23",
+   "tags": [
+    "research",
+    "llm"
+   ]
+  },
+  {
+   "id": "1892b127ca8ef8d1",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "published": "2026-12-02",
+   "tags": [
+    "open-source"
+   ]
+  },
+  {
+   "id": "0e3fc748cb483986",
+   "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+   "summary": ".abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img { width...",
+   "source": "BAIR",
+   "url": "http://bair.berkeley.edu/blog/2026/07/26/abbel/",
+   "published": "2026-07-26",
+   "tags": [
+    "research",
+    "llm"
+   ]
+  },
+  {
+   "id": "6c68edb83f2ac10f",
+   "title": "A new form of memory helps robots learn complex skills",
+   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "published": "2026-12-01",
+   "tags": [
+    "research",
+    "llm",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "44084287147f6737",
+   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
+   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+   "published": "2026-09-09",
+   "tags": [
+    "newsletter",
+    "llm",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "2d8d1972c991eeef",
+   "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+   "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+   "published": "2026-12-03",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "id": "394da166733e6530",
+   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+   "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.06254v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "fine-tuning",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "beb4b64c295e5854",
+   "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+   "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.06305v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "serving"
+   ]
+  },
+  {
+   "id": "94e1925493f4c6d4",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
    "published": "2026-12-02",
    "tags": [
     "labs"
@@ -414,18 +461,6 @@
    ]
   },
   {
-   "id": "9dddeb89e408dae0",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "published": "2026-11-23",
-   "tags": [
-    "labs",
-    "agents"
-   ]
-  },
-  {
    "id": "d477ee79a8a9d96e",
    "title": "Voice Code Bench joins the Open ASR Leaderboard",
    "summary": "",
@@ -435,137 +470,6 @@
    "tags": [
     "open-source",
     "evaluation"
-   ]
-  },
-  {
-   "id": "0e3fc748cb483986",
-   "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
-   "summary": ".abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img { width...",
-   "source": "BAIR",
-   "url": "http://bair.berkeley.edu/blog/2026/07/26/abbel/",
-   "published": "2026-07-26",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "02182dc8d46c5a89",
-   "title": "A new model helps AI and humans team up effectively",
-   "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-   "published": "2026-11-30",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "eed50b97e7877e59",
-   "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-   "summary": "When do you think we'll have robots on the moon?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-   "published": "2026-11-09",
-   "tags": [
-    "newsletter"
-   ]
-  },
-  {
-   "id": "44084287147f6737",
-   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-   "published": "2026-09-09",
-   "tags": [
-    "newsletter",
-    "llm",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "c48c4db53a54946e",
-   "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-   "summary": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existing business agent systems. You can...",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
-   "published": "2026-12-02",
-   "tags": [
-    "industry",
-    "agents",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "7e4eeebd48e9d9b4",
-   "title": "Generative Curriculum Learning",
-   "summary": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by implementing representative curriculum methods to confirm the...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.04319v1",
-   "published": "2026-12-02",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "45667bf43c5fbafa",
-   "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-   "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.04338v1",
-   "published": "2026-12-02",
-   "tags": [
-    "paper",
-    "llm",
-    "reasoning",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "257bab04e1f6a924",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "published": "2026-12-02",
-   "tags": [
-    "labs",
-    "safety"
-   ]
-  },
-  {
-   "id": "a3b183c1cf424baf",
-   "title": "A game you cannot win unless you have a quantum computer",
-   "summary": "Quantum",
-   "source": "Google Research",
-   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
-   "published": "2026-11-19",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "0c3c8b23c6caec3f",
-   "title": "Introducing Gemini 4 Neon",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "published": "2026-11-18",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "9481c9bad7bc5229",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "published": "2026-12-01",
-   "tags": [
-    "open-source"
    ]
   },
   {
@@ -583,28 +487,14 @@
    ]
   },
   {
-   "id": "58c64dd3bfb5f2ac",
-   "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-   "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
+   "id": "2c22c277e8043683",
+   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+   "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-   "published": "2026-11-24",
+   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "published": "2026-11-30",
    "tags": [
-    "research",
-    "agents"
-   ]
-  },
-  {
-   "id": "9091e4453210d34c",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "summary": "What do LLMs think about vision models?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "published": "2026-11-02",
-   "tags": [
-    "newsletter",
-    "llm",
-    "serving"
+    "research"
    ]
   },
   {
@@ -619,53 +509,153 @@
    ]
   },
   {
-   "id": "d292556e56c2bdac",
-   "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-   "summary": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100. The post Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang appeared...",
+   "id": "df80ee5f66a27d6b",
+   "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+   "summary": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data. The post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
-   "published": "2026-12-02",
+   "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+   "published": "2026-12-03",
    "tags": [
-    "industry",
-    "llm",
-    "multimodal"
+    "industry"
    ]
   },
   {
-   "id": "9e7521d665ea5547",
-   "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-   "summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack...",
+   "id": "5b4a9f01ae1060ee",
+   "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+   "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.04309v1",
-   "published": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.06243v1",
+   "published": "2026-12-03",
    "tags": [
     "paper",
     "llm",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "ef30ba1bfc2268f7",
+   "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+   "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.06303v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "serving"
+   ]
+  },
+  {
+   "id": "a7ba952ed867e5a7",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "published": "2026-12-02",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "a3b183c1cf424baf",
+   "title": "A game you cannot win unless you have a quantum computer",
+   "summary": "Quantum",
+   "source": "Google Research",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "published": "2026-11-19",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "9481c9bad7bc5229",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "published": "2026-12-01",
+   "tags": [
+    "open-source"
+   ]
+  },
+  {
+   "id": "3f6c58621a366d1b",
+   "title": "2026 BAIR Graduate Showcase",
+   "summary": "Congratulations to the Berkeley Artificial Intelligence Research (BAIR) Lab class of 2026! This year, BAIR celebrates another remarkable group of Ph.D. graduates whose curiosity, creativity, and perseverance have pushed the frontiers of artificial intelligence and machine learning. Their work spans the breadth of modern AI — robotics and...",
+   "source": "BAIR",
+   "url": "http://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+   "published": "2026-07-01",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "02182dc8d46c5a89",
+   "title": "A new model helps AI and humans team up effectively",
+   "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "published": "2026-11-30",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "53ddef6230f10e58",
+   "title": "Building an AI Text Detector From Scratch",
+   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
+   "published": "2026-08-15",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
+   "id": "70661a92592e6e68",
+   "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+   "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+   "published": "2026-12-03",
+   "tags": [
+    "industry",
     "agents"
    ]
   },
   {
-   "id": "da88ea6d4645e7a4",
-   "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-   "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.04323v1",
-   "published": "2026-12-02",
+   "id": "a9d8b0dc3c6a735a",
+   "title": "Path Grammars: Separating Surface Order from Structure in Incremental Syntax",
+   "summary": "Human sentence processing is incremental, but phrase-structure grammars are usually given a semantics in which the order of rule applications plays no role. In this paper we introduce Path Grammars, a family of rewriting systems in which derivations follow a stack-controlled path traversing a phrase-structure tree from left to right. At...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.06231v1",
+   "published": "2026-12-03",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "f9f78bf750281d1a",
-   "title": "Momentic builds software tests that adapt as products change",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "id": "e7df769cd42662e0",
+   "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+   "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.06302v1",
+   "published": "2026-12-03",
+   "tags": [
+    "paper",
+    "fine-tuning",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "97eeb16efc6f3bb5",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/momentic",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "published": "2026-12-02",
    "tags": [
-    "labs",
-    "llm",
-    "agents"
+    "labs"
    ]
   },
   {
@@ -680,17 +670,6 @@
    ]
   },
   {
-   "id": "10efd2d033faf6b0",
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "published": "2026-11-18",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "e093bb0035b60f22",
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "summary": "",
@@ -702,14 +681,41 @@
    ]
   },
   {
-   "id": "3f6c58621a366d1b",
-   "title": "2026 BAIR Graduate Showcase",
-   "summary": "Congratulations to the Berkeley Artificial Intelligence Research (BAIR) Lab class of 2026! This year, BAIR celebrates another remarkable group of Ph.D. graduates whose curiosity, creativity, and perseverance have pushed the frontiers of artificial intelligence and machine learning. Their work spans the breadth of modern AI — robotics and...",
+   "id": "b63023bfb9fc2173",
+   "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+   "summary": ".apr-fig { text-align: center; margin: 1.35em 0; line-height: 1.4; } .apr-fig--wide img { display: inline-block; width: 100%; max-width: 100%; height: auto; vertical-align: middle; } .apr-fig--wide-0-8 { max-width: 80%; margin-left: auto; margin-right: auto; } .apr-fig--tall img { display: inline-block; max-height: 300px; width: auto...",
    "source": "BAIR",
-   "url": "http://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
-   "published": "2026-07-01",
+   "url": "http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+   "published": "2026-05-08",
    "tags": [
-    "research"
+    "research",
+    "serving",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "58c64dd3bfb5f2ac",
+   "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+   "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+   "published": "2026-11-24",
+   "tags": [
+    "research",
+    "agents"
+   ]
+  },
+  {
+   "id": "28c7ee44d88bdbf2",
+   "title": "Controlling Reasoning Effort in LLMs",
+   "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+   "published": "2026-07-18",
+   "tags": [
+    "newsletter",
+    "llm",
+    "reasoning"
    ]
   }
  ]
