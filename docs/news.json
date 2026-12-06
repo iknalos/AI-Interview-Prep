@@ -1,18 +1,17 @@
 {
- "generated": "2026-12-05",
- "generatedAt": "2026-12-05T15:45:33+00:00",
- "sourceCount": 10,
+ "generated": "2026-12-06",
+ "generatedAt": "2026-12-06T15:47:34+00:00",
+ "sourceCount": 11,
  "items": [
   {
-   "id": "9d20888656615720",
-   "title": "Expanding AI access for California’s public servants",
-   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "id": "819f28e69b8a52d5",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "published": "2026-12-04",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "published": "2026-12-05",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
@@ -73,6 +72,17 @@
    ]
   },
   {
+   "id": "5cc76b6f6547d2f5",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "summary": "What else reaches back in time besides AI?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "published": "2026-11-30",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
    "id": "950ac38f23f2d5a7",
    "title": "Understanding Positional Embeddings in Modern LLMs",
    "summary": "The Methods Behind How LLMs Represent Token Positions",
@@ -86,15 +96,14 @@
    ]
   },
   {
-   "id": "353862f8c8bc3482",
-   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-   "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash...",
+   "id": "5c3852cc5b60ea1e",
+   "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+   "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-   "published": "2026-12-04",
+   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+   "published": "2026-12-06",
    "tags": [
-    "industry",
-    "fine-tuning"
+    "industry"
    ]
   },
   {
@@ -122,14 +131,15 @@
    ]
   },
   {
-   "id": "6c7d117aaa8ba0fc",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "id": "9d20888656615720",
+   "title": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
    "published": "2026-12-04",
    "tags": [
-    "labs"
+    "labs",
+    "llm"
    ]
   },
   {
@@ -188,6 +198,18 @@
    ]
   },
   {
+   "id": "3120537bb3c8bcd5",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "summary": "Could the scientific method be emergent?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+   "published": "2026-11-23",
+   "tags": [
+    "newsletter",
+    "evaluation"
+   ]
+  },
+  {
    "id": "d1a3b4fa5d93fb49",
    "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
    "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
@@ -202,16 +224,14 @@
    ]
   },
   {
-   "id": "29c0bcb090907fa3",
-   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-   "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
+   "id": "7be27e7fec9aa576",
+   "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+   "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-   "published": "2026-12-04",
+   "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+   "published": "2026-12-05",
    "tags": [
-    "industry",
-    "llm",
-    "evaluation"
+    "industry"
    ]
   },
   {
@@ -240,16 +260,14 @@
    ]
   },
   {
-   "id": "ec02305e0a9f653f",
-   "title": "How we measure alignment",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "id": "6c7d117aaa8ba0fc",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "published": "2026-12-03",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published": "2026-12-04",
    "tags": [
-    "labs",
-    "fine-tuning",
-    "evaluation"
+    "labs"
    ]
   },
   {
@@ -312,6 +330,17 @@
    ]
   },
   {
+   "id": "862f2dd49595bba2",
+   "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+   "summary": "Plus: CucumberVision!",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+   "published": "2026-11-16",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
    "id": "9ccfb6a6858541d5",
    "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
    "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
@@ -324,16 +353,15 @@
    ]
   },
   {
-   "id": "499e7c15b6e1998e",
-   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-   "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
+   "id": "353862f8c8bc3482",
+   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+   "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
    "published": "2026-12-04",
    "tags": [
     "industry",
-    "llm",
-    "agents"
+    "fine-tuning"
    ]
   },
   {
@@ -362,14 +390,16 @@
    ]
   },
   {
-   "id": "cf4c73d79350a6db",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "id": "ec02305e0a9f653f",
+   "title": "How we measure alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/intuit",
+   "url": "https://openai.com/index/how-we-measure-alignment",
    "published": "2026-12-03",
    "tags": [
-    "labs"
+    "labs",
+    "fine-tuning",
+    "evaluation"
    ]
   },
   {
@@ -434,6 +464,17 @@
    ]
   },
   {
+   "id": "eed50b97e7877e59",
+   "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+   "summary": "When do you think we'll have robots on the moon?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+   "published": "2026-11-09",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
    "id": "44084287147f6737",
    "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
    "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
@@ -447,17 +488,16 @@
    ]
   },
   {
-   "id": "32e73a9ebefebdbe",
-   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-   "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost .",
+   "id": "29c0bcb090907fa3",
+   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+   "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
    "published": "2026-12-04",
    "tags": [
     "industry",
     "llm",
-    "evaluation",
-    "serving"
+    "evaluation"
    ]
   },
   {
@@ -486,11 +526,11 @@
    ]
   },
   {
-   "id": "66a22631f3539625",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "id": "cf4c73d79350a6db",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "url": "https://openai.com/business/customer-stories/intuit",
    "published": "2026-12-03",
    "tags": [
     "labs"
@@ -553,6 +593,19 @@
    ]
   },
   {
+   "id": "9091e4453210d34c",
+   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "summary": "What do LLMs think about vision models?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+   "published": "2026-11-02",
+   "tags": [
+    "newsletter",
+    "llm",
+    "serving"
+   ]
+  },
+  {
    "id": "df5399c7f9d2448e",
    "title": "How Claude Watermarks AI-Generated Text",
    "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
@@ -564,14 +617,16 @@
    ]
   },
   {
-   "id": "2d8d1972c991eeef",
-   "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-   "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
+   "id": "499e7c15b6e1998e",
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+   "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-   "published": "2026-12-03",
+   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "published": "2026-12-04",
    "tags": [
-    "industry"
+    "industry",
+    "llm",
+    "agents"
    ]
   },
   {
@@ -600,15 +655,14 @@
    ]
   },
   {
-   "id": "f2921a4160401be4",
-   "title": "The demand for frontier intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "id": "66a22631f3539625",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "published": "2026-12-02",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "published": "2026-12-03",
    "tags": [
-    "labs",
-    "reasoning"
+    "labs"
    ]
   },
   {
@@ -654,63 +708,6 @@
    "published": "2026-07-29",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "02182dc8d46c5a89",
-   "title": "A new model helps AI and humans team up effectively",
-   "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-   "published": "2026-11-30",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "53ddef6230f10e58",
-   "title": "Building an AI Text Detector From Scratch",
-   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
-   "published": "2026-08-15",
-   "tags": [
-    "newsletter"
-   ]
-  },
-  {
-   "id": "df80ee5f66a27d6b",
-   "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-   "summary": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data. The post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first on MarkTechPost .",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
-   "published": "2026-12-03",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "id": "a9d8b0dc3c6a735a",
-   "title": "Path Grammars: Separating Surface Order from Structure in Incremental Syntax",
-   "summary": "Human sentence processing is incremental, but phrase-structure grammars are usually given a semantics in which the order of rule applications plays no role. In this paper we introduce Path Grammars, a family of rewriting systems in which derivations follow a stack-controlled path traversing a phrase-structure tree from left to right. At...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.06231v1",
-   "published": "2026-12-03",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "e7df769cd42662e0",
-   "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-   "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.06302v1",
-   "published": "2026-12-03",
-   "tags": [
-    "paper",
-    "fine-tuning",
-    "multimodal"
    ]
   }
  ]
