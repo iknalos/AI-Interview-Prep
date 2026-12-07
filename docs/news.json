@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06",
- "generatedAt": "2026-12-06T15:47:34+00:00",
- "sourceCount": 11,
+ "generated": "2026-12-07",
+ "generatedAt": "2026-12-07T19:52:37+00:00",
+ "sourceCount": 10,
  "items": [
   {
    "id": "819f28e69b8a52d5",
@@ -38,12 +38,12 @@
    ]
   },
   {
-   "id": "294380d1fa5d8b93",
-   "title": "Ash: a leading Physical AI model built for the edge",
+   "id": "40bcf391c440e771",
+   "title": "Harness Adapters for All, Now!",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "published": "2026-12-04",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "published": "2026-12-07",
    "tags": [
     "open-source"
    ]
@@ -61,25 +61,14 @@
    ]
   },
   {
-   "id": "16b402df928cfce8",
-   "title": "Could AI be used to predict pregnancy complications?",
-   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+   "id": "e5c74e5545c13653",
+   "title": "What does it mean to be a scientist in a world with AI?",
+   "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "published": "2026-12-03",
+   "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+   "published": "2026-12-07",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "5cc76b6f6547d2f5",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "summary": "What else reaches back in time besides AI?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "published": "2026-11-30",
-   "tags": [
-    "newsletter"
    ]
   },
   {
@@ -107,27 +96,26 @@
    ]
   },
   {
-   "id": "18dbbdeba4e6f5cb",
-   "title": "Linear? Representation? Hypothesis?",
-   "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each...",
+   "id": "37ae3dc8799a7ed4",
+   "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+   "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.06321v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07921v1",
+   "published": "2026-12-04",
    "tags": [
-    "paper"
+    "paper",
+    "evaluation"
    ]
   },
   {
-   "id": "731899355809f37a",
-   "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-   "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation...",
+   "id": "c44817f774b1204a",
+   "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+   "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.06311v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07984v1",
+   "published": "2026-12-04",
    "tags": [
-    "paper",
-    "fine-tuning",
-    "multimodal"
+    "paper"
    ]
   },
   {
@@ -165,11 +153,11 @@
    ]
   },
   {
-   "id": "dbb2285f26a4166a",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "id": "294380d1fa5d8b93",
+   "title": "Ash: a leading Physical AI model built for the edge",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qwen4",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "published": "2026-12-04",
    "tags": [
     "open-source"
@@ -187,26 +175,14 @@
    ]
   },
   {
-   "id": "cf55e81e5da8aece",
-   "title": "Seeing the future with enterprise AI",
-   "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+   "id": "16b402df928cfce8",
+   "title": "Could AI be used to predict pregnancy complications?",
+   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
    "published": "2026-12-03",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "3120537bb3c8bcd5",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "summary": "Could the scientific method be emergent?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "published": "2026-11-23",
-   "tags": [
-    "newsletter",
-    "evaluation"
    ]
   },
   {
@@ -235,28 +211,26 @@
    ]
   },
   {
-   "id": "d841d0fc12a0db9b",
-   "title": "Learning to Learn Experiential Knowledge",
-   "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are...",
+   "id": "0dfaac252164a880",
+   "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+   "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.06319v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07896v1",
+   "published": "2026-12-04",
    "tags": [
     "paper",
     "llm"
    ]
   },
   {
-   "id": "4bdec284b9748d01",
-   "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-   "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution...",
+   "id": "cf2cf9f566e64cec",
+   "title": "Manifold-Weighted Neural Networks",
+   "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.06308v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07950v1",
+   "published": "2026-12-04",
    "tags": [
-    "paper",
-    "llm",
-    "multimodal"
+    "paper"
    ]
   },
   {
@@ -293,16 +267,14 @@
    ]
   },
   {
-   "id": "c794660dc50f3523",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "id": "dbb2285f26a4166a",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "published": "2026-12-03",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04",
    "tags": [
-    "open-source",
-    "llm",
-    "multimodal"
+    "open-source"
    ]
   },
   {
@@ -319,25 +291,14 @@
    ]
   },
   {
-   "id": "78add1e324d46d15",
-   "title": "Children, AI, and chatbots",
-   "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+   "id": "cf55e81e5da8aece",
+   "title": "Seeing the future with enterprise AI",
+   "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-   "published": "2026-12-01",
+   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "published": "2026-12-03",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "862f2dd49595bba2",
-   "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-   "summary": "Plus: CucumberVision!",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-   "published": "2026-11-16",
-   "tags": [
-    "newsletter"
    ]
   },
   {
@@ -365,28 +326,27 @@
    ]
   },
   {
-   "id": "6a56871471e17918",
-   "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
-   "summary": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78...",
+   "id": "6fd65ccad90c3401",
+   "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+   "summary": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.06258v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07866v1",
+   "published": "2026-12-04",
    "tags": [
     "paper",
-    "llm",
-    "evaluation",
-    "reasoning"
+    "llm"
    ]
   },
   {
-   "id": "ee2adf767537185b",
-   "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-   "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end...",
+   "id": "6b5a0412a198a60c",
+   "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+   "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.06309v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07943v1",
+   "published": "2026-12-04",
    "tags": [
-    "paper"
+    "paper",
+    "evaluation"
    ]
   },
   {
@@ -428,14 +388,16 @@
    ]
   },
   {
-   "id": "89c5d2b005a4a44c",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "id": "c794660dc50f3523",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
    "published": "2026-12-03",
    "tags": [
-    "open-source"
+    "open-source",
+    "llm",
+    "multimodal"
    ]
   },
   {
@@ -451,27 +413,14 @@
    ]
   },
   {
-   "id": "6c68edb83f2ac10f",
-   "title": "A new form of memory helps robots learn complex skills",
-   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "id": "78add1e324d46d15",
+   "title": "Children, AI, and chatbots",
+   "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
    "published": "2026-12-01",
    "tags": [
-    "research",
-    "llm",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "eed50b97e7877e59",
-   "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-   "summary": "When do you think we'll have robots on the moon?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-   "published": "2026-11-09",
-   "tags": [
-    "newsletter"
+    "research"
    ]
   },
   {
@@ -501,28 +450,26 @@
    ]
   },
   {
-   "id": "394da166733e6530",
-   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
-   "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score...",
+   "id": "e0a90b3fb2234759",
+   "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+   "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.06254v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07863v1",
+   "published": "2026-12-04",
    "tags": [
     "paper",
-    "fine-tuning",
-    "evaluation"
+    "llm"
    ]
   },
   {
-   "id": "beb4b64c295e5854",
-   "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-   "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a...",
+   "id": "40e7d143626c0541",
+   "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+   "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.06305v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07929v1",
+   "published": "2026-12-04",
    "tags": [
-    "paper",
-    "serving"
+    "paper"
    ]
   },
   {
@@ -560,12 +507,12 @@
    ]
   },
   {
-   "id": "1892b127ca8ef8d1",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "id": "89c5d2b005a4a44c",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "published": "2026-12-02",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "published": "2026-12-03",
    "tags": [
     "open-source"
    ]
@@ -582,27 +529,16 @@
    ]
   },
   {
-   "id": "2c22c277e8043683",
-   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-   "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+   "id": "6c68edb83f2ac10f",
+   "title": "A new form of memory helps robots learn complex skills",
+   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-   "published": "2026-11-30",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "published": "2026-12-01",
    "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "9091e4453210d34c",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "summary": "What do LLMs think about vision models?",
-   "source": "Import AI",
-   "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "published": "2026-11-02",
-   "tags": [
-    "newsletter",
+    "research",
     "llm",
-    "serving"
+    "multimodal"
    ]
   },
   {
@@ -630,28 +566,29 @@
    ]
   },
   {
-   "id": "5b4a9f01ae1060ee",
-   "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-   "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and...",
+   "id": "a26792e111778640",
+   "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+   "summary": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.06243v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07862v1",
+   "published": "2026-12-04",
    "tags": [
     "paper",
     "llm",
-    "evaluation"
+    "evaluation",
+    "multimodal"
    ]
   },
   {
-   "id": "ef30ba1bfc2268f7",
-   "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
-   "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and...",
+   "id": "867d754bca33de8f",
+   "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+   "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.06303v1",
-   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.07894v1",
+   "published": "2026-12-04",
    "tags": [
     "paper",
-    "serving"
+    "multimodal"
    ]
   },
   {
@@ -688,15 +625,14 @@
    ]
   },
   {
-   "id": "d477ee79a8a9d96e",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "id": "1892b127ca8ef8d1",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/voice-code-bench",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "published": "2026-12-02",
    "tags": [
-    "open-source",
-    "evaluation"
+    "open-source"
    ]
   },
   {
@@ -708,6 +644,67 @@
    "published": "2026-07-29",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "2c22c277e8043683",
+   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+   "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "published": "2026-11-30",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "53ddef6230f10e58",
+   "title": "Building an AI Text Detector From Scratch",
+   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
+   "published": "2026-08-15",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
+   "id": "32e73a9ebefebdbe",
+   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+   "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "published": "2026-12-04",
+   "tags": [
+    "industry",
+    "llm",
+    "evaluation",
+    "serving"
+   ]
+  },
+  {
+   "id": "bb40de21ea22472c",
+   "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+   "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.07857v1",
+   "published": "2026-12-04",
+   "tags": [
+    "paper",
+    "llm",
+    "serving",
+    "agents"
+   ]
+  },
+  {
+   "id": "65fc797688c75b41",
+   "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+   "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.07891v1",
+   "published": "2026-12-04",
+   "tags": [
+    "paper"
    ]
   }
  ]
