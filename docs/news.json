@@ -1,17 +1,18 @@
 {
- "generated": "2026-12-07",
- "generatedAt": "2026-12-07T19:52:37+00:00",
- "sourceCount": 10,
+ "generated": "2026-12-08",
+ "generatedAt": "2026-12-08T18:44:22+00:00",
+ "sourceCount": 9,
  "items": [
   {
-   "id": "819f28e69b8a52d5",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "id": "cc87b25e86111816",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "published": "2026-12-05",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published": "2026-12-08",
    "tags": [
-    "labs"
+    "labs",
+    "llm"
    ]
   },
   {
@@ -27,23 +28,12 @@
    ]
   },
   {
-   "id": "5568840391b08b4b",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "published": "2026-12-01",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "40bcf391c440e771",
-   "title": "Harness Adapters for All, Now!",
+   "id": "58b934a41ffdc688",
+   "title": "Post-quantum SSH on the Hub",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "published": "2026-12-07",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "published": "2026-12-08",
    "tags": [
     "open-source"
    ]
@@ -96,35 +86,38 @@
    ]
   },
   {
-   "id": "37ae3dc8799a7ed4",
-   "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-   "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across...",
+   "id": "396803bf1e18c7c7",
+   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+   "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.07921v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11691v1",
+   "published": "2026-12-07",
    "tags": [
     "paper",
-    "evaluation"
+    "fine-tuning",
+    "reasoning"
    ]
   },
   {
-   "id": "c44817f774b1204a",
-   "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-   "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of...",
+   "id": "a57255d05bc44b16",
+   "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+   "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.07984v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11716v1",
+   "published": "2026-12-07",
    "tags": [
-    "paper"
+    "paper",
+    "serving",
+    "multimodal"
    ]
   },
   {
-   "id": "9d20888656615720",
-   "title": "Expanding AI access for California’s public servants",
-   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "id": "9d8294588bf0e28a",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "published": "2026-12-04",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08",
    "tags": [
     "labs",
     "llm"
@@ -142,23 +135,12 @@
    ]
   },
   {
-   "id": "64c64f6e043c2a3e",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "published": "2026-12-01",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "294380d1fa5d8b93",
-   "title": "Ash: a leading Physical AI model built for the edge",
+   "id": "40bcf391c440e771",
+   "title": "Harness Adapters for All, Now!",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "published": "2026-12-04",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "published": "2026-12-07",
    "tags": [
     "open-source"
    ]
@@ -211,35 +193,39 @@
    ]
   },
   {
-   "id": "0dfaac252164a880",
-   "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-   "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional...",
+   "id": "d90266fd7239e9c9",
+   "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+   "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.07896v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11687v1",
+   "published": "2026-12-07",
    "tags": [
     "paper",
-    "llm"
+    "llm",
+    "reasoning"
    ]
   },
   {
-   "id": "cf2cf9f566e64cec",
-   "title": "Manifold-Weighted Neural Networks",
-   "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds...",
+   "id": "2bd4a3cda7097672",
+   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+   "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.07950v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11710v1",
+   "published": "2026-12-07",
    "tags": [
-    "paper"
+    "paper",
+    "evaluation",
+    "serving",
+    "reasoning"
    ]
   },
   {
-   "id": "6c7d117aaa8ba0fc",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "id": "819f28e69b8a52d5",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "published": "2026-12-04",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "published": "2026-12-05",
    "tags": [
     "labs"
    ]
@@ -256,22 +242,11 @@
    ]
   },
   {
-   "id": "dd94f7af62fb3fa3",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "published": "2026-11-24",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "dbb2285f26a4166a",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "id": "294380d1fa5d8b93",
+   "title": "Ash: a leading Physical AI model built for the edge",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qwen4",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "published": "2026-12-04",
    "tags": [
     "open-source"
@@ -326,40 +301,39 @@
    ]
   },
   {
-   "id": "6fd65ccad90c3401",
-   "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
-   "summary": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the...",
+   "id": "6f689c924c0b279f",
+   "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+   "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.07866v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11675v1",
+   "published": "2026-12-07",
    "tags": [
     "paper",
-    "llm"
+    "llm",
+    "agents"
    ]
   },
   {
-   "id": "6b5a0412a198a60c",
-   "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-   "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods...",
+   "id": "de8b034178e4aa27",
+   "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+   "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.07943v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11681v1",
+   "published": "2026-12-07",
    "tags": [
-    "paper",
-    "evaluation"
+    "paper"
    ]
   },
   {
-   "id": "ec02305e0a9f653f",
-   "title": "How we measure alignment",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "id": "9d20888656615720",
+   "title": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "published": "2026-12-03",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published": "2026-12-04",
    "tags": [
     "labs",
-    "fine-tuning",
-    "evaluation"
+    "llm"
    ]
   },
   {
@@ -376,28 +350,14 @@
    ]
   },
   {
-   "id": "9dddeb89e408dae0",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "published": "2026-11-23",
-   "tags": [
-    "labs",
-    "agents"
-   ]
-  },
-  {
-   "id": "c794660dc50f3523",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "id": "dbb2285f26a4166a",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "published": "2026-12-03",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04",
    "tags": [
-    "open-source",
-    "llm",
-    "multimodal"
+    "open-source"
    ]
   },
   {
@@ -450,35 +410,36 @@
    ]
   },
   {
-   "id": "e0a90b3fb2234759",
-   "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
-   "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored...",
+   "id": "d7d4711550fb0482",
+   "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+   "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to frozen representations improved from...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.07863v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11651v1",
+   "published": "2026-12-07",
    "tags": [
     "paper",
-    "llm"
+    "llm",
+    "fine-tuning"
    ]
   },
   {
-   "id": "40e7d143626c0541",
-   "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
-   "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait...",
+   "id": "2cf889df8e6e3e07",
+   "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+   "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.07929v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11677v1",
+   "published": "2026-12-07",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "cf4c73d79350a6db",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "id": "6c7d117aaa8ba0fc",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "published": "2026-12-03",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published": "2026-12-04",
    "tags": [
     "labs"
    ]
@@ -496,25 +457,16 @@
    ]
   },
   {
-   "id": "0c3c8b23c6caec3f",
-   "title": "Introducing Gemini 4 Neon",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "published": "2026-11-18",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "89c5d2b005a4a44c",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "id": "c794660dc50f3523",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
    "published": "2026-12-03",
    "tags": [
-    "open-source"
+    "open-source",
+    "llm",
+    "multimodal"
    ]
   },
   {
@@ -566,40 +518,41 @@
    ]
   },
   {
-   "id": "a26792e111778640",
-   "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
-   "summary": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions...",
+   "id": "919bf6af4bfe8dea",
+   "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+   "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.07862v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11646v1",
+   "published": "2026-12-07",
    "tags": [
     "paper",
-    "llm",
+    "rag",
     "evaluation",
-    "multimodal"
+    "agents"
    ]
   },
   {
-   "id": "867d754bca33de8f",
-   "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-   "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target...",
+   "id": "e61e988ddcd62050",
+   "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+   "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We compare horizon-specific trees with a...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.07894v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11676v1",
+   "published": "2026-12-07",
    "tags": [
-    "paper",
-    "multimodal"
+    "paper"
    ]
   },
   {
-   "id": "66a22631f3539625",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "id": "ec02305e0a9f653f",
+   "title": "How we measure alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "url": "https://openai.com/index/how-we-measure-alignment",
    "published": "2026-12-03",
    "tags": [
-    "labs"
+    "labs",
+    "fine-tuning",
+    "evaluation"
    ]
   },
   {
@@ -614,23 +567,12 @@
    ]
   },
   {
-   "id": "10efd2d033faf6b0",
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "published": "2026-11-18",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "1892b127ca8ef8d1",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "id": "89c5d2b005a4a44c",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "published": "2026-12-02",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "published": "2026-12-03",
    "tags": [
     "open-source"
    ]
@@ -683,28 +625,94 @@
    ]
   },
   {
-   "id": "bb40de21ea22472c",
-   "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-   "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded...",
+   "id": "aad8a955e83d9ee5",
+   "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+   "summary": "A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In prompts that list chains of records, editing the value at the end of the queried chain reverses the correct binary answer. If the model's...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.07857v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11641v1",
+   "published": "2026-12-07",
    "tags": [
-    "paper",
-    "llm",
-    "serving",
-    "agents"
+    "paper"
    ]
   },
   {
-   "id": "65fc797688c75b41",
-   "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
-   "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity...",
+   "id": "4ce6e07231978540",
+   "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+   "summary": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordination of Explorers for Lost-person search In Under-canopy Missions) makes it for a team of GPS-denied searchers among the trunks and relays...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.07891v1",
-   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.11671v1",
+   "published": "2026-12-07",
    "tags": [
     "paper"
+   ]
+  },
+  {
+   "id": "cf4c73d79350a6db",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published": "2026-12-03",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "a3b183c1cf424baf",
+   "title": "A game you cannot win unless you have a quantum computer",
+   "summary": "Quantum",
+   "source": "Google Research",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "published": "2026-11-19",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "1892b127ca8ef8d1",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "published": "2026-12-02",
+   "tags": [
+    "open-source"
+   ]
+  },
+  {
+   "id": "77d8925491368ef1",
+   "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+   "summary": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img {...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+   "published": "2026-07-26",
+   "tags": [
+    "research",
+    "llm"
+   ]
+  },
+  {
+   "id": "02182dc8d46c5a89",
+   "title": "A new model helps AI and humans team up effectively",
+   "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "published": "2026-11-30",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "28c7ee44d88bdbf2",
+   "title": "Controlling Reasoning Effort in LLMs",
+   "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+   "published": "2026-07-18",
+   "tags": [
+    "newsletter",
+    "llm",
+    "reasoning"
    ]
   }
  ]
