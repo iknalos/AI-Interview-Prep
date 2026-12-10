@@ -1,18 +1,17 @@
 {
- "generated": "2026-12-09",
- "generatedAt": "2026-12-09T21:18:43+00:00",
- "sourceCount": 10,
+ "generated": "2026-12-10",
+ "generatedAt": "2026-12-10T23:03:25+00:00",
+ "sourceCount": 9,
  "items": [
   {
-   "id": "550e879ddd76b94f",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "id": "6038bf24f14a4bd6",
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "published": "2026-12-09",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published": "2026-12-10",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
@@ -27,26 +26,14 @@
    ]
   },
   {
-   "id": "00e8920eed20fc3b",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "published": "2026-12-08",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "4fd2cc89ad01d2aa",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "id": "d144f5d457deb607",
+   "title": "The Open Data Behind Nemotron Models",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "published": "2026-12-09",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published": "2026-12-10",
    "tags": [
-    "open-source",
-    "llm"
+    "open-source"
    ]
   },
   {
@@ -62,14 +49,16 @@
    ]
   },
   {
-   "id": "3362af64c31619e8",
-   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+   "id": "2443fe47d4ad4ffa",
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-   "published": "2026-12-09",
+   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+   "published": "2026-12-10",
    "tags": [
-    "research"
+    "research",
+    "llm",
+    "reasoning"
    ]
   },
   {
@@ -86,51 +75,52 @@
    ]
   },
   {
-   "id": "33420a9078a454b5",
-   "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-   "summary": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge. The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks appeared first on MarkTechPost .",
+   "id": "888f5b9d470833fb",
+   "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+   "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-   "published": "2026-12-09",
+   "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+   "published": "2026-12-10",
    "tags": [
-    "industry",
-    "agents"
+    "industry"
    ]
   },
   {
-   "id": "41e21b175b399a29",
-   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-   "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear...",
+   "id": "9fbd5a58e282febc",
+   "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+   "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.13684v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15491v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
     "llm",
-    "agents"
+    "fine-tuning"
    ]
   },
   {
-   "id": "07d1b29f61c478ac",
-   "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-   "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to...",
+   "id": "cb87cac19c18f089",
+   "title": "On the science of autonomous research and discovery I",
+   "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.13660v1",
-   "published": "2026-12-08",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "cb517d005a384349",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "url": "https://arxiv.org/abs/2612.15488v1",
    "published": "2026-12-09",
    "tags": [
-    "labs",
+    "paper",
+    "llm",
+    "evaluation",
     "agents"
+   ]
+  },
+  {
+   "id": "26704865ba4f1c54",
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -146,26 +136,14 @@
    ]
   },
   {
-   "id": "5568840391b08b4b",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "published": "2026-12-01",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "ea9365aaf40a5383",
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "id": "cf110853a2fa5f53",
+   "title": "Training the next Olmo with Google Cloud TPUs",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "published": "2026-12-09",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "published": "2026-12-10",
    "tags": [
-    "open-source",
-    "agents"
+    "open-source"
    ]
   },
   {
@@ -180,11 +158,11 @@
    ]
   },
   {
-   "id": "2466cfc30e40e056",
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+   "id": "952bc51ddad6ecca",
+   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+   "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -205,54 +183,51 @@
    ]
   },
   {
-   "id": "08f468d24ddccbc2",
-   "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-   "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency appeared first on MarkTechPost .",
+   "id": "8ebed5f27a32e507",
+   "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+   "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten. The post Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
-   "published": "2026-12-09",
+   "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+   "published": "2026-12-10",
    "tags": [
-    "industry",
-    "serving"
+    "industry"
    ]
   },
   {
-   "id": "9bee0cf8ab30a1d3",
-   "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-   "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement...",
+   "id": "386a3111fe21e8e3",
+   "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+   "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.13673v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15445v1",
+   "published": "2026-12-09",
+   "tags": [
+    "paper",
+    "llm"
+   ]
+  },
+  {
+   "id": "c8a9da1cfd604b53",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.15470v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
     "llm",
-    "evaluation",
-    "agents"
+    "agents",
+    "reasoning"
    ]
   },
   {
-   "id": "f7a9718b494002fe",
-   "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-   "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.13657v1",
-   "published": "2026-12-08",
-   "tags": [
-    "paper",
-    "evaluation",
-    "serving"
-   ]
-  },
-  {
-   "id": "e76431827bf285ba",
-   "title": "How much water and electricity does AI use?",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "id": "869e6acd58c424da",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "published": "2026-12-09",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
@@ -267,27 +242,15 @@
    ]
   },
   {
-   "id": "64c64f6e043c2a3e",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "published": "2026-12-01",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "26005cd2c688a9cc",
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "id": "2a964702e794a8be",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/recall-eval",
-   "published": "2026-12-09",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10",
    "tags": [
     "open-source",
-    "evaluation",
-    "agents"
+    "multimodal"
    ]
   },
   {
@@ -304,11 +267,11 @@
    ]
   },
   {
-   "id": "aa34c30b27d2190d",
-   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+   "id": "3362af64c31619e8",
+   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -327,50 +290,56 @@
    ]
   },
   {
-   "id": "5c3852cc5b60ea1e",
-   "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-   "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost .",
+   "id": "4576b4135bc05679",
+   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+   "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-   "published": "2026-12-06",
+   "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "published": "2026-12-10",
    "tags": [
-    "industry"
+    "industry",
+    "llm",
+    "serving",
+    "agents"
    ]
   },
   {
-   "id": "77aef5a5c89217d2",
-   "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-   "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing...",
+   "id": "4d121d467086af6e",
+   "title": "Can Language Models Learn from Failures Alone at Test Time?",
+   "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.13667v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15433v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
     "llm",
-    "evaluation"
+    "evaluation",
+    "serving"
    ]
   },
   {
-   "id": "4393cdccd3cf9af3",
-   "title": "When Early Offline Evaluation Rejects Better Conversion Models",
-   "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout...",
+   "id": "e5afe02191104c65",
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.13650v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15467v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
-    "evaluation"
+    "llm",
+    "serving"
    ]
   },
   {
-   "id": "32a73805d6620782",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "id": "f21ee4ef23ad2b69",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "published": "2026-12-08",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10",
    "tags": [
-    "labs"
+    "labs",
+    "llm"
    ]
   },
   {
@@ -385,27 +354,14 @@
    ]
   },
   {
-   "id": "dd94f7af62fb3fa3",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "published": "2026-11-24",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "7f54199f24ceec73",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "id": "349bca1a08ccae47",
+   "title": "Phonon TTS now speaks 15 languages",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "published": "2026-12-08",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "published": "2026-12-10",
    "tags": [
-    "open-source",
-    "rag",
-    "evaluation"
+    "open-source"
    ]
   },
   {
@@ -421,11 +377,11 @@
    ]
   },
   {
-   "id": "5b1833f70796cba7",
-   "title": "A better way to identify unknown molecules",
-   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+   "id": "2466cfc30e40e056",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -445,49 +401,47 @@
    ]
   },
   {
-   "id": "7be27e7fec9aa576",
-   "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
-   "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on...",
+   "id": "e3597d00b607de7b",
+   "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+   "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
-   "published": "2026-12-05",
+   "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+   "published": "2026-12-09",
    "tags": [
-    "industry"
+    "industry",
+    "multimodal"
    ]
   },
   {
-   "id": "fa67bedb78d84cdb",
-   "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-   "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid...",
+   "id": "24d6e696ce08a7e1",
+   "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+   "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.13658v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15419v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
-    "multimodal"
+    "llm"
    ]
   },
   {
-   "id": "fc00a2ac3e3ef004",
-   "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-   "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via...",
+   "id": "71bfb38652a2ade3",
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.13645v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15466v1",
+   "published": "2026-12-09",
    "tags": [
-    "paper",
-    "llm",
-    "serving",
-    "multimodal"
+    "paper"
    ]
   },
   {
-   "id": "cc87b25e86111816",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "id": "550e879ddd76b94f",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "published": "2026-12-08",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09",
    "tags": [
     "labs",
     "llm"
@@ -507,24 +461,12 @@
    ]
   },
   {
-   "id": "9dddeb89e408dae0",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "published": "2026-11-23",
-   "tags": [
-    "labs",
-    "agents"
-   ]
-  },
-  {
-   "id": "58b934a41ffdc688",
-   "title": "Post-quantum SSH on the Hub",
+   "id": "f213d469e56914e6",
+   "title": "Accelerating Color’s beta development with open models",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "published": "2026-12-08",
+   "url": "https://huggingface.co/blog/color-speech",
+   "published": "2026-12-10",
    "tags": [
     "open-source"
    ]
@@ -541,11 +483,11 @@
    ]
   },
   {
-   "id": "b5c44bff1a21e0b1",
-   "title": "Designing deep-learning models that require less memory and power when deployed",
-   "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+   "id": "aa34c30b27d2190d",
+   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -563,52 +505,52 @@
    ]
   },
   {
-   "id": "353862f8c8bc3482",
-   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-   "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash...",
+   "id": "33420a9078a454b5",
+   "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+   "summary": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge. The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-   "published": "2026-12-04",
+   "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+   "published": "2026-12-09",
    "tags": [
     "industry",
+    "agents"
+   ]
+  },
+  {
+   "id": "69e6e1726bc17811",
+   "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+   "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.15402v1",
+   "published": "2026-12-09",
+   "tags": [
+    "paper",
+    "llm",
     "fine-tuning"
    ]
   },
   {
-   "id": "9924e0a9f53d391d",
-   "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
-   "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.13623v1",
-   "published": "2026-12-08",
+   "id": "222b3a2a8232b917",
+   "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+   "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.15449v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
-    "llm",
-    "fine-tuning",
-    "evaluation"
+    "llm"
    ]
   },
   {
-   "id": "6c553b351f8ea933",
-   "title": "The $G$--Equivariant Gromov--Wasserstein distance",
-   "summary": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invariant under the diagonal $G$--action. We establish...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.13644v1",
-   "published": "2026-12-08",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "9d8294588bf0e28a",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "id": "cb517d005a384349",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "published": "2026-12-08",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09",
    "tags": [
     "labs",
-    "llm"
+    "agents"
    ]
   },
   {
@@ -624,25 +566,15 @@
    ]
   },
   {
-   "id": "0c3c8b23c6caec3f",
-   "title": "Introducing Gemini 4 Neon",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "published": "2026-11-18",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "40bcf391c440e771",
-   "title": "Harness Adapters for All, Now!",
+   "id": "3b535143f8aa33bc",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "published": "2026-12-07",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "published": "2026-12-10",
    "tags": [
-    "open-source"
+    "open-source",
+    "evaluation"
    ]
   },
   {
@@ -657,12 +589,12 @@
    ]
   },
   {
-   "id": "607e59b8f630af6c",
-   "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-   "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
+   "id": "5b1833f70796cba7",
+   "title": "A better way to identify unknown molecules",
+   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-   "published": "2026-12-08",
+   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "published": "2026-12-09",
    "tags": [
     "research"
    ]
@@ -679,43 +611,110 @@
    ]
   },
   {
-   "id": "29c0bcb090907fa3",
-   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-   "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
+   "id": "08f468d24ddccbc2",
+   "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+   "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-   "published": "2026-12-04",
+   "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+   "published": "2026-12-09",
    "tags": [
     "industry",
-    "llm",
-    "evaluation"
+    "serving"
    ]
   },
   {
-   "id": "930a417e5b2e635e",
-   "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
-   "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for...",
+   "id": "887cfd3e1cff3caf",
+   "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+   "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.13614v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15369v1",
+   "published": "2026-12-09",
    "tags": [
     "paper",
     "llm",
-    "evaluation"
+    "agents"
    ]
   },
   {
-   "id": "47e60ec43f093e15",
-   "title": "Safe Deployment-Time Learning from Untrusted Users",
-   "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An...",
+   "id": "8153d3102b4bd59a",
+   "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+   "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.13633v1",
-   "published": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.15448v1",
+   "published": "2026-12-09",
    "tags": [
-    "paper",
+    "paper"
+   ]
+  },
+  {
+   "id": "e76431827bf285ba",
+   "title": "How much water and electricity does AI use?",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published": "2026-12-09",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "064d8fb5049e11e0",
+   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "summary": "Generative AI",
+   "source": "Google Research",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "published": "2026-11-20",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "4fd2cc89ad01d2aa",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "published": "2026-12-09",
+   "tags": [
+    "open-source",
+    "llm"
+   ]
+  },
+  {
+   "id": "77d8925491368ef1",
+   "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+   "summary": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img {...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+   "published": "2026-07-26",
+   "tags": [
+    "research",
+    "llm"
+   ]
+  },
+  {
+   "id": "b5c44bff1a21e0b1",
+   "title": "Designing deep-learning models that require less memory and power when deployed",
+   "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "published": "2026-12-09",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "28c7ee44d88bdbf2",
+   "title": "Controlling Reasoning Effort in LLMs",
+   "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+   "published": "2026-07-18",
+   "tags": [
+    "newsletter",
     "llm",
-    "agents",
-    "multimodal"
+    "reasoning"
    ]
   }
  ]
