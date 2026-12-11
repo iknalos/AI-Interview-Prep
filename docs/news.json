@@ -1,37 +1,49 @@
 {
- "generated": "2026-12-10",
- "generatedAt": "2026-12-10T23:03:25+00:00",
- "sourceCount": 9,
+ "generated": "2026-12-11",
+ "generatedAt": "2026-12-11T23:42:39+00:00",
+ "sourceCount": 10,
  "items": [
   {
-   "id": "6038bf24f14a4bd6",
-   "title": "Investing in San Francisco",
-   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "id": "a0beaac744c1327e",
+   "title": "Introducing GPT‑6.3 Astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "published": "2026-12-10",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11",
    "tags": [
-    "labs"
+    "labs",
+    "llm"
    ]
   },
   {
-   "id": "94f28cd590f8a7ad",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "summary": "Climate & Sustainability",
+   "id": "9142f0950fbe1f13",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "summary": "Health & Bioscience",
    "source": "Google Research",
-   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-   "published": "2026-12-08",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "published": "2026-12-11",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "d144f5d457deb607",
-   "title": "The Open Data Behind Nemotron Models",
+   "id": "34019ad7991090f0",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "51f2b3cffcab07e4",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "published": "2026-12-10",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "published": "2026-12-11",
    "tags": [
     "open-source"
    ]
@@ -75,73 +87,85 @@
    ]
   },
   {
-   "id": "888f5b9d470833fb",
-   "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
-   "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost .",
+   "id": "a4ff8e1ddf7cef4c",
+   "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+   "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+   "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+   "published": "2026-12-11",
+   "tags": [
+    "industry",
+    "llm",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "65227f76a483a554",
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.17319v1",
    "published": "2026-12-10",
    "tags": [
-    "industry"
-   ]
-  },
-  {
-   "id": "9fbd5a58e282febc",
-   "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-   "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.15491v1",
-   "published": "2026-12-09",
-   "tags": [
     "paper",
-    "llm",
-    "fine-tuning"
+    "fine-tuning",
+    "reasoning"
    ]
   },
   {
-   "id": "cb87cac19c18f089",
-   "title": "On the science of autonomous research and discovery I",
-   "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of...",
+   "id": "0e9ecaa6a3e2f6a0",
+   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+   "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.15488v1",
-   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.17344v1",
+   "published": "2026-12-10",
    "tags": [
     "paper",
-    "llm",
-    "evaluation",
-    "agents"
+    "fine-tuning",
+    "multimodal"
    ]
   },
   {
-   "id": "26704865ba4f1c54",
-   "title": "Honoring human rights defenders",
-   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "id": "e9e709dd7903baff",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "94f28cd590f8a7ad",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "published": "2026-12-08",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "1bfd07aab824218a",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "published": "2026-12-10",
    "tags": [
     "labs"
    ]
   },
   {
-   "id": "964880bd9fecdd7f",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "summary": "General Science",
-   "source": "Google Research",
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "published": "2026-12-04",
-   "tags": [
-    "research",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "cf110853a2fa5f53",
-   "title": "Training the next Olmo with Google Cloud TPUs",
+   "id": "347d71f1c41d10e8",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "published": "2026-12-10",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11",
    "tags": [
     "open-source"
    ]
@@ -183,74 +207,84 @@
    ]
   },
   {
-   "id": "8ebed5f27a32e507",
-   "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
-   "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten. The post Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance appeared first on MarkTechPost .",
+   "id": "f953270e65a7924d",
+   "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+   "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "published": "2026-12-11",
+   "tags": [
+    "industry",
+    "agents"
+   ]
+  },
+  {
+   "id": "95a1a46465b1a097",
+   "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+   "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.17287v1",
    "published": "2026-12-10",
    "tags": [
-    "industry"
-   ]
-  },
-  {
-   "id": "386a3111fe21e8e3",
-   "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-   "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.15445v1",
-   "published": "2026-12-09",
-   "tags": [
     "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "c8a9da1cfd604b53",
-   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-   "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.15470v1",
-   "published": "2026-12-09",
-   "tags": [
-    "paper",
-    "llm",
     "agents",
-    "reasoning"
+    "multimodal"
    ]
   },
   {
-   "id": "869e6acd58c424da",
-   "title": "Additional privacy information for Australian users",
-   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "id": "def8b02a6b074d9e",
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+   "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.17340v1",
+   "published": "2026-12-10",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "id": "6038bf24f14a4bd6",
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "source": "OpenAI",
-   "url": "https://openai.com/policies/au-privacy-information",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
    "published": "2026-12-10",
    "tags": [
     "labs"
    ]
   },
   {
-   "id": "eb8cf1f971d13e98",
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "summary": "Generative AI",
+   "id": "964880bd9fecdd7f",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "summary": "General Science",
    "source": "Google Research",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "published": "2026-12-03",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "published": "2026-12-04",
    "tags": [
-    "research"
+    "research",
+    "reasoning"
    ]
   },
   {
-   "id": "2a964702e794a8be",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "id": "59e896b56ef6c7f0",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published": "2026-12-10",
    "tags": [
-    "open-source",
-    "multimodal"
+    "labs"
+   ]
+  },
+  {
+   "id": "d144f5d457deb607",
+   "title": "The Open Data Behind Nemotron Models",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published": "2026-12-10",
+   "tags": [
+    "open-source"
    ]
   },
   {
@@ -290,75 +324,78 @@
    ]
   },
   {
-   "id": "4576b4135bc05679",
-   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-   "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
+   "id": "888f5b9d470833fb",
+   "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+   "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
    "published": "2026-12-10",
    "tags": [
-    "industry",
-    "llm",
-    "serving",
+    "industry"
+   ]
+  },
+  {
+   "id": "82edd16417f60cdf",
+   "title": "Intervened partial replay for multi-turn agent trajectory repair",
+   "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.17271v1",
+   "published": "2026-12-10",
+   "tags": [
+    "paper",
     "agents"
    ]
   },
   {
-   "id": "4d121d467086af6e",
-   "title": "Can Language Models Learn from Failures Alone at Test Time?",
-   "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.15433v1",
-   "published": "2026-12-09",
-   "tags": [
-    "paper",
-    "llm",
-    "evaluation",
-    "serving"
-   ]
-  },
-  {
-   "id": "e5afe02191104c65",
-   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-   "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of...",
+   "id": "2334c301ae10cba8",
+   "title": "A reliable AI-powered Kaplan-Meier estimator",
+   "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.15467v1",
-   "published": "2026-12-09",
-   "tags": [
-    "paper",
-    "llm",
-    "serving"
-   ]
-  },
-  {
-   "id": "f21ee4ef23ad2b69",
-   "title": "Reconstructing molecular structures with AI",
-   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "url": "https://arxiv.org/abs/2612.17321v1",
    "published": "2026-12-10",
    "tags": [
-    "labs",
-    "llm"
+    "paper"
    ]
   },
   {
-   "id": "ea67f2ffed49b156",
-   "title": "Bringing climate risk into focus with GenFocal",
-   "summary": "Climate & Sustainability",
+   "id": "26704865ba4f1c54",
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "eb8cf1f971d13e98",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "summary": "Generative AI",
    "source": "Google Research",
-   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-   "published": "2026-11-30",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "published": "2026-12-03",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "349bca1a08ccae47",
-   "title": "Phonon TTS now speaks 15 languages",
+   "id": "00e8920eed20fc3b",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published": "2026-12-08",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "cf110853a2fa5f53",
+   "title": "Training the next Olmo with Google Cloud TPUs",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "published": "2026-12-10",
    "tags": [
     "open-source"
@@ -401,74 +438,81 @@
    ]
   },
   {
-   "id": "e3597d00b607de7b",
-   "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-   "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost .",
+   "id": "8ebed5f27a32e507",
+   "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+   "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten. The post Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-   "published": "2026-12-09",
+   "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+   "published": "2026-12-10",
    "tags": [
-    "industry",
-    "multimodal"
+    "industry"
    ]
   },
   {
-   "id": "24d6e696ce08a7e1",
-   "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
-   "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's...",
+   "id": "abdd2b177845e02c",
+   "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+   "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.15419v1",
-   "published": "2026-12-09",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "71bfb38652a2ade3",
-   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-   "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.15466v1",
-   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.17262v1",
+   "published": "2026-12-10",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "550e879ddd76b94f",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "published": "2026-12-09",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "040b9138c7904e7b",
-   "title": "Verifiable Social Reasoning for LLM Assistants",
-   "summary": "Generative AI",
-   "source": "Google Research",
-   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-   "published": "2026-11-25",
-   "tags": [
-    "research",
-    "llm",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "f213d469e56914e6",
-   "title": "Accelerating Color’s beta development with open models",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/color-speech",
+   "id": "ab651b4d43e461d6",
+   "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+   "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.17314v1",
    "published": "2026-12-10",
    "tags": [
-    "open-source"
+    "paper"
+   ]
+  },
+  {
+   "id": "869e6acd58c424da",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "source": "OpenAI",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "ea67f2ffed49b156",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "published": "2026-11-30",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "5568840391b08b4b",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "published": "2026-12-01",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "2a964702e794a8be",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10",
+   "tags": [
+    "open-source",
+    "multimodal"
    ]
   },
   {
@@ -505,76 +549,89 @@
    ]
   },
   {
-   "id": "33420a9078a454b5",
-   "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-   "summary": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge. The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks appeared first on MarkTechPost .",
+   "id": "4576b4135bc05679",
+   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+   "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-   "published": "2026-12-09",
+   "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "published": "2026-12-10",
    "tags": [
     "industry",
+    "llm",
+    "serving",
     "agents"
    ]
   },
   {
-   "id": "69e6e1726bc17811",
-   "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
-   "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations...",
+   "id": "2027e1da57beaa96",
+   "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+   "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.15402v1",
-   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.17256v1",
+   "published": "2026-12-10",
    "tags": [
     "paper",
     "llm",
-    "fine-tuning"
+    "evaluation"
    ]
   },
   {
-   "id": "222b3a2a8232b917",
-   "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-   "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a...",
+   "id": "267b160ed50fb1a7",
+   "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+   "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.15449v1",
-   "published": "2026-12-09",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "cb517d005a384349",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "published": "2026-12-09",
-   "tags": [
-    "labs",
-    "agents"
-   ]
-  },
-  {
-   "id": "bcf32450cab1acca",
-   "title": "Supercharging transformer residual connections",
-   "summary": "Algorithms & Theory",
-   "source": "Google Research",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "published": "2026-11-23",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "3b535143f8aa33bc",
-   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "url": "https://arxiv.org/abs/2612.17312v1",
    "published": "2026-12-10",
    "tags": [
-    "open-source",
-    "evaluation"
+    "paper",
+    "serving"
+   ]
+  },
+  {
+   "id": "f21ee4ef23ad2b69",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "040b9138c7904e7b",
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "summary": "Generative AI",
+   "source": "Google Research",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "published": "2026-11-25",
+   "tags": [
+    "research",
+    "llm",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "64c64f6e043c2a3e",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "published": "2026-12-01",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "349bca1a08ccae47",
+   "title": "Phonon TTS now speaks 15 languages",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "published": "2026-12-10",
+   "tags": [
+    "open-source"
    ]
   },
   {
@@ -611,110 +668,38 @@
    ]
   },
   {
-   "id": "08f468d24ddccbc2",
-   "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-   "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency appeared first on MarkTechPost .",
+   "id": "e3597d00b607de7b",
+   "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+   "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+   "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
    "published": "2026-12-09",
    "tags": [
     "industry",
-    "serving"
+    "multimodal"
    ]
   },
   {
-   "id": "887cfd3e1cff3caf",
-   "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
-   "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent...",
+   "id": "aaf862354dddf526",
+   "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+   "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.15369v1",
-   "published": "2026-12-09",
-   "tags": [
-    "paper",
-    "llm",
-    "agents"
-   ]
-  },
-  {
-   "id": "8153d3102b4bd59a",
-   "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
-   "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.15448v1",
-   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.17253v1",
+   "published": "2026-12-10",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "e76431827bf285ba",
-   "title": "How much water and electricity does AI use?",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "published": "2026-12-09",
+   "id": "2ba17e07da6a7a89",
+   "title": "Random Splits Overstate Knowledge Tracing",
+   "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.17303v1",
+   "published": "2026-12-10",
    "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "064d8fb5049e11e0",
-   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-   "summary": "Generative AI",
-   "source": "Google Research",
-   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-   "published": "2026-11-20",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "4fd2cc89ad01d2aa",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "published": "2026-12-09",
-   "tags": [
-    "open-source",
-    "llm"
-   ]
-  },
-  {
-   "id": "77d8925491368ef1",
-   "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
-   "summary": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img {...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
-   "published": "2026-07-26",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "b5c44bff1a21e0b1",
-   "title": "Designing deep-learning models that require less memory and power when deployed",
-   "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-   "published": "2026-12-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "28c7ee44d88bdbf2",
-   "title": "Controlling Reasoning Effort in LLMs",
-   "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
-   "published": "2026-07-18",
-   "tags": [
-    "newsletter",
-    "llm",
-    "reasoning"
+    "paper",
+    "evaluation"
    ]
   }
  ]
