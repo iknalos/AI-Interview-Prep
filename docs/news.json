@@ -1,18 +1,17 @@
 {
- "generated": "2026-12-13",
- "generatedAt": "2026-12-13T21:54:16+00:00",
- "sourceCount": 9,
+ "generated": "2026-12-15",
+ "generatedAt": "2026-12-15T02:06:54+00:00",
+ "sourceCount": 10,
  "items": [
   {
-   "id": "a0beaac744c1327e",
-   "title": "Introducing GPT‑6.3 Astra",
-   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "id": "596894ac2d3e333e",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published": "2026-12-11",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published": "2026-12-14",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
@@ -27,39 +26,49 @@
    ]
   },
   {
-   "id": "51f2b3cffcab07e4",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "id": "34019ad7991090f0",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "published": "2026-12-11",
    "tags": [
-    "open-source"
+    "labs"
    ]
   },
   {
-   "id": "861090cc0b1e8a45",
-   "title": "Fantastic ML Discoveries and Where to Find Them",
-   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their...",
+   "id": "91f25bb73689731a",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "published": "2026-12-14",
+   "tags": [
+    "open-source",
+    "serving"
+   ]
+  },
+  {
+   "id": "16c7959b587c9c51",
+   "title": "BAIR at CDC 2026",
+   "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-   "published": "2026-12-05",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "published": "2026-12-14",
    "tags": [
     "research",
-    "llm"
+    "agents"
    ]
   },
   {
-   "id": "2443fe47d4ad4ffa",
-   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-   "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+   "id": "7f52488a4b75ce2e",
+   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-   "published": "2026-12-10",
+   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+   "published": "2026-12-14",
    "tags": [
-    "research",
-    "llm",
-    "reasoning"
+    "research"
    ]
   },
   {
@@ -75,50 +84,50 @@
    ]
   },
   {
-   "id": "ffe58033dcf0ade9",
-   "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
-   "summary": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost .",
+   "id": "a138f33e763883b7",
+   "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+   "summary": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. The post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
-   "published": "2026-12-13",
+   "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+   "published": "2026-12-15",
    "tags": [
     "industry",
-    "llm"
+    "serving",
+    "agents"
    ]
   },
   {
-   "id": "65227f76a483a554",
-   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-   "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter...",
+   "id": "4fcb77f7a160416c",
+   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+   "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.17319v1",
-   "published": "2026-12-10",
-   "tags": [
-    "paper",
-    "fine-tuning",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "0e9ecaa6a3e2f6a0",
-   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-   "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.17344v1",
-   "published": "2026-12-10",
-   "tags": [
-    "paper",
-    "fine-tuning",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "e9e709dd7903baff",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "url": "https://arxiv.org/abs/2612.19027v1",
    "published": "2026-12-11",
+   "tags": [
+    "paper",
+    "llm",
+    "fine-tuning"
+   ]
+  },
+  {
+   "id": "66908bef8b1ffaa3",
+   "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+   "summary": "An on-device agent's standing memory cost is its key-value (KV) cache, and compressing it below 8 bits is free on one model and catastrophic on another. Per-model schemes are indexed by model and cannot adapt to the input; with weights fixed, tool-call traces are the safest input for two Llama models and the most damaging for Qwen2.5-3B...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.19731v1",
+   "published": "2026-12-12",
+   "tags": [
+    "paper",
+    "agents"
+   ]
+  },
+  {
+   "id": "250fe17bbcbb989e",
+   "title": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14",
    "tags": [
     "labs",
     "llm"
@@ -136,36 +145,49 @@
    ]
   },
   {
-   "id": "347d71f1c41d10e8",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "id": "1bfd07aab824218a",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published": "2026-12-10",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "51f2b3cffcab07e4",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/hf-s3ream",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
    "published": "2026-12-11",
    "tags": [
     "open-source"
    ]
   },
   {
-   "id": "5889c97266021e43",
-   "title": "BAIR at NeurIPS 2026",
-   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See...",
+   "id": "b6c654697312b51b",
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-   "published": "2026-12-04",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "published": "2026-12-14",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "952bc51ddad6ecca",
-   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-   "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+   "id": "2443fe47d4ad4ffa",
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-   "published": "2026-12-09",
+   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+   "published": "2026-12-10",
    "tags": [
-    "research"
+    "research",
+    "llm",
+    "reasoning"
    ]
   },
   {
@@ -182,52 +204,49 @@
    ]
   },
   {
-   "id": "760013eda01a6d4c",
-   "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
-   "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared...",
+   "id": "9ad7ac20150279a5",
+   "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+   "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
-   "published": "2026-12-13",
+   "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+   "published": "2026-12-14",
    "tags": [
-    "industry",
-    "llm",
-    "fine-tuning",
-    "reasoning"
+    "industry"
    ]
   },
   {
-   "id": "95a1a46465b1a097",
-   "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
-   "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by...",
+   "id": "d574a1bc50d6e840",
+   "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+   "summary": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.17287v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.18963v1",
+   "published": "2026-12-11",
    "tags": [
     "paper",
-    "agents",
-    "multimodal"
+    "llm"
    ]
   },
   {
-   "id": "def8b02a6b074d9e",
-   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-   "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities...",
+   "id": "422b9b8447446912",
+   "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+   "summary": "Multi-asset scenario generators can match marginal and correlation summaries yet misrepresent joint downside events. We propose a validation-selected, base-generator-agnostic corrective transport for finite scenario samples. In training-reference probability-integral-transform (PIT)/logit coordinates, a low-capacity rectified flow learns...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.17340v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.19719v1",
+   "published": "2026-12-12",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "6038bf24f14a4bd6",
-   "title": "Investing in San Francisco",
-   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "id": "763f7b94f11864e5",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "published": "2026-12-10",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "published": "2026-12-14",
    "tags": [
-    "labs"
+    "labs",
+    "serving"
    ]
   },
   {
@@ -243,35 +262,44 @@
    ]
   },
   {
-   "id": "d144f5d457deb607",
-   "title": "The Open Data Behind Nemotron Models",
+   "id": "59e896b56ef6c7f0",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "347d71f1c41d10e8",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "published": "2026-12-10",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11",
    "tags": [
     "open-source"
    ]
   },
   {
-   "id": "77160041c2df0cf4",
-   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if...",
+   "id": "4bc087cc520676f1",
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-   "published": "2026-12-03",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "published": "2026-12-13",
    "tags": [
-    "research",
-    "evaluation",
-    "agents"
+    "research"
    ]
   },
   {
-   "id": "3362af64c31619e8",
-   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+   "id": "952bc51ddad6ecca",
+   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+   "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -292,48 +320,52 @@
    ]
   },
   {
-   "id": "0cbb7db22e603cbd",
-   "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-   "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
+   "id": "ffe58033dcf0ade9",
+   "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+   "summary": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+   "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
    "published": "2026-12-13",
    "tags": [
-    "industry"
+    "industry",
+    "llm"
    ]
   },
   {
-   "id": "82edd16417f60cdf",
-   "title": "Intervened partial replay for multi-turn agent trajectory repair",
-   "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at...",
+   "id": "5be5f0b760dab06f",
+   "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+   "summary": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.17271v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.18915v1",
+   "published": "2026-12-11",
    "tags": [
     "paper",
+    "evaluation",
     "agents"
    ]
   },
   {
-   "id": "2334c301ae10cba8",
-   "title": "A reliable AI-powered Kaplan-Meier estimator",
-   "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the...",
+   "id": "0db190405d0c5d92",
+   "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+   "summary": "Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.17321v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.19717v1",
+   "published": "2026-12-12",
    "tags": [
-    "paper"
+    "paper",
+    "evaluation"
    ]
   },
   {
-   "id": "26704865ba4f1c54",
-   "title": "Honoring human rights defenders",
-   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "id": "6b47347d51fbf3ad",
+   "title": "Is insurance the answer?",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "published": "2026-12-10",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14",
    "tags": [
-    "labs"
+    "labs",
+    "agents"
    ]
   },
   {
@@ -348,34 +380,45 @@
    ]
   },
   {
-   "id": "cf110853a2fa5f53",
-   "title": "Training the next Olmo with Google Cloud TPUs",
+   "id": "00e8920eed20fc3b",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published": "2026-12-08",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "d144f5d457deb607",
+   "title": "The Open Data Behind Nemotron Models",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "published": "2026-12-10",
    "tags": [
     "open-source"
    ]
   },
   {
-   "id": "f602784558153c6a",
-   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich...",
+   "id": "861090cc0b1e8a45",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-   "published": "2026-12-02",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "published": "2026-12-05",
    "tags": [
     "research",
-    "fine-tuning"
+    "llm"
    ]
   },
   {
-   "id": "2466cfc30e40e056",
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+   "id": "3362af64c31619e8",
+   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -394,47 +437,50 @@
    ]
   },
   {
-   "id": "dbaec41e9d6e494a",
-   "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-   "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .",
+   "id": "760013eda01a6d4c",
+   "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+   "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+   "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
    "published": "2026-12-13",
    "tags": [
     "industry",
     "llm",
+    "fine-tuning",
     "reasoning"
    ]
   },
   {
-   "id": "abdd2b177845e02c",
-   "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
-   "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because...",
+   "id": "3c4c95eef6907a2d",
+   "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+   "summary": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.17262v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.18892v1",
+   "published": "2026-12-11",
    "tags": [
-    "paper"
+    "paper",
+    "evaluation"
    ]
   },
   {
-   "id": "ab651b4d43e461d6",
-   "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
-   "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate...",
+   "id": "f348b1ba51a92c1a",
+   "title": "Annealed Adaptive Rényi Divergence for High-dimensional Variational Inference",
+   "summary": "In Bayesian inference, variational methods based on the reverse Kullback-Leibler (KL) divergence are popular because they are easy to use and scale well to high dimensions. However, even with flexible variational distributions like normalizing flows, the reverse KL sometimes suffers from mode collapse and consequently fails to provide...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.17314v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.19714v1",
+   "published": "2026-12-12",
    "tags": [
-    "paper"
+    "paper",
+    "serving"
    ]
   },
   {
-   "id": "869e6acd58c424da",
-   "title": "Additional privacy information for Australian users",
-   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "id": "b14c2b6f4293d599",
+   "title": "How teams across MIXI build software with Codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "source": "OpenAI",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "published": "2026-12-10",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published": "2026-12-14",
    "tags": [
     "labs"
    ]
@@ -451,34 +497,44 @@
    ]
   },
   {
-   "id": "2a964702e794a8be",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "id": "5568840391b08b4b",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "published": "2026-12-10",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "published": "2026-12-01",
    "tags": [
-    "open-source",
-    "multimodal"
+    "labs"
    ]
   },
   {
-   "id": "a902aca8a5f3e37b",
-   "title": "BAIR at CoRL 2026",
-   "summary": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with...",
+   "id": "cf110853a2fa5f53",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "published": "2026-12-10",
+   "tags": [
+    "open-source"
+   ]
+  },
+  {
+   "id": "5889c97266021e43",
+   "title": "BAIR at NeurIPS 2026",
+   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
-   "published": "2026-11-09",
+   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+   "published": "2026-12-04",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "aa34c30b27d2190d",
-   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+   "id": "2466cfc30e40e056",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -498,51 +554,49 @@
    ]
   },
   {
-   "id": "bbcc7a3b2793fd48",
-   "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-   "summary": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost .",
+   "id": "0cbb7db22e603cbd",
+   "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+   "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
    "published": "2026-12-13",
    "tags": [
     "industry"
    ]
   },
   {
-   "id": "2027e1da57beaa96",
-   "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
-   "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth...",
+   "id": "4f13a14513f9c692",
+   "title": "Multi-Stream Residuals Carry Their Own Bias",
+   "summary": "Recent language models widen the residual connection into parallel streams read through learned gates. A small read gate is easily taken as a sign that a stream matters little. We find the opposite in a production Gated Residual model, Qwen3.8-Flash-Next, where the stream with the lowest read gate is the most costly to stop reading...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.17256v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.18878v1",
+   "published": "2026-12-11",
    "tags": [
     "paper",
-    "llm",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "267b160ed50fb1a7",
-   "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-   "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.17312v1",
-   "published": "2026-12-10",
-   "tags": [
-    "paper",
-    "serving"
-   ]
-  },
-  {
-   "id": "f21ee4ef23ad2b69",
-   "title": "Reconstructing molecular structures with AI",
-   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "published": "2026-12-10",
-   "tags": [
-    "labs",
     "llm"
+   ]
+  },
+  {
+   "id": "24ff366a5a35c49e",
+   "title": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+   "summary": "A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stochastic no-action trajectory and an action-dependent deviation from the same market history and initial noise. An action gate allows the...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.19711v1",
+   "published": "2026-12-12",
+   "tags": [
+    "paper",
+    "agents"
+   ]
+  },
+  {
+   "id": "9c6dcac455d4dd97",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -559,33 +613,47 @@
    ]
   },
   {
-   "id": "349bca1a08ccae47",
-   "title": "Phonon TTS now speaks 15 languages",
+   "id": "64c64f6e043c2a3e",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "published": "2026-12-01",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "2a964702e794a8be",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "published": "2026-12-10",
    "tags": [
-    "open-source"
+    "open-source",
+    "multimodal"
    ]
   },
   {
-   "id": "3974b95fa151f647",
-   "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
-   "summary": "Figure 1: CUDA-to-MLX optimization translation map. CUDA optimization knowledge can be translated into architecture-native MLX strategies rather than copied instruction-for-instruction. We face a new epoch in computing. Hardware is changing rapidly — not just faster GPUs, but a growing range of chips from different vendors, each with its...",
+   "id": "77160041c2df0cf4",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-   "published": "2026-07-29",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "published": "2026-12-03",
    "tags": [
-    "research"
+    "research",
+    "evaluation",
+    "agents"
    ]
   },
   {
-   "id": "5b1833f70796cba7",
-   "title": "A better way to identify unknown molecules",
-   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+   "id": "aa34c30b27d2190d",
+   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -603,107 +671,43 @@
    ]
   },
   {
-   "id": "f145a51b85540e34",
-   "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-   "summary": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appeared first on MarkTechPost .",
+   "id": "dbaec41e9d6e494a",
+   "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+   "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
-   "published": "2026-12-12",
+   "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+   "published": "2026-12-13",
    "tags": [
     "industry",
-    "llm"
+    "llm",
+    "reasoning"
    ]
   },
   {
-   "id": "aaf862354dddf526",
-   "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
-   "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where...",
+   "id": "09e8dcf03d67e28f",
+   "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+   "summary": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requires. Existing multi-turn safety benchmarks are...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.17253v1",
-   "published": "2026-12-10",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "2ba17e07da6a7a89",
-   "title": "Random Splits Overstate Knowledge Tracing",
-   "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.17303v1",
-   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.18852v1",
+   "published": "2026-12-11",
    "tags": [
     "paper",
-    "evaluation"
+    "llm",
+    "evaluation",
+    "safety"
    ]
   },
   {
-   "id": "550e879ddd76b94f",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "published": "2026-12-09",
+   "id": "de20c525be181930",
+   "title": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV",
+   "summary": "KV cache quantization in inference engines can break a model entirely: with every layer quantized, vLLM's TurboQuant (k3v4) and int4 and llama.cpp's q4_0 all drop Qwen2.5-7B from 80% to 0% on GSM8K. We trace these collapses to one cause: every key carries a large offset shared by all tokens, and the quantizer spends its range on it. To...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.19709v1",
+   "published": "2026-12-12",
    "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "bcf32450cab1acca",
-   "title": "Supercharging transformer residual connections",
-   "summary": "Algorithms & Theory",
-   "source": "Google Research",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "published": "2026-11-23",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "f213d469e56914e6",
-   "title": "Accelerating Color’s beta development with open models",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/color-speech",
-   "published": "2026-12-10",
-   "tags": [
-    "open-source"
-   ]
-  },
-  {
-   "id": "77d8925491368ef1",
-   "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
-   "summary": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img {...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
-   "published": "2026-07-26",
-   "tags": [
-    "research",
-    "llm"
-   ]
-  },
-  {
-   "id": "b5c44bff1a21e0b1",
-   "title": "Designing deep-learning models that require less memory and power when deployed",
-   "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-   "published": "2026-12-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "53ddef6230f10e58",
-   "title": "Building an AI Text Detector From Scratch",
-   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
-   "published": "2026-08-15",
-   "tags": [
-    "newsletter"
+    "paper",
+    "llm",
+    "serving"
    ]
   }
  ]
