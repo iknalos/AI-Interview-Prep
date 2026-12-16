@@ -1,15 +1,15 @@
 {
  "generated": "2026-12-16",
- "generatedAt": "2026-12-16T02:27:40+00:00",
- "sourceCount": 9,
+ "generatedAt": "2026-12-16T17:23:18+00:00",
+ "sourceCount": 10,
  "items": [
   {
-   "id": "3234257a61f6ade9",
-   "title": "The judgement bubble",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "id": "bab42aca1526c7eb",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published": "2026-12-15",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16",
    "tags": [
     "labs"
    ]
@@ -26,15 +26,25 @@
    ]
   },
   {
-   "id": "0eed3d618a97cbf6",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "id": "486cd75f8f63632e",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "19e31c1d63ba9b9d",
+   "title": "Hugging Face Memo Series",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "published": "2026-12-15",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published": "2026-12-16",
    "tags": [
-    "open-source",
-    "llm"
+    "open-source"
    ]
   },
   {
@@ -73,53 +83,53 @@
    ]
   },
   {
-   "id": "59e8352edf03351b",
-   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on...",
+   "id": "f4ffbb6ad48d129f",
+   "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+   "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
    "published": "2026-12-16",
    "tags": [
-    "industry",
-    "evaluation",
-    "agents"
+    "industry"
    ]
   },
   {
-   "id": "593d620b5ee3ce13",
-   "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-   "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from...",
+   "id": "b6f49222e9379c00",
+   "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+   "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.22959v1",
-   "published": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.25141v1",
+   "published": "2026-12-15",
    "tags": [
     "paper",
-    "llm",
-    "agents",
+    "fine-tuning",
+    "serving",
     "multimodal"
    ]
   },
   {
-   "id": "b9d56df6ddacb76d",
-   "title": "Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models",
-   "summary": "Computed torque control improves tracking by accounting for multibody dynamics, yet most robots rely on position control because real transmissions, including gear reductions, introduce backlash, vibration, and friction that break the linear current-to-torque relation. Moreover, joint torque sensors add cost, reduce joint stiffness, and...",
+   "id": "b7d50f0ea7d0de55",
+   "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+   "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.23672v1",
+   "url": "https://arxiv.org/abs/2612.25139v1",
    "published": "2026-12-15",
    "tags": [
-    "paper"
+    "paper",
+    "llm",
+    "evaluation",
+    "serving"
    ]
   },
   {
-   "id": "4474ad40f1555cd4",
-   "title": "Dynamic Weird Machine Programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "id": "4c652b4198480763",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published": "2026-12-15",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
@@ -134,14 +144,26 @@
    ]
   },
   {
-   "id": "ba2aeecae33d96a7",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "id": "c89a305ded372f40",
+   "title": "Lyria 4: Evolving music generation into co-production",
    "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "published": "2026-12-15",
    "tags": [
-    "open-source"
+    "labs"
+   ]
+  },
+  {
+   "id": "f258e33b5eb5e3ad",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "published": "2026-12-16",
+   "tags": [
+    "open-source",
+    "llm"
    ]
   },
   {
@@ -182,49 +204,50 @@
    ]
   },
   {
-   "id": "c30bf14f91e1cd09",
-   "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-   "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
+   "id": "45a35627bc7aa615",
+   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+   "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-   "published": "2026-12-15",
+   "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+   "published": "2026-12-16",
    "tags": [
-    "industry"
+    "industry",
+    "agents"
    ]
   },
   {
-   "id": "39683144d03e8297",
-   "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-   "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem...",
+   "id": "89296af3865fc7fe",
+   "title": "The Case for Machine Cognition",
+   "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.22952v1",
-   "published": "2026-12-14",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "1dc17bed836ad257",
-   "title": "StrWAEs to Invariant Representations",
-   "summary": "Autoencoders have become an indispensable tool for generative modeling and representation learning in high dimensions. Imposing structural constraints such as conditional independence in order to capture invariance of latent variables to nuisance information has been attempted through adding ad hoc penalties to the loss function mostly...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.23671v1",
+   "url": "https://arxiv.org/abs/2612.25135v1",
    "published": "2026-12-15",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "6276ecf02783ca15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "id": "129af846ed8a506b",
+   "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+   "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.25133v1",
+   "published": "2026-12-15",
+   "tags": [
+    "paper",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "4474ad40f1555cd4",
+   "title": "Dynamic Weird Machine Programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published": "2026-12-15",
    "tags": [
     "labs",
-    "agents"
+    "llm"
    ]
   },
   {
@@ -239,14 +262,26 @@
    ]
   },
   {
-   "id": "7b1a45eb0a6a905c",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "id": "c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
    "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "published": "2026-12-15",
    "tags": [
-    "open-source"
+    "labs"
+   ]
+  },
+  {
+   "id": "0eed3d618a97cbf6",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published": "2026-12-15",
+   "tags": [
+    "open-source",
+    "llm"
    ]
   },
   {
@@ -286,52 +321,49 @@
    ]
   },
   {
-   "id": "5ebed845beccbc59",
-   "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-   "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost .",
+   "id": "08dca12ebae5d27e",
+   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+   "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-   "published": "2026-12-15",
+   "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+   "published": "2026-12-16",
    "tags": [
     "industry",
-    "llm"
-   ]
-  },
-  {
-   "id": "63deffd8d14cfb24",
-   "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-   "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.22939v1",
-   "published": "2026-12-14",
-   "tags": [
-    "paper",
-    "llm",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "544b068c9a5e985c",
-   "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
-   "summary": "A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this. Because the EDA data generator is a staged, re-runnable flow, three such artifacts can be checked mechanically: stage...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.23670v1",
-   "published": "2026-12-15",
-   "tags": [
-    "paper",
     "evaluation"
    ]
   },
   {
-   "id": "b998739adf02806a",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "id": "a86603b642d637af",
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.25128v1",
    "published": "2026-12-15",
    "tags": [
-    "labs",
+    "paper",
     "llm"
+   ]
+  },
+  {
+   "id": "5a71484f65ba5286",
+   "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+   "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.25112v1",
+   "published": "2026-12-15",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "id": "3234257a61f6ade9",
+   "title": "The judgement bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -347,11 +379,22 @@
    ]
   },
   {
-   "id": "1c1029e3ac6adc66",
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "id": "ff2380d1c0771a9f",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "ba2aeecae33d96a7",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/diffusersjs",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "published": "2026-12-15",
    "tags": [
     "open-source"
@@ -393,51 +436,53 @@
    ]
   },
   {
-   "id": "a138f33e763883b7",
-   "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-   "summary": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. The post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) appeared first on MarkTechPost .",
+   "id": "59e8352edf03351b",
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-   "published": "2026-12-15",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "published": "2026-12-16",
    "tags": [
     "industry",
-    "serving",
+    "evaluation",
     "agents"
    ]
   },
   {
-   "id": "729a1f21c63fd26f",
-   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-   "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined...",
+   "id": "136d4a3b7f6b7992",
+   "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+   "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.22933v1",
-   "published": "2026-12-14",
-   "tags": [
-    "paper",
-    "llm",
-    "agents"
-   ]
-  },
-  {
-   "id": "bd3bcd3dc98ed52d",
-   "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
-   "summary": "Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples, but only over exchangeable units, which in physical-design data are neither samples nor tool runs. Samples form exact-duplicate clusters...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.23665v1",
+   "url": "https://arxiv.org/abs/2612.25092v1",
    "published": "2026-12-15",
    "tags": [
-    "paper"
+    "paper",
+    "llm"
    ]
   },
   {
-   "id": "596894ac2d3e333e",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "published": "2026-12-14",
+   "id": "e591668ed57b7c04",
+   "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+   "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.25084v1",
+   "published": "2026-12-15",
    "tags": [
-    "labs"
+    "paper",
+    "rag",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "6276ecf02783ca15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15",
+   "tags": [
+    "labs",
+    "agents"
    ]
   },
   {
@@ -452,15 +497,25 @@
    ]
   },
   {
-   "id": "a914997cff1f97cb",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "id": "34019ad7991090f0",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "7b1a45eb0a6a905c",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-small",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
    "published": "2026-12-15",
    "tags": [
-    "open-source",
-    "multimodal"
+    "open-source"
    ]
   },
   {
@@ -499,46 +554,46 @@
    ]
   },
   {
-   "id": "9ad7ac20150279a5",
-   "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-   "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost .",
+   "id": "c30bf14f91e1cd09",
+   "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+   "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-   "published": "2026-12-14",
+   "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+   "published": "2026-12-15",
    "tags": [
     "industry"
    ]
   },
   {
-   "id": "4d4ea67cf47c2159",
-   "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
-   "summary": "Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making up a tiny fraction of their pre-training distribution. How code-switching comes about in language models is not well understood. In this...",
+   "id": "2391554d10c3d25a",
+   "title": "Theta: A Foundation Model of Neural Networks",
+   "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.22901v1",
-   "published": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.25075v1",
+   "published": "2026-12-15",
    "tags": [
     "paper",
     "llm"
    ]
   },
   {
-   "id": "a13cb9fd232e309e",
-   "title": "InDIM: Compact Encoders for Indian Languages",
-   "summary": "Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large vocabularies. We present InDIM-small, a 32M-parameter encoder for 12 Indian languages and English. It pairs a 128K-piece Unigram...",
+   "id": "7d31c81f9aae0730",
+   "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
+   "summary": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in which a family of environments is indexed by a low-dimensional context that is unobserved at deployment. The standard...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.23664v1",
+   "url": "https://arxiv.org/abs/2612.25083v1",
    "published": "2026-12-15",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "250fe17bbcbb989e",
-   "title": "Meet Skydive",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "id": "b998739adf02806a",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive",
-   "published": "2026-12-14",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15",
    "tags": [
     "labs",
     "llm"
@@ -556,12 +611,23 @@
    ]
   },
   {
-   "id": "51f2b3cffcab07e4",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "id": "1bfd07aab824218a",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published": "2026-12-10",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "1c1029e3ac6adc66",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "published": "2026-12-11",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "published": "2026-12-15",
    "tags": [
     "open-source"
    ]
@@ -602,110 +668,40 @@
    ]
   },
   {
-   "id": "ffe58033dcf0ade9",
-   "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
-   "summary": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost .",
+   "id": "5ebed845beccbc59",
+   "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+   "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
-   "published": "2026-12-13",
+   "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+   "published": "2026-12-15",
    "tags": [
     "industry",
     "llm"
    ]
   },
   {
-   "id": "21b297f4cad9970e",
-   "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
-   "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed...",
+   "id": "9ec69984ad35ab20",
+   "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+   "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.22881v1",
-   "published": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.25069v1",
+   "published": "2026-12-15",
    "tags": [
     "paper",
     "llm",
-    "evaluation",
-    "reasoning"
+    "agents"
    ]
   },
   {
-   "id": "0d8575b18b02691a",
-   "title": "STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction",
-   "summary": "Sparse electroencephalography (EEG) montages reduce acquisition burden in affective analysis of responses to multimedia content, but make dense scalp-signal reconstruction underdetermined. We present Sparse-to-Dense Topology-Aware Residual Learning for EEG (STAR-EEG), a topology-guided prior-residual framework that combines an explicit...",
+   "id": "51d35f3f150df4c6",
+   "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+   "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.23663v1",
+   "url": "https://arxiv.org/abs/2612.25079v1",
    "published": "2026-12-15",
    "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "763f7b94f11864e5",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "published": "2026-12-14",
-   "tags": [
-    "labs",
-    "serving"
-   ]
-  },
-  {
-   "id": "040b9138c7904e7b",
-   "title": "Verifiable Social Reasoning for LLM Assistants",
-   "summary": "Generative AI",
-   "source": "Google Research",
-   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-   "published": "2026-11-25",
-   "tags": [
-    "research",
-    "llm",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "347d71f1c41d10e8",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "published": "2026-12-11",
-   "tags": [
-    "open-source"
-   ]
-  },
-  {
-   "id": "f602784558153c6a",
-   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-   "published": "2026-12-02",
-   "tags": [
-    "research",
-    "fine-tuning"
-   ]
-  },
-  {
-   "id": "5b1833f70796cba7",
-   "title": "A better way to identify unknown molecules",
-   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-   "published": "2026-12-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "53ddef6230f10e58",
-   "title": "Building an AI Text Detector From Scratch",
-   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
-   "published": "2026-08-15",
-   "tags": [
-    "newsletter"
+    "paper",
+    "evaluation"
    ]
   }
  ]
