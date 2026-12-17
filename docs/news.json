@@ -1,39 +1,29 @@
 {
- "generated": "2026-12-16",
- "generatedAt": "2026-12-16T17:23:18+00:00",
- "sourceCount": 10,
+ "generated": "2026-12-17",
+ "generatedAt": "2026-12-17T13:24:56+00:00",
+ "sourceCount": 9,
  "items": [
   {
-   "id": "bab42aca1526c7eb",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "id": "3bf7f4bcfffbb288",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "published": "2026-12-16",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17",
    "tags": [
-    "labs"
+    "labs",
+    "llm"
    ]
   },
   {
-   "id": "c47799078b661643",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "summary": "Algorithms & Theory",
+   "id": "1ba6720a6c94729f",
+   "title": "Building planetary resilience against disease outbreaks",
+   "summary": "Earth AI",
    "source": "Google Research",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "published": "2026-12-15",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "published": "2026-12-16",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "486cd75f8f63632e",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -83,75 +73,60 @@
    ]
   },
   {
-   "id": "f4ffbb6ad48d129f",
-   "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
-   "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
+   "id": "0883dc9eba5e9318",
+   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+   "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+   "published": "2026-12-17",
+   "tags": [
+    "industry",
+    "fine-tuning"
+   ]
+  },
+  {
+   "id": "aecf934a08a4a21a",
+   "title": "Sampling a Language Model by Perturbing Its Weights",
+   "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.27227v1",
    "published": "2026-12-16",
    "tags": [
-    "industry"
-   ]
-  },
-  {
-   "id": "b6f49222e9379c00",
-   "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-   "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.25141v1",
-   "published": "2026-12-15",
-   "tags": [
     "paper",
-    "fine-tuning",
-    "serving",
-    "multimodal"
+    "llm"
    ]
   },
   {
-   "id": "b7d50f0ea7d0de55",
-   "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-   "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested...",
+   "id": "e87c6df11b8d60c1",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.25139v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27220v1",
+   "published": "2026-12-16",
    "tags": [
-    "paper",
-    "llm",
-    "evaluation",
-    "serving"
+    "paper"
    ]
   },
   {
-   "id": "4c652b4198480763",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "id": "bab42aca1526c7eb",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "published": "2026-12-16",
    "tags": [
     "labs"
    ]
   },
   {
-   "id": "9142f0950fbe1f13",
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "summary": "Health & Bioscience",
+   "id": "c47799078b661643",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "summary": "Algorithms & Theory",
    "source": "Google Research",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "published": "2026-12-11",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "published": "2026-12-15",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "c89a305ded372f40",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -204,72 +179,63 @@
    ]
   },
   {
-   "id": "45a35627bc7aa615",
-   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-   "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
+   "id": "43bc8488a56b5637",
+   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+   "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-   "published": "2026-12-16",
+   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+   "published": "2026-12-17",
    "tags": [
     "industry",
+    "evaluation",
     "agents"
    ]
   },
   {
-   "id": "89296af3865fc7fe",
-   "title": "The Case for Machine Cognition",
-   "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and...",
+   "id": "a74feec7a3755be5",
+   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+   "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.25135v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27214v1",
+   "published": "2026-12-16",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "129af846ed8a506b",
-   "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-   "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and...",
+   "id": "4fa82777010227be",
+   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+   "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.25133v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27215v1",
+   "published": "2026-12-16",
    "tags": [
     "paper",
-    "evaluation"
+    "fine-tuning",
+    "serving",
+    "multimodal"
    ]
   },
   {
-   "id": "4474ad40f1555cd4",
-   "title": "Dynamic Weird Machine Programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "id": "4c652b4198480763",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published": "2026-12-15",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "94f28cd590f8a7ad",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "summary": "Climate & Sustainability",
-   "source": "Google Research",
-   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-   "published": "2026-12-08",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "c082269cff0e940c",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "published": "2026-12-15",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16",
    "tags": [
     "labs"
+   ]
+  },
+  {
+   "id": "9142f0950fbe1f13",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "summary": "Health & Bioscience",
+   "source": "Google Research",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "published": "2026-12-11",
+   "tags": [
+    "research"
    ]
   },
   {
@@ -321,36 +287,36 @@
    ]
   },
   {
-   "id": "08dca12ebae5d27e",
-   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-   "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens appeared first on MarkTechPost .",
+   "id": "1e5f1687cb0d36f4",
+   "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+   "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+   "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+   "published": "2026-12-17",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "id": "0ba273b43cc5e746",
+   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+   "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.27189v1",
    "published": "2026-12-16",
    "tags": [
-    "industry",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "a86603b642d637af",
-   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-   "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.25128v1",
-   "published": "2026-12-15",
-   "tags": [
     "paper",
-    "llm"
+    "llm",
+    "fine-tuning"
    ]
   },
   {
-   "id": "5a71484f65ba5286",
-   "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
-   "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness...",
+   "id": "aabb0a4e19a36658",
+   "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+   "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.25112v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27198v1",
+   "published": "2026-12-16",
    "tags": [
     "paper"
    ]
@@ -367,26 +333,14 @@
    ]
   },
   {
-   "id": "964880bd9fecdd7f",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "summary": "General Science",
+   "id": "94f28cd590f8a7ad",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "summary": "Climate & Sustainability",
    "source": "Google Research",
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "published": "2026-12-04",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "published": "2026-12-08",
    "tags": [
-    "research",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "ff2380d1c0771a9f",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
+    "research"
    ]
   },
   {
@@ -436,75 +390,65 @@
    ]
   },
   {
-   "id": "59e8352edf03351b",
-   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on...",
+   "id": "3a470a77fb9149c1",
+   "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+   "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-   "published": "2026-12-16",
+   "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+   "published": "2026-12-17",
    "tags": [
     "industry",
-    "evaluation",
-    "agents"
+    "multimodal"
    ]
   },
   {
-   "id": "136d4a3b7f6b7992",
-   "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-   "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token...",
+   "id": "6b12ca68d702ce9e",
+   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+   "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.25092v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27167v1",
+   "published": "2026-12-16",
    "tags": [
     "paper",
+    "llm",
+    "agents",
+    "safety"
+   ]
+  },
+  {
+   "id": "6117b10731e56992",
+   "title": "Feature Selection for Trajectory Inference",
+   "summary": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain only a few signals that actually drive the trajectory. To...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.27113v1",
+   "published": "2026-12-16",
+   "tags": [
+    "paper",
+    "serving"
+   ]
+  },
+  {
+   "id": "4474ad40f1555cd4",
+   "title": "Dynamic Weird Machine Programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15",
+   "tags": [
+    "labs",
     "llm"
    ]
   },
   {
-   "id": "e591668ed57b7c04",
-   "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-   "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.25084v1",
-   "published": "2026-12-15",
-   "tags": [
-    "paper",
-    "rag",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "6276ecf02783ca15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "published": "2026-12-15",
-   "tags": [
-    "labs",
-    "agents"
-   ]
-  },
-  {
-   "id": "eb8cf1f971d13e98",
-   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-   "summary": "Generative AI",
+   "id": "964880bd9fecdd7f",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "summary": "General Science",
    "source": "Google Research",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "published": "2026-12-03",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "published": "2026-12-04",
    "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "34019ad7991090f0",
-   "title": "Easing power grid congestion",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "published": "2026-12-11",
-   "tags": [
-    "labs"
+    "research",
+    "reasoning"
    ]
   },
   {
@@ -554,71 +498,61 @@
    ]
   },
   {
-   "id": "c30bf14f91e1cd09",
-   "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-   "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
+   "id": "f4ffbb6ad48d129f",
+   "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+   "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-   "published": "2026-12-15",
+   "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+   "published": "2026-12-16",
    "tags": [
     "industry"
    ]
   },
   {
-   "id": "2391554d10c3d25a",
-   "title": "Theta: A Foundation Model of Neural Networks",
-   "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000...",
+   "id": "8f9e52fbe388a5ad",
+   "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+   "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.25075v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27149v1",
+   "published": "2026-12-16",
    "tags": [
     "paper",
     "llm"
    ]
   },
   {
-   "id": "7d31c81f9aae0730",
-   "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
-   "summary": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in which a family of environments is indexed by a low-dimensional context that is unobserved at deployment. The standard...",
+   "id": "9a4987386b463da8",
+   "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+   "summary": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.25083v1",
-   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.27067v1",
+   "published": "2026-12-16",
    "tags": [
-    "paper"
+    "paper",
+    "agents"
    ]
   },
   {
-   "id": "b998739adf02806a",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "id": "6276ecf02783ca15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
    "published": "2026-12-15",
    "tags": [
     "labs",
-    "llm"
+    "agents"
    ]
   },
   {
-   "id": "ea67f2ffed49b156",
-   "title": "Bringing climate risk into focus with GenFocal",
-   "summary": "Climate & Sustainability",
+   "id": "eb8cf1f971d13e98",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "summary": "Generative AI",
    "source": "Google Research",
-   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-   "published": "2026-11-30",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "published": "2026-12-03",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "1bfd07aab824218a",
-   "title": "Accurate, robust transcription for real-world audio",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "published": "2026-12-10",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -668,40 +602,107 @@
    ]
   },
   {
-   "id": "5ebed845beccbc59",
-   "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-   "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost .",
+   "id": "45a35627bc7aa615",
+   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+   "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-   "published": "2026-12-15",
+   "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+   "published": "2026-12-16",
    "tags": [
     "industry",
-    "llm"
-   ]
-  },
-  {
-   "id": "9ec69984ad35ab20",
-   "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-   "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.25069v1",
-   "published": "2026-12-15",
-   "tags": [
-    "paper",
-    "llm",
     "agents"
    ]
   },
   {
-   "id": "51d35f3f150df4c6",
-   "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
-   "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We argue that multiscale scientific...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.25079v1",
-   "published": "2026-12-15",
+   "id": "8691cdcb5ced0953",
+   "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+   "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.27116v1",
+   "published": "2026-12-16",
    "tags": [
     "paper",
-    "evaluation"
+    "llm"
+   ]
+  },
+  {
+   "id": "f7f945bd674c2c08",
+   "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+   "summary": "In the bootstrap search-and-learn setting, an algorithm must learn to solve a set of unsolved problems using a search procedure guided by learnt policies or heuristics. In this setting, Levin Tree Search (LTS) has proved effective on challenging combinatorial domains such as Rubik's Cube, Sokoban, and the Sliding Tile Puzzle (STP). We...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.27053v1",
+   "published": "2026-12-16",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "id": "b998739adf02806a",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "ea67f2ffed49b156",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "published": "2026-11-30",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "a914997cff1f97cb",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "published": "2026-12-15",
+   "tags": [
+    "open-source",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "f602784558153c6a",
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "published": "2026-12-02",
+   "tags": [
+    "research",
+    "fine-tuning"
+   ]
+  },
+  {
+   "id": "5b1833f70796cba7",
+   "title": "A better way to identify unknown molecules",
+   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "published": "2026-12-09",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "53ddef6230f10e58",
+   "title": "Building an AI Text Detector From Scratch",
+   "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
+   "published": "2026-08-15",
+   "tags": [
+    "newsletter"
    ]
   }
  ]
