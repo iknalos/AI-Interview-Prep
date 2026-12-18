@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-17",
- "generatedAt": "2026-12-17T13:24:56+00:00",
+ "generated": "2026-12-18",
+ "generatedAt": "2026-12-18T12:58:40+00:00",
  "sourceCount": 9,
  "items": [
   {
-   "id": "3bf7f4bcfffbb288",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "id": "7379159793efdd5e",
+   "title": "Global post-election report",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perfectted",
+   "url": "https://openai.com/index/global-post-election-report",
    "published": "2026-12-17",
    "tags": [
     "labs",
@@ -27,12 +27,12 @@
    ]
   },
   {
-   "id": "19e31c1d63ba9b9d",
-   "title": "Hugging Face Memo Series",
+   "id": "e86c773126ef292a",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "published": "2026-12-16",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published": "2026-12-18",
    "tags": [
     "open-source"
    ]
@@ -50,12 +50,12 @@
    ]
   },
   {
-   "id": "7f52488a4b75ce2e",
-   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+   "id": "4f53b7c642df2c03",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-   "published": "2026-12-14",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "published": "2026-12-17",
    "tags": [
     "research"
    ]
@@ -73,36 +73,145 @@
    ]
   },
   {
-   "id": "0883dc9eba5e9318",
-   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-   "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
+   "id": "49d4de9caf16240a",
+   "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+   "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-   "published": "2026-12-17",
+   "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+   "published": "2026-12-18",
    "tags": [
     "industry",
-    "fine-tuning"
+    "agents"
    ]
   },
   {
-   "id": "aecf934a08a4a21a",
-   "title": "Sampling a Language Model by Perturbing Its Weights",
-   "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a...",
+   "id": "0810df905a0058af",
+   "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+   "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.27227v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29450v1",
+   "published": "2026-12-17",
    "tags": [
     "paper",
+    "rag",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "356fd500ae131230",
+   "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+   "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.29447v1",
+   "published": "2026-12-17",
+   "tags": [
+    "paper",
+    "rag"
+   ]
+  },
+  {
+   "id": "3bf7f4bcfffbb288",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17",
+   "tags": [
+    "labs",
     "llm"
    ]
   },
   {
-   "id": "e87c6df11b8d60c1",
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-   "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In...",
+   "id": "c47799078b661643",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "published": "2026-12-15",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "826ff95d406e8277",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "published": "2026-12-17",
+   "tags": [
+    "open-source",
+    "llm",
+    "serving"
+   ]
+  },
+  {
+   "id": "b6c654697312b51b",
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "published": "2026-12-14",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "7f52488a4b75ce2e",
+   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+   "published": "2026-12-14",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "950ac38f23f2d5a7",
+   "title": "Understanding Positional Embeddings in Modern LLMs",
+   "summary": "The Methods Behind How LLMs Represent Token Positions",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "published": "2026-11-15",
+   "tags": [
+    "newsletter",
+    "rag",
+    "llm"
+   ]
+  },
+  {
+   "id": "0e93a504389bdb38",
+   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+   "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+   "published": "2026-12-18",
+   "tags": [
+    "industry",
+    "llm"
+   ]
+  },
+  {
+   "id": "225eafb2bf22a282",
+   "title": "Joint Discrete Diffusion",
+   "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.29437v1",
+   "published": "2026-12-17",
+   "tags": [
+    "paper",
+    "llm",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "5fd207dc18f317c1",
+   "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+   "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.27220v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29435v1",
+   "published": "2026-12-17",
    "tags": [
     "paper"
    ]
@@ -119,35 +228,34 @@
    ]
   },
   {
-   "id": "c47799078b661643",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "summary": "Algorithms & Theory",
+   "id": "9142f0950fbe1f13",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "summary": "Health & Bioscience",
    "source": "Google Research",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "published": "2026-12-15",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "published": "2026-12-11",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "f258e33b5eb5e3ad",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "id": "f4110be563fa6a85",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "published": "2026-12-16",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "published": "2026-12-17",
    "tags": [
-    "open-source",
-    "llm"
+    "open-source"
    ]
   },
   {
-   "id": "b6c654697312b51b",
-   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in...",
+   "id": "4bc087cc520676f1",
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
-   "published": "2026-12-14",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "published": "2026-12-13",
    "tags": [
     "research"
    ]
@@ -166,113 +274,6 @@
    ]
   },
   {
-   "id": "950ac38f23f2d5a7",
-   "title": "Understanding Positional Embeddings in Modern LLMs",
-   "summary": "The Methods Behind How LLMs Represent Token Positions",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-   "published": "2026-11-15",
-   "tags": [
-    "newsletter",
-    "rag",
-    "llm"
-   ]
-  },
-  {
-   "id": "43bc8488a56b5637",
-   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-   "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost...",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-   "published": "2026-12-17",
-   "tags": [
-    "industry",
-    "evaluation",
-    "agents"
-   ]
-  },
-  {
-   "id": "a74feec7a3755be5",
-   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-   "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.27214v1",
-   "published": "2026-12-16",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "4fa82777010227be",
-   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-   "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.27215v1",
-   "published": "2026-12-16",
-   "tags": [
-    "paper",
-    "fine-tuning",
-    "serving",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "4c652b4198480763",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
-   "id": "9142f0950fbe1f13",
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "summary": "Health & Bioscience",
-   "source": "Google Research",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "published": "2026-12-11",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "0eed3d618a97cbf6",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "published": "2026-12-15",
-   "tags": [
-    "open-source",
-    "llm"
-   ]
-  },
-  {
-   "id": "4bc087cc520676f1",
-   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-   "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-   "published": "2026-12-13",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "952bc51ddad6ecca",
-   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-   "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-   "published": "2026-12-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
    "id": "d1a3b4fa5d93fb49",
    "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
    "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
@@ -287,47 +288,46 @@
    ]
   },
   {
-   "id": "1e5f1687cb0d36f4",
-   "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-   "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
+   "id": "84574dbde8cf7ef7",
+   "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+   "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-   "published": "2026-12-17",
+   "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "published": "2026-12-18",
    "tags": [
-    "industry"
+    "industry",
+    "agents"
    ]
   },
   {
-   "id": "0ba273b43cc5e746",
-   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-   "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem...",
+   "id": "074f854b1c47a9cd",
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.27189v1",
-   "published": "2026-12-16",
-   "tags": [
-    "paper",
-    "llm",
-    "fine-tuning"
-   ]
-  },
-  {
-   "id": "aabb0a4e19a36658",
-   "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-   "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.27198v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29421v1",
+   "published": "2026-12-17",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "3234257a61f6ade9",
-   "title": "The judgement bubble",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "id": "fd56cc997f8e3097",
+   "title": "Hybrid Analytic Differentiability for Physics Simulation",
+   "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.29429v1",
+   "published": "2026-12-17",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "id": "4c652b4198480763",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published": "2026-12-15",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16",
    "tags": [
     "labs"
    ]
@@ -344,14 +344,15 @@
    ]
   },
   {
-   "id": "ba2aeecae33d96a7",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "id": "2521eacaea280db2",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "published": "2026-12-15",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "published": "2026-12-17",
    "tags": [
-    "open-source"
+    "open-source",
+    "evaluation"
    ]
   },
   {
@@ -367,11 +368,11 @@
    ]
   },
   {
-   "id": "3362af64c31619e8",
-   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+   "id": "952bc51ddad6ecca",
+   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+   "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -390,53 +391,50 @@
    ]
   },
   {
-   "id": "3a470a77fb9149c1",
-   "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-   "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost .",
+   "id": "747d94317bcda00b",
+   "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+   "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+   "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
    "published": "2026-12-17",
    "tags": [
     "industry",
-    "multimodal"
+    "agents"
    ]
   },
   {
-   "id": "6b12ca68d702ce9e",
-   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-   "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other...",
+   "id": "6c7f8a14836c462b",
+   "title": "Executable annotations of SAE features",
+   "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.27167v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29416v1",
+   "published": "2026-12-17",
    "tags": [
     "paper",
     "llm",
-    "agents",
-    "safety"
+    "evaluation"
    ]
   },
   {
-   "id": "6117b10731e56992",
-   "title": "Feature Selection for Trajectory Inference",
-   "summary": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain only a few signals that actually drive the trajectory. To...",
+   "id": "dd63edc264291b90",
+   "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+   "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.27113v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29405v1",
+   "published": "2026-12-17",
    "tags": [
-    "paper",
-    "serving"
+    "paper"
    ]
   },
   {
-   "id": "4474ad40f1555cd4",
-   "title": "Dynamic Weird Machine Programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "id": "3234257a61f6ade9",
+   "title": "The judgement bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "url": "https://openai.com/index/the-judgement-bubble",
    "published": "2026-12-15",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
@@ -452,14 +450,15 @@
    ]
   },
   {
-   "id": "7b1a45eb0a6a905c",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "id": "824bc9422260b81c",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "published": "2026-12-15",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "published": "2026-12-17",
    "tags": [
-    "open-source"
+    "open-source",
+    "fine-tuning"
    ]
   },
   {
@@ -474,11 +473,11 @@
    ]
   },
   {
-   "id": "2466cfc30e40e056",
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+   "id": "3362af64c31619e8",
+   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -498,50 +497,53 @@
    ]
   },
   {
-   "id": "f4ffbb6ad48d129f",
-   "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
-   "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
+   "id": "0883dc9eba5e9318",
+   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+   "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
-   "published": "2026-12-16",
+   "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+   "published": "2026-12-17",
    "tags": [
-    "industry"
+    "industry",
+    "fine-tuning"
    ]
   },
   {
-   "id": "8f9e52fbe388a5ad",
-   "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
-   "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect...",
+   "id": "dc7abcbaa11eec27",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.27149v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29415v1",
+   "published": "2026-12-17",
    "tags": [
     "paper",
-    "llm"
+    "serving",
+    "multimodal"
    ]
   },
   {
-   "id": "9a4987386b463da8",
-   "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-   "summary": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address...",
+   "id": "ea55e5300a864c18",
+   "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+   "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.27067v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29403v1",
+   "published": "2026-12-17",
    "tags": [
     "paper",
-    "agents"
+    "evaluation",
+    "reasoning"
    ]
   },
   {
-   "id": "6276ecf02783ca15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "id": "4474ad40f1555cd4",
+   "title": "Dynamic Weird Machine Programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published": "2026-12-15",
    "tags": [
     "labs",
-    "agents"
+    "llm"
    ]
   },
   {
@@ -556,12 +558,12 @@
    ]
   },
   {
-   "id": "1c1029e3ac6adc66",
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "id": "19e31c1d63ba9b9d",
+   "title": "Hugging Face Memo Series",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "published": "2026-12-15",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published": "2026-12-16",
    "tags": [
     "open-source"
    ]
@@ -580,11 +582,11 @@
    ]
   },
   {
-   "id": "aa34c30b27d2190d",
-   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+   "id": "2466cfc30e40e056",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
@@ -602,50 +604,52 @@
    ]
   },
   {
-   "id": "45a35627bc7aa615",
-   "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-   "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
+   "id": "43bc8488a56b5637",
+   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+   "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-   "published": "2026-12-16",
+   "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+   "published": "2026-12-17",
    "tags": [
     "industry",
+    "evaluation",
     "agents"
    ]
   },
   {
-   "id": "8691cdcb5ced0953",
-   "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
-   "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover...",
+   "id": "98509a072dd9dae0",
+   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+   "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.27116v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29410v1",
+   "published": "2026-12-17",
    "tags": [
     "paper",
-    "llm"
+    "llm",
+    "evaluation"
    ]
   },
   {
-   "id": "f7f945bd674c2c08",
-   "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
-   "summary": "In the bootstrap search-and-learn setting, an algorithm must learn to solve a set of unsolved problems using a search procedure guided by learnt policies or heuristics. In this setting, Levin Tree Search (LTS) has proved effective on challenging combinatorial domains such as Rubik's Cube, Sokoban, and the Sliding Tile Puzzle (STP). We...",
+   "id": "0909c9b38e308bf2",
+   "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+   "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.27053v1",
-   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.29398v1",
+   "published": "2026-12-17",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "b998739adf02806a",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "id": "6276ecf02783ca15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
    "published": "2026-12-15",
    "tags": [
     "labs",
-    "llm"
+    "agents"
    ]
   },
   {
@@ -660,15 +664,15 @@
    ]
   },
   {
-   "id": "a914997cff1f97cb",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "id": "f258e33b5eb5e3ad",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "published": "2026-12-15",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "published": "2026-12-16",
    "tags": [
     "open-source",
-    "multimodal"
+    "llm"
    ]
   },
   {
@@ -684,11 +688,11 @@
    ]
   },
   {
-   "id": "5b1833f70796cba7",
-   "title": "A better way to identify unknown molecules",
-   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+   "id": "aa34c30b27d2190d",
+   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
    "published": "2026-12-09",
    "tags": [
     "research"
