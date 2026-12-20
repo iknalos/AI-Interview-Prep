@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19",
- "generatedAt": "2026-12-19T12:28:34+00:00",
- "sourceCount": 10,
+ "generated": "2026-12-20",
+ "generatedAt": "2026-12-20T12:34:56+00:00",
+ "sourceCount": 9,
  "items": [
   {
    "id": "7937d54a3be5daec",
@@ -24,17 +24,6 @@
    "published": "2026-12-18",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "1b0d3f6ab7d7354b",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -72,27 +61,29 @@
    ]
   },
   {
-   "id": "736ec04c41408deb",
-   "title": "How US and Chinese LLMs Build on Each Other",
-   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "id": "2c0895affed9b139",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "summary": "December 2026 LLM Research Roundup",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "published": "2026-12-12",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "published": "2026-12-19",
    "tags": [
     "newsletter",
     "llm"
    ]
   },
   {
-   "id": "42c86b39ca8d8416",
-   "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-   "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
+   "id": "c44dcadb7c63786b",
+   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-   "published": "2026-12-19",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "published": "2026-12-20",
    "tags": [
     "industry",
-    "reasoning"
+    "llm",
+    "fine-tuning",
+    "agents"
    ]
   },
   {
@@ -144,17 +135,6 @@
    ]
   },
   {
-   "id": "486cd75f8f63632e",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "2bce7c1a02278a90",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "summary": "",
@@ -191,29 +171,27 @@
    ]
   },
   {
-   "id": "950ac38f23f2d5a7",
-   "title": "Understanding Positional Embeddings in Modern LLMs",
-   "summary": "The Methods Behind How LLMs Represent Token Positions",
+   "id": "736ec04c41408deb",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-   "published": "2026-11-15",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "published": "2026-12-12",
    "tags": [
     "newsletter",
-    "rag",
     "llm"
    ]
   },
   {
-   "id": "9af0d333f216a241",
-   "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-   "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost .",
+   "id": "f06dbd23f18916e1",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
    "published": "2026-12-19",
    "tags": [
     "industry",
-    "agents",
-    "multimodal"
+    "llm"
    ]
   },
   {
@@ -264,17 +242,6 @@
    ]
   },
   {
-   "id": "c89a305ded372f40",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "826ff95d406e8277",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "summary": "",
@@ -310,29 +277,29 @@
    ]
   },
   {
-   "id": "d1a3b4fa5d93fb49",
-   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
-   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+   "id": "950ac38f23f2d5a7",
+   "title": "Understanding Positional Embeddings in Modern LLMs",
+   "summary": "The Methods Behind How LLMs Represent Token Positions",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-   "published": "2026-10-24",
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "published": "2026-11-15",
    "tags": [
     "newsletter",
-    "fine-tuning",
-    "evaluation",
-    "serving"
+    "rag",
+    "llm"
    ]
   },
   {
-   "id": "49167c4c1b3f201d",
-   "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-   "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
+   "id": "3a6f364700794d73",
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-   "published": "2026-12-18",
+   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+   "published": "2026-12-19",
    "tags": [
     "industry",
-    "rag"
+    "agents",
+    "multimodal"
    ]
   },
   {
@@ -381,17 +348,6 @@
    ]
   },
   {
-   "id": "c082269cff0e940c",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "f4110be563fa6a85",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "summary": "",
@@ -428,27 +384,29 @@
    ]
   },
   {
-   "id": "9ccfb6a6858541d5",
-   "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
-   "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
+   "id": "d1a3b4fa5d93fb49",
+   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
-   "published": "2026-09-29",
+   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+   "published": "2026-10-24",
    "tags": [
     "newsletter",
-    "llm"
+    "fine-tuning",
+    "evaluation",
+    "serving"
    ]
   },
   {
-   "id": "49d4de9caf16240a",
-   "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-   "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
+   "id": "42c86b39ca8d8416",
+   "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+   "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-   "published": "2026-12-18",
+   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "published": "2026-12-19",
    "tags": [
     "industry",
-    "agents"
+    "reasoning"
    ]
   },
   {
@@ -499,17 +457,6 @@
    ]
   },
   {
-   "id": "ff2380d1c0771a9f",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "2521eacaea280db2",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "summary": "",
@@ -544,28 +491,28 @@
    ]
   },
   {
-   "id": "44084287147f6737",
-   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
+   "id": "9ccfb6a6858541d5",
+   "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
+   "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-   "published": "2026-09-09",
+   "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+   "published": "2026-09-29",
    "tags": [
     "newsletter",
-    "llm",
-    "reasoning"
+    "llm"
    ]
   },
   {
-   "id": "0e93a504389bdb38",
-   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-   "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .",
+   "id": "9af0d333f216a241",
+   "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+   "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-   "published": "2026-12-18",
+   "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+   "published": "2026-12-19",
    "tags": [
     "industry",
-    "llm"
+    "agents",
+    "multimodal"
    ]
   },
   {
@@ -618,17 +565,6 @@
    ]
   },
   {
-   "id": "34019ad7991090f0",
-   "title": "Easing power grid congestion",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "published": "2026-12-11",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "824bc9422260b81c",
    "title": "SmolSwarm: learning to collaborate through self-distillation",
    "summary": "",
@@ -665,26 +601,28 @@
    ]
   },
   {
-   "id": "df5399c7f9d2448e",
-   "title": "How Claude Watermarks AI-Generated Text",
-   "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
+   "id": "44084287147f6737",
+   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
+   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
-   "published": "2026-08-22",
+   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+   "published": "2026-09-09",
    "tags": [
-    "newsletter"
+    "newsletter",
+    "llm",
+    "reasoning"
    ]
   },
   {
-   "id": "84574dbde8cf7ef7",
-   "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-   "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost .",
+   "id": "49167c4c1b3f201d",
+   "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+   "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
    "published": "2026-12-18",
    "tags": [
     "industry",
-    "agents"
+    "rag"
    ]
   },
   {
@@ -709,6 +647,74 @@
    "published": "2026-12-17",
    "tags": [
     "paper"
+   ]
+  },
+  {
+   "id": "d89c0cd582d77935",
+   "title": "From better models to faster inference with Etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18",
+   "tags": [
+    "labs",
+    "serving"
+   ]
+  },
+  {
+   "id": "94f28cd590f8a7ad",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "published": "2026-12-08",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "19e31c1d63ba9b9d",
+   "title": "Hugging Face Memo Series",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published": "2026-12-16",
+   "tags": [
+    "open-source"
+   ]
+  },
+  {
+   "id": "f602784558153c6a",
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "published": "2026-12-02",
+   "tags": [
+    "research",
+    "fine-tuning"
+   ]
+  },
+  {
+   "id": "2466cfc30e40e056",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "published": "2026-12-09",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "df5399c7f9d2448e",
+   "title": "How Claude Watermarks AI-Generated Text",
+   "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
+   "published": "2026-08-22",
+   "tags": [
+    "newsletter"
    ]
   }
  ]
