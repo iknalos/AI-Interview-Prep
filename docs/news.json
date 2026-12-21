@@ -1,18 +1,17 @@
 {
- "generated": "2026-12-20",
- "generatedAt": "2026-12-20T12:34:56+00:00",
+ "generated": "2026-12-21",
+ "generatedAt": "2026-12-21T15:44:18+00:00",
  "sourceCount": 9,
  "items": [
   {
-   "id": "7937d54a3be5daec",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "id": "6c6bf9729b708b2e",
+   "title": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18",
+   "url": "https://openai.com/index/voyager",
+   "published": "2026-12-21",
    "tags": [
-    "labs",
-    "agents"
+    "labs"
    ]
   },
   {
@@ -73,51 +72,50 @@
    ]
   },
   {
-   "id": "c44dcadb7c63786b",
-   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
+   "id": "79ba747c37d55b6c",
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-   "published": "2026-12-20",
+   "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "published": "2026-12-21",
    "tags": [
     "industry",
     "llm",
-    "fine-tuning",
     "agents"
    ]
   },
   {
-   "id": "0810df905a0058af",
-   "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-   "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc...",
+   "id": "ab6c307bf20e59b2",
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.29450v1",
-   "published": "2026-12-17",
-   "tags": [
-    "paper",
-    "rag",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "356fd500ae131230",
-   "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-   "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.29447v1",
-   "published": "2026-12-17",
-   "tags": [
-    "paper",
-    "rag"
-   ]
-  },
-  {
-   "id": "d7e1ba763c15f50e",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "url": "https://arxiv.org/abs/2612.31328v1",
    "published": "2026-12-18",
+   "tags": [
+    "paper",
+    "llm",
+    "evaluation",
+    "agents"
+   ]
+  },
+  {
+   "id": "42007109317d89a3",
+   "title": "CaRP: Confidence and Reliability in Parsing",
+   "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.31361v1",
+   "published": "2026-12-18",
+   "tags": [
+    "paper"
+   ]
+  },
+  {
+   "id": "161319e6b534ba7a",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21",
    "tags": [
     "labs",
     "llm"
@@ -183,48 +181,50 @@
    ]
   },
   {
-   "id": "f06dbd23f18916e1",
-   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-   "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+   "id": "888e8a64d740172c",
+   "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+   "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-   "published": "2026-12-19",
+   "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+   "published": "2026-12-20",
    "tags": [
     "industry",
+    "agents",
+    "safety"
+   ]
+  },
+  {
+   "id": "a438eb757e32e556",
+   "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+   "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.31244v1",
+   "published": "2026-12-18",
+   "tags": [
+    "paper",
     "llm"
    ]
   },
   {
-   "id": "225eafb2bf22a282",
-   "title": "Joint Discrete Diffusion",
-   "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.29437v1",
-   "published": "2026-12-17",
+   "id": "79ea3e990297b9a8",
+   "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+   "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.31360v1",
+   "published": "2026-12-18",
    "tags": [
     "paper",
-    "llm",
-    "multimodal"
+    "fine-tuning",
+    "evaluation"
    ]
   },
   {
-   "id": "5fd207dc18f317c1",
-   "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-   "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.29435v1",
-   "published": "2026-12-17",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "3aeade938fbaf241",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "id": "f63c4d8b71c53fa6",
+   "title": "The next generation of game development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "published": "2026-12-18",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21",
    "tags": [
     "labs",
     "llm"
@@ -290,50 +290,54 @@
    ]
   },
   {
-   "id": "3a6f364700794d73",
-   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
+   "id": "c44dcadb7c63786b",
+   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-   "published": "2026-12-19",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "published": "2026-12-20",
    "tags": [
     "industry",
-    "agents",
-    "multimodal"
+    "llm",
+    "fine-tuning",
+    "agents"
    ]
   },
   {
-   "id": "074f854b1c47a9cd",
-   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-   "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene...",
+   "id": "76027cae073a61e1",
+   "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+   "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.29421v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31243v1",
+   "published": "2026-12-18",
    "tags": [
-    "paper"
+    "paper",
+    "fine-tuning",
+    "agents",
+    "safety"
    ]
   },
   {
-   "id": "fd56cc997f8e3097",
-   "title": "Hybrid Analytic Differentiability for Physics Simulation",
-   "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward...",
+   "id": "3f8a831ab89c8e92",
+   "title": "Optimal Sequential Calibration",
+   "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.29429v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31356v1",
+   "published": "2026-12-18",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "82e2ef08ecd121b5",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "id": "7937d54a3be5daec",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
    "published": "2026-12-18",
    "tags": [
     "labs",
-    "llm"
+    "agents"
    ]
   },
   {
@@ -398,47 +402,47 @@
    ]
   },
   {
-   "id": "42c86b39ca8d8416",
-   "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-   "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
+   "id": "f06dbd23f18916e1",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
    "published": "2026-12-19",
    "tags": [
     "industry",
-    "reasoning"
+    "llm"
    ]
   },
   {
-   "id": "6c7f8a14836c462b",
-   "title": "Executable annotations of SAE features",
-   "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature...",
+   "id": "a85abd2deba38516",
+   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+   "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3)...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.29416v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31221v1",
+   "published": "2026-12-18",
    "tags": [
     "paper",
-    "llm",
+    "rag",
     "evaluation"
    ]
   },
   {
-   "id": "dd63edc264291b90",
-   "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
-   "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door...",
+   "id": "6f4ec94600bcc236",
+   "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+   "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.29405v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31348v1",
+   "published": "2026-12-18",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "d0c14dbf5a76a849",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "id": "d7e1ba763c15f50e",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "published": "2026-12-18",
    "tags": [
     "labs",
@@ -503,11 +507,11 @@
    ]
   },
   {
-   "id": "9af0d333f216a241",
-   "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-   "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost .",
+   "id": "3a6f364700794d73",
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
    "published": "2026-12-19",
    "tags": [
     "industry",
@@ -516,37 +520,35 @@
    ]
   },
   {
-   "id": "dc7abcbaa11eec27",
-   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-   "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o...",
+   "id": "2075e2ff21e6aa77",
+   "title": "Easy Scaling with Batched Transformers",
+   "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.29415v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31170v1",
+   "published": "2026-12-18",
    "tags": [
     "paper",
-    "serving",
-    "multimodal"
+    "llm"
    ]
   },
   {
-   "id": "ea55e5300a864c18",
-   "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-   "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over...",
+   "id": "6e200de983a12ba0",
+   "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+   "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecules have a training neighbor within one...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.29403v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31335v1",
+   "published": "2026-12-18",
    "tags": [
     "paper",
-    "evaluation",
-    "reasoning"
+    "evaluation"
    ]
   },
   {
-   "id": "73dd2a7b8870ab58",
-   "title": "Market beyond your means",
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "id": "3aeade938fbaf241",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "published": "2026-12-18",
    "tags": [
     "labs",
@@ -614,51 +616,51 @@
    ]
   },
   {
-   "id": "49167c4c1b3f201d",
-   "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-   "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
+   "id": "42c86b39ca8d8416",
+   "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+   "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-   "published": "2026-12-18",
+   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "published": "2026-12-19",
    "tags": [
     "industry",
-    "rag"
+    "reasoning"
    ]
   },
   {
-   "id": "98509a072dd9dae0",
-   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-   "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the...",
+   "id": "e45a86a18d4c33e7",
+   "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+   "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.29410v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31152v1",
+   "published": "2026-12-18",
    "tags": [
     "paper",
     "llm",
-    "evaluation"
+    "multimodal"
    ]
   },
   {
-   "id": "0909c9b38e308bf2",
-   "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-   "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework...",
+   "id": "66b3eef01a675fee",
+   "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+   "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean discrepancy (MMD) of a signature kernel for...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.29398v1",
-   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.31333v1",
+   "published": "2026-12-18",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "d89c0cd582d77935",
-   "title": "From better models to faster inference with Etched",
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "id": "73dd2a7b8870ab58",
+   "title": "Market beyond your means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
+   "url": "https://openai.com/index/market-beyond-your-means",
    "published": "2026-12-18",
    "tags": [
     "labs",
-    "serving"
+    "llm"
    ]
   },
   {
