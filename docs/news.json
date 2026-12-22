@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21",
- "generatedAt": "2026-12-21T15:44:18+00:00",
- "sourceCount": 9,
+ "generated": "2026-12-22",
+ "generatedAt": "2026-12-22T14:18:56+00:00",
+ "sourceCount": 10,
  "items": [
   {
    "id": "6c6bf9729b708b2e",
@@ -26,49 +26,60 @@
    ]
   },
   {
-   "id": "e86c773126ef292a",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "id": "f3e7113f70edab9f",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22",
+   "tags": [
+    "labs",
+    "agents"
+   ]
+  },
+  {
+   "id": "a1a890e0b687450f",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "published": "2026-12-18",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21",
    "tags": [
     "open-source"
    ]
   },
   {
-   "id": "16c7959b587c9c51",
-   "title": "BAIR at CDC 2026",
-   "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day...",
+   "id": "e141afbb1ce566dd",
+   "title": "Hardening Neural Networks for Space",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-   "published": "2026-12-14",
-   "tags": [
-    "research",
-    "agents"
-   ]
-  },
-  {
-   "id": "632eb9575a93c468",
-   "title": "Concerto Biosciences is tapping into the power of microbial communities",
-   "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-   "published": "2026-12-18",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "published": "2026-12-21",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "2c0895affed9b139",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "summary": "December 2026 LLM Research Roundup",
+   "id": "2f219fe512840085",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "published": "2026-12-22",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "2bc4f3e014584764",
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-   "published": "2026-12-19",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+   "published": "2026-12-21",
    "tags": [
     "newsletter",
-    "llm"
+    "reasoning"
    ]
   },
   {
@@ -85,28 +96,29 @@
    ]
   },
   {
-   "id": "ab6c307bf20e59b2",
-   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-   "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating...",
+   "id": "1a62cf4c27869b31",
+   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+   "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.31328v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35527v1",
+   "published": "2026-12-21",
    "tags": [
     "paper",
-    "llm",
+    "rag",
     "evaluation",
-    "agents"
+    "serving"
    ]
   },
   {
-   "id": "42007109317d89a3",
-   "title": "CaRP: Confidence and Reliability in Parsing",
-   "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and...",
+   "id": "b9a6c3edd3b14ea8",
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.31361v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35528v1",
+   "published": "2026-12-21",
    "tags": [
-    "paper"
+    "paper",
+    "fine-tuning"
    ]
   },
   {
@@ -133,48 +145,58 @@
    ]
   },
   {
-   "id": "2bce7c1a02278a90",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "id": "1b0d3f6ab7d7354b",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "d7185ea5b9e127b4",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "published": "2026-12-18",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21",
    "tags": [
     "open-source",
-    "fine-tuning",
-    "agents",
-    "reasoning"
+    "agents"
    ]
   },
   {
-   "id": "b6c654697312b51b",
-   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in...",
+   "id": "92bc3eb3cdb215ad",
+   "title": "Learning Continually from Inference Compute",
+   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
-   "published": "2026-12-14",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "published": "2026-12-21",
    "tags": [
-    "research"
+    "research",
+    "serving"
    ]
   },
   {
-   "id": "4f53b7c642df2c03",
-   "title": "To adapt an AI model to a small device, keep its training notes concise",
-   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+   "id": "632eb9575a93c468",
+   "title": "Concerto Biosciences is tapping into the power of microbial communities",
+   "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-   "published": "2026-12-17",
+   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+   "published": "2026-12-18",
    "tags": [
     "research"
    ]
   },
   {
-   "id": "736ec04c41408deb",
-   "title": "How US and Chinese LLMs Build on Each Other",
-   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "id": "2a8327019bf9a378",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "summary": "Hi, I’m Sebastian Raschka.",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "published": "2026-12-12",
+   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "published": "2026-12-21",
    "tags": [
     "newsletter",
     "llm"
@@ -194,28 +216,27 @@
    ]
   },
   {
-   "id": "a438eb757e32e556",
-   "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
-   "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen...",
+   "id": "f97bbc9fc9acff31",
+   "title": "Signals and Limits of Black-Box Text Watermark Detection",
+   "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.31244v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35509v1",
+   "published": "2026-12-21",
    "tags": [
     "paper",
     "llm"
    ]
   },
   {
-   "id": "79ea3e990297b9a8",
-   "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-   "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports...",
+   "id": "e61ad6ab80d42b25",
+   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+   "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.31360v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35519v1",
+   "published": "2026-12-21",
    "tags": [
     "paper",
-    "fine-tuning",
-    "evaluation"
+    "llm"
    ]
   },
   {
@@ -242,6 +263,139 @@
    ]
   },
   {
+   "id": "486cd75f8f63632e",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
+   "id": "2bce7c1a02278a90",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18",
+   "tags": [
+    "open-source",
+    "fine-tuning",
+    "agents",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "16c7959b587c9c51",
+   "title": "BAIR at CDC 2026",
+   "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "published": "2026-12-14",
+   "tags": [
+    "research",
+    "agents"
+   ]
+  },
+  {
+   "id": "4f53b7c642df2c03",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "published": "2026-12-17",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "736ec04c41408deb",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "published": "2026-12-12",
+   "tags": [
+    "newsletter",
+    "llm"
+   ]
+  },
+  {
+   "id": "c44dcadb7c63786b",
+   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "published": "2026-12-20",
+   "tags": [
+    "industry",
+    "llm",
+    "fine-tuning",
+    "agents"
+   ]
+  },
+  {
+   "id": "fccc6cfea92fcd7e",
+   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.35473v1",
+   "published": "2026-12-21",
+   "tags": [
+    "paper",
+    "llm",
+    "agents"
+   ]
+  },
+  {
+   "id": "c5a2934300c83882",
+   "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+   "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.35501v1",
+   "published": "2026-12-21",
+   "tags": [
+    "paper",
+    "llm"
+   ]
+  },
+  {
+   "id": "1c9692f315920718",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "1ba6720a6c94729f",
+   "title": "Building planetary resilience against disease outbreaks",
+   "summary": "Earth AI",
+   "source": "Google Research",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "published": "2026-12-16",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "c89a305ded372f40",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
    "id": "826ff95d406e8277",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "summary": "",
@@ -255,12 +409,12 @@
    ]
   },
   {
-   "id": "4bc087cc520676f1",
-   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-   "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1...",
+   "id": "b6c654697312b51b",
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-   "published": "2026-12-13",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "published": "2026-12-14",
    "tags": [
     "research"
    ]
@@ -290,65 +444,74 @@
    ]
   },
   {
-   "id": "c44dcadb7c63786b",
-   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
+   "id": "f06dbd23f18916e1",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-   "published": "2026-12-20",
+   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "published": "2026-12-19",
    "tags": [
     "industry",
-    "llm",
-    "fine-tuning",
-    "agents"
+    "llm"
    ]
   },
   {
-   "id": "76027cae073a61e1",
-   "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
-   "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It...",
+   "id": "b1be453db4c09ab3",
+   "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+   "summary": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.31243v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35459v1",
+   "published": "2026-12-21",
    "tags": [
     "paper",
-    "fine-tuning",
-    "agents",
-    "safety"
+    "evaluation"
    ]
   },
   {
-   "id": "3f8a831ab89c8e92",
-   "title": "Optimal Sequential Calibration",
-   "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative...",
+   "id": "b5b5827a2122804e",
+   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+   "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.31356v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35488v1",
+   "published": "2026-12-21",
    "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "7937d54a3be5daec",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18",
-   "tags": [
-    "labs",
+    "paper",
+    "llm",
     "agents"
    ]
   },
   {
-   "id": "1ba6720a6c94729f",
-   "title": "Building planetary resilience against disease outbreaks",
-   "summary": "Earth AI",
+   "id": "996a2b0ffaad8494",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "c47799078b661643",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "summary": "Algorithms & Theory",
    "source": "Google Research",
-   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-   "published": "2026-12-16",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "published": "2026-12-15",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -363,15 +526,14 @@
    ]
   },
   {
-   "id": "861090cc0b1e8a45",
-   "title": "Fantastic ML Discoveries and Where to Find Them",
-   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their...",
+   "id": "4bc087cc520676f1",
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-   "published": "2026-12-05",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "published": "2026-12-13",
    "tags": [
-    "research",
-    "llm"
+    "research"
    ]
   },
   {
@@ -402,62 +564,73 @@
    ]
   },
   {
-   "id": "f06dbd23f18916e1",
-   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-   "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+   "id": "3a6f364700794d73",
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
    "published": "2026-12-19",
    "tags": [
     "industry",
-    "llm"
+    "agents",
+    "multimodal"
    ]
   },
   {
-   "id": "a85abd2deba38516",
-   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-   "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3)...",
+   "id": "5f29d7531deec58b",
+   "title": "Intellect-4",
+   "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.31221v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35428v1",
+   "published": "2026-12-21",
    "tags": [
     "paper",
-    "rag",
-    "evaluation"
+    "agents"
    ]
   },
   {
-   "id": "6f4ec94600bcc236",
-   "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-   "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes...",
+   "id": "94ace9695b80e7ff",
+   "title": "SyncStream: Implicit Two-View Video Streaming",
+   "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.31348v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35477v1",
+   "published": "2026-12-21",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "d7e1ba763c15f50e",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "id": "7937d54a3be5daec",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
    "published": "2026-12-18",
    "tags": [
     "labs",
-    "llm"
+    "agents"
    ]
   },
   {
-   "id": "c47799078b661643",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "summary": "Algorithms & Theory",
+   "id": "9142f0950fbe1f13",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "summary": "Health & Bioscience",
    "source": "Google Research",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "published": "2026-12-15",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "published": "2026-12-11",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "ff2380d1c0771a9f",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -473,14 +646,15 @@
    ]
   },
   {
-   "id": "5889c97266021e43",
-   "title": "BAIR at NeurIPS 2026",
-   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See...",
+   "id": "861090cc0b1e8a45",
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their...",
    "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-   "published": "2026-12-04",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "published": "2026-12-05",
    "tags": [
-    "research"
+    "research",
+    "llm"
    ]
   },
   {
@@ -507,115 +681,6 @@
    ]
   },
   {
-   "id": "3a6f364700794d73",
-   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-   "published": "2026-12-19",
-   "tags": [
-    "industry",
-    "agents",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "2075e2ff21e6aa77",
-   "title": "Easy Scaling with Batched Transformers",
-   "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.31170v1",
-   "published": "2026-12-18",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "6e200de983a12ba0",
-   "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
-   "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecules have a training neighbor within one...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.31335v1",
-   "published": "2026-12-18",
-   "tags": [
-    "paper",
-    "evaluation"
-   ]
-  },
-  {
-   "id": "3aeade938fbaf241",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "published": "2026-12-18",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "9142f0950fbe1f13",
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "summary": "Health & Bioscience",
-   "source": "Google Research",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "published": "2026-12-11",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "824bc9422260b81c",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "published": "2026-12-17",
-   "tags": [
-    "open-source",
-    "fine-tuning"
-   ]
-  },
-  {
-   "id": "77160041c2df0cf4",
-   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-   "published": "2026-12-03",
-   "tags": [
-    "research",
-    "evaluation",
-    "agents"
-   ]
-  },
-  {
-   "id": "3362af64c31619e8",
-   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-   "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-   "published": "2026-12-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "44084287147f6737",
-   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-   "published": "2026-09-09",
-   "tags": [
-    "newsletter",
-    "llm",
-    "reasoning"
-   ]
-  },
-  {
    "id": "42c86b39ca8d8416",
    "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
    "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
@@ -628,95 +693,31 @@
    ]
   },
   {
-   "id": "e45a86a18d4c33e7",
-   "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
-   "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing...",
+   "id": "c3cc027356785865",
+   "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+   "summary": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to its first failing...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.31152v1",
-   "published": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.35420v1",
+   "published": "2026-12-21",
+   "tags": [
+    "paper",
+    "rag",
+    "llm",
+    "agents"
+   ]
+  },
+  {
+   "id": "41c3a6ff85cf535e",
+   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+   "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.35476v1",
+   "published": "2026-12-21",
    "tags": [
     "paper",
     "llm",
-    "multimodal"
-   ]
-  },
-  {
-   "id": "66b3eef01a675fee",
-   "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
-   "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean discrepancy (MMD) of a signature kernel for...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.31333v1",
-   "published": "2026-12-18",
-   "tags": [
-    "paper"
-   ]
-  },
-  {
-   "id": "73dd2a7b8870ab58",
-   "title": "Market beyond your means",
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "published": "2026-12-18",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "94f28cd590f8a7ad",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "summary": "Climate & Sustainability",
-   "source": "Google Research",
-   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-   "published": "2026-12-08",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "19e31c1d63ba9b9d",
-   "title": "Hugging Face Memo Series",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "published": "2026-12-16",
-   "tags": [
-    "open-source"
-   ]
-  },
-  {
-   "id": "f602784558153c6a",
-   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-   "published": "2026-12-02",
-   "tags": [
-    "research",
-    "fine-tuning"
-   ]
-  },
-  {
-   "id": "2466cfc30e40e056",
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-   "published": "2026-12-09",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "df5399c7f9d2448e",
-   "title": "How Claude Watermarks AI-Generated Text",
-   "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
-   "published": "2026-08-22",
-   "tags": [
-    "newsletter"
+    "fine-tuning",
+    "safety"
    ]
   }
  ]
