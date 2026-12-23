@@ -1,28 +1,31 @@
 {
- "generated": "2026-12-22",
- "generatedAt": "2026-12-22T14:18:56+00:00",
+ "generated": "2026-12-23",
+ "generatedAt": "2026-12-23T13:59:39+00:00",
  "sourceCount": 10,
  "items": [
   {
-   "id": "6c6bf9729b708b2e",
-   "title": "Introducing OpenAI Voyager",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "id": "aeb6ccc70b9b6bc6",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/voyager",
-   "published": "2026-12-21",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22",
    "tags": [
-    "labs"
+    "labs",
+    "llm",
+    "reasoning"
    ]
   },
   {
-   "id": "7adb1b2fe86a9e2e",
-   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "id": "f3895e62a6bb8729",
+   "title": "Embedding-free topic discovery in Google Shopping",
    "summary": "Machine Intelligence",
    "source": "Google Research",
-   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-   "published": "2026-12-18",
+   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "published": "2026-12-22",
    "tags": [
-    "research"
+    "research",
+    "rag"
    ]
   },
   {
@@ -60,11 +63,11 @@
    ]
   },
   {
-   "id": "2f219fe512840085",
-   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-   "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+   "id": "59a41472e1617e1c",
+   "title": "MIT community members elected to the National Academy of Inventors for 2026",
+   "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
    "published": "2026-12-22",
    "tags": [
     "research"
@@ -96,49 +99,50 @@
    ]
   },
   {
-   "id": "1a62cf4c27869b31",
-   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-   "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched...",
+   "id": "5c75bc56adf7eb0c",
+   "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+   "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.35527v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37726v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
-    "rag",
-    "evaluation",
-    "serving"
+    "llm",
+    "evaluation"
    ]
   },
   {
-   "id": "b9a6c3edd3b14ea8",
-   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-   "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this...",
+   "id": "89c2a6be742f61d6",
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.35528v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37744v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
-    "fine-tuning"
+    "llm",
+    "reasoning"
    ]
   },
   {
-   "id": "161319e6b534ba7a",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "id": "c0efd3bb69fc754a",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "published": "2026-12-21",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22",
    "tags": [
     "labs",
-    "llm"
+    "fine-tuning",
+    "safety"
    ]
   },
   {
-   "id": "7ce5239169bd4195",
-   "title": "Mathematical proof discovery with Gemini",
-   "summary": "Algorithms & Theory",
+   "id": "7adb1b2fe86a9e2e",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "summary": "Machine Intelligence",
    "source": "Google Research",
-   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
    "published": "2026-12-18",
    "tags": [
     "research"
@@ -180,12 +184,12 @@
    ]
   },
   {
-   "id": "632eb9575a93c468",
-   "title": "Concerto Biosciences is tapping into the power of microbial communities",
-   "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+   "id": "2f219fe512840085",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-   "published": "2026-12-18",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "published": "2026-12-22",
    "tags": [
     "research"
    ]
@@ -216,47 +220,45 @@
    ]
   },
   {
-   "id": "f97bbc9fc9acff31",
-   "title": "Signals and Limits of Black-Box Text Watermark Detection",
-   "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such...",
+   "id": "95e97827c64eba98",
+   "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+   "summary": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.35509v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37656v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
     "llm"
    ]
   },
   {
-   "id": "e61ad6ab80d42b25",
-   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-   "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish...",
+   "id": "85682a643cb4a834",
+   "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+   "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.35519v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37718v1",
+   "published": "2026-12-22",
    "tags": [
-    "paper",
-    "llm"
+    "paper"
    ]
   },
   {
-   "id": "f63c4d8b71c53fa6",
-   "title": "The next generation of game development",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "id": "28d968d7b7b008c0",
+   "title": "Opening an OpenAI Office in Canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "published": "2026-12-21",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published": "2026-12-22",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
-   "id": "b14cd55ce9234312",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "summary": "Health & Bioscience",
+   "id": "7ce5239169bd4195",
+   "title": "Mathematical proof discovery with Gemini",
+   "summary": "Algorithms & Theory",
    "source": "Google Research",
-   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
    "published": "2026-12-18",
    "tags": [
     "research"
@@ -300,12 +302,12 @@
    ]
   },
   {
-   "id": "4f53b7c642df2c03",
-   "title": "To adapt an AI model to a small device, keep its training notes concise",
-   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+   "id": "632eb9575a93c468",
+   "title": "Concerto Biosciences is tapping into the power of microbial communities",
+   "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-   "published": "2026-12-17",
+   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+   "published": "2026-12-18",
    "tags": [
     "research"
    ]
@@ -337,49 +339,49 @@
    ]
   },
   {
-   "id": "fccc6cfea92fcd7e",
-   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
-   "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while...",
+   "id": "c03e4dbca03dfde3",
+   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+   "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.35473v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37651v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
     "llm",
-    "agents"
+    "agents",
+    "reasoning"
    ]
   },
   {
-   "id": "c5a2934300c83882",
-   "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
-   "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific...",
+   "id": "d1b7b9be1a85ba1b",
+   "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+   "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our framework...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.35501v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37709v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
-    "llm"
+    "serving"
    ]
   },
   {
-   "id": "1c9692f315920718",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "id": "6c6bf9729b708b2e",
+   "title": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "url": "https://openai.com/index/voyager",
    "published": "2026-12-21",
    "tags": [
-    "labs",
-    "llm"
+    "labs"
    ]
   },
   {
-   "id": "1ba6720a6c94729f",
-   "title": "Building planetary resilience against disease outbreaks",
-   "summary": "Earth AI",
+   "id": "b14cd55ce9234312",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "summary": "Health & Bioscience",
    "source": "Google Research",
-   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-   "published": "2026-12-16",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "published": "2026-12-18",
    "tags": [
     "research"
    ]
@@ -420,12 +422,12 @@
    ]
   },
   {
-   "id": "7f52488a4b75ce2e",
-   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+   "id": "4f53b7c642df2c03",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-   "published": "2026-12-14",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "published": "2026-12-17",
    "tags": [
     "research"
    ]
@@ -456,36 +458,35 @@
    ]
   },
   {
-   "id": "b1be453db4c09ab3",
-   "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
-   "summary": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot...",
+   "id": "993fedec85a144af",
+   "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+   "summary": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After a two-to-one split, we replayed the dissenter's decision eight times with the votes and eight times without them. The relative reduction in...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.35459v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37633v1",
+   "published": "2026-12-22",
+   "tags": [
+    "paper",
+    "llm"
+   ]
+  },
+  {
+   "id": "0097f4799ea4e033",
+   "title": "VoxWM: A Self-Evolving Voxel World Model",
+   "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.37697v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
     "evaluation"
    ]
   },
   {
-   "id": "b5b5827a2122804e",
-   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-   "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.35488v1",
-   "published": "2026-12-21",
-   "tags": [
-    "paper",
-    "llm",
-    "agents"
-   ]
-  },
-  {
-   "id": "996a2b0ffaad8494",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "id": "161319e6b534ba7a",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
    "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "url": "https://openai.com/index/gpt-ada-physics",
    "published": "2026-12-21",
    "tags": [
     "labs",
@@ -493,12 +494,12 @@
    ]
   },
   {
-   "id": "c47799078b661643",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "summary": "Algorithms & Theory",
+   "id": "1ba6720a6c94729f",
+   "title": "Building planetary resilience against disease outbreaks",
+   "summary": "Earth AI",
    "source": "Google Research",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "published": "2026-12-15",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "published": "2026-12-16",
    "tags": [
     "research"
    ]
@@ -537,16 +538,14 @@
    ]
   },
   {
-   "id": "2443fe47d4ad4ffa",
-   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-   "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+   "id": "7f52488a4b75ce2e",
+   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-   "published": "2026-12-10",
+   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+   "published": "2026-12-14",
    "tags": [
-    "research",
-    "llm",
-    "reasoning"
+    "research"
    ]
   },
   {
@@ -577,47 +576,47 @@
    ]
   },
   {
-   "id": "5f29d7531deec58b",
-   "title": "Intellect-4",
-   "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data...",
+   "id": "c98a6007f6a89858",
+   "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+   "summary": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.35428v1",
-   "published": "2026-12-21",
-   "tags": [
-    "paper",
-    "agents"
-   ]
-  },
-  {
-   "id": "94ace9695b80e7ff",
-   "title": "SyncStream: Implicit Two-View Video Streaming",
-   "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.35477v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37620v1",
+   "published": "2026-12-22",
    "tags": [
     "paper"
    ]
   },
   {
-   "id": "7937d54a3be5daec",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18",
+   "id": "acb45f97d2f1f06e",
+   "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+   "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.37681v1",
+   "published": "2026-12-22",
    "tags": [
-    "labs",
-    "agents"
+    "paper",
+    "evaluation"
    ]
   },
   {
-   "id": "9142f0950fbe1f13",
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "summary": "Health & Bioscience",
+   "id": "f63c4d8b71c53fa6",
+   "title": "The next generation of game development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "c47799078b661643",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "summary": "Algorithms & Theory",
    "source": "Google Research",
-   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "published": "2026-12-11",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "published": "2026-12-15",
    "tags": [
     "research"
    ]
@@ -658,14 +657,16 @@
    ]
   },
   {
-   "id": "952bc51ddad6ecca",
-   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-   "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+   "id": "2443fe47d4ad4ffa",
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-   "published": "2026-12-09",
+   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+   "published": "2026-12-10",
    "tags": [
-    "research"
+    "research",
+    "llm",
+    "reasoning"
    ]
   },
   {
@@ -693,31 +694,28 @@
    ]
   },
   {
-   "id": "c3cc027356785865",
-   "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
-   "summary": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to its first failing...",
+   "id": "b8d5f70870495e76",
+   "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+   "summary": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.35420v1",
-   "published": "2026-12-21",
-   "tags": [
-    "paper",
-    "rag",
-    "llm",
-    "agents"
-   ]
-  },
-  {
-   "id": "41c3a6ff85cf535e",
-   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-   "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation...",
-   "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.35476v1",
-   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.37618v1",
+   "published": "2026-12-22",
    "tags": [
     "paper",
     "llm",
     "fine-tuning",
-    "safety"
+    "evaluation"
+   ]
+  },
+  {
+   "id": "944e9003295412c6",
+   "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+   "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement from the source to each feature location...",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.37678v1",
+   "published": "2026-12-22",
+   "tags": [
+    "paper"
    ]
   }
  ]
