@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25",
- "generatedAt": "2026-12-25T13:59:48+00:00",
- "sourceCount": 9,
+ "generated": "2026-12-26",
+ "generatedAt": "2026-12-26T13:24:39+00:00",
+ "sourceCount": 10,
  "items": [
   {
    "id": "47c8b3394061b9a3",
@@ -23,6 +23,18 @@
    "published": "2026-12-23",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "f3e7113f70edab9f",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22",
+   "tags": [
+    "labs",
+    "agents"
    ]
   },
   {
@@ -71,15 +83,14 @@
    ]
   },
   {
-   "id": "2d5eb7c50d8ac58e",
-   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
+   "id": "fa26d50002c18908",
+   "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+   "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-   "published": "2026-12-24",
+   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+   "published": "2026-12-26",
    "tags": [
-    "industry",
-    "agents"
+    "industry"
    ]
   },
   {
@@ -133,6 +144,17 @@
    ]
   },
   {
+   "id": "1b0d3f6ab7d7354b",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
    "id": "d7185ea5b9e127b4",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "summary": "",
@@ -180,11 +202,11 @@
    ]
   },
   {
-   "id": "aa30d4af62232fa5",
-   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+   "id": "2d5eb7c50d8ac58e",
+   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
    "published": "2026-12-24",
    "tags": [
     "industry",
@@ -240,6 +262,17 @@
    ]
   },
   {
+   "id": "486cd75f8f63632e",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
    "id": "2bce7c1a02278a90",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "summary": "",
@@ -289,15 +322,15 @@
    ]
   },
   {
-   "id": "12990fb5236064e7",
-   "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-   "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
+   "id": "aa30d4af62232fa5",
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
    "published": "2026-12-24",
    "tags": [
     "industry",
-    "llm"
+    "agents"
    ]
   },
   {
@@ -345,6 +378,17 @@
    "published": "2026-12-18",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "c89a305ded372f40",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -396,16 +440,15 @@
    ]
   },
   {
-   "id": "79ba747c37d55b6c",
-   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
+   "id": "12990fb5236064e7",
+   "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+   "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-   "published": "2026-12-21",
+   "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+   "published": "2026-12-24",
    "tags": [
     "industry",
-    "llm",
-    "agents"
+    "llm"
    ]
   },
   {
@@ -451,6 +494,17 @@
    "published": "2026-12-18",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -501,16 +555,16 @@
    ]
   },
   {
-   "id": "888e8a64d740172c",
-   "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-   "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra...",
+   "id": "79ba747c37d55b6c",
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
-   "published": "2026-12-20",
+   "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "published": "2026-12-21",
    "tags": [
     "industry",
-    "agents",
-    "safety"
+    "llm",
+    "agents"
    ]
   },
   {
@@ -561,6 +615,17 @@
    ]
   },
   {
+   "id": "ff2380d1c0771a9f",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
+   ]
+  },
+  {
    "id": "2521eacaea280db2",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "summary": "",
@@ -608,17 +673,16 @@
    ]
   },
   {
-   "id": "c44dcadb7c63786b",
-   "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-   "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
+   "id": "888e8a64d740172c",
+   "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+   "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
    "published": "2026-12-20",
    "tags": [
     "industry",
-    "llm",
-    "fine-tuning",
-    "agents"
+    "agents",
+    "safety"
    ]
   },
   {
@@ -646,76 +710,6 @@
     "llm",
     "serving",
     "multimodal"
-   ]
-  },
-  {
-   "id": "161319e6b534ba7a",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "published": "2026-12-21",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "c47799078b661643",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "summary": "Algorithms & Theory",
-   "source": "Google Research",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "published": "2026-12-15",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "824bc9422260b81c",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "published": "2026-12-17",
-   "tags": [
-    "open-source",
-    "fine-tuning"
-   ]
-  },
-  {
-   "id": "5889c97266021e43",
-   "title": "BAIR at NeurIPS 2026",
-   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-   "published": "2026-12-04",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "7f52488a4b75ce2e",
-   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-   "published": "2026-12-14",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "44084287147f6737",
-   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-   "published": "2026-09-09",
-   "tags": [
-    "newsletter",
-    "llm",
-    "reasoning"
    ]
   }
  ]
