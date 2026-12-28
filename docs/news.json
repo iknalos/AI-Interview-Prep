@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27",
- "generatedAt": "2026-12-27T13:35:41+00:00",
+ "generated": "2026-12-28",
+ "generatedAt": "2026-12-28T16:55:24+00:00",
  "sourceCount": 10,
  "items": [
   {
@@ -26,15 +26,14 @@
    ]
   },
   {
-   "id": "f3e7113f70edab9f",
-   "title": "Bringing real-time security oversight to AI agents",
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "id": "7ae5d5093d752f77",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": "",
    "source": "DeepMind",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "published": "2026-12-22",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27",
    "tags": [
-    "labs",
-    "agents"
+    "labs"
    ]
   },
   {
@@ -83,15 +82,15 @@
    ]
   },
   {
-   "id": "b0857e0a92f90845",
-   "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
-   "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
+   "id": "aea31ecc2c9ae7f2",
+   "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
-   "published": "2026-12-27",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "published": "2026-12-28",
    "tags": [
     "industry",
-    "reasoning"
+    "agents"
    ]
   },
   {
@@ -145,14 +144,15 @@
    ]
   },
   {
-   "id": "1b0d3f6ab7d7354b",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": "",
+   "id": "f3e7113f70edab9f",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22",
    "tags": [
-    "labs"
+    "labs",
+    "agents"
    ]
   },
   {
@@ -203,14 +203,15 @@
    ]
   },
   {
-   "id": "cf5dea56fd344387",
-   "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-   "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
+   "id": "5f555cb43c15d83c",
+   "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+   "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
-   "published": "2026-12-27",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "published": "2026-12-28",
    "tags": [
-    "industry"
+    "industry",
+    "llm"
    ]
   },
   {
@@ -262,11 +263,11 @@
    ]
   },
   {
-   "id": "486cd75f8f63632e",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "id": "1b0d3f6ab7d7354b",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "summary": "",
    "source": "DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "published": "2026-12-16",
    "tags": [
     "labs"
@@ -322,15 +323,14 @@
    ]
   },
   {
-   "id": "2b1e9dcd60c5c9c0",
-   "title": "Meet Orion: A New Superhuman Optimization Software",
-   "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
+   "id": "ad0480fa3fb35ab5",
+   "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+   "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
    "published": "2026-12-27",
    "tags": [
-    "industry",
-    "llm"
+    "industry"
    ]
   },
   {
@@ -381,12 +381,12 @@
    ]
   },
   {
-   "id": "c89a305ded372f40",
-   "title": "Lyria 4: Evolving music generation into co-production",
+   "id": "486cd75f8f63632e",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
    "summary": "",
    "source": "DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "published": "2026-12-15",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16",
    "tags": [
     "labs"
    ]
@@ -440,14 +440,15 @@
    ]
   },
   {
-   "id": "fa26d50002c18908",
-   "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-   "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
+   "id": "b0857e0a92f90845",
+   "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+   "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-   "published": "2026-12-26",
+   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "published": "2026-12-27",
    "tags": [
-    "industry"
+    "industry",
+    "reasoning"
    ]
   },
   {
@@ -496,11 +497,11 @@
    ]
   },
   {
-   "id": "c082269cff0e940c",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "id": "c89a305ded372f40",
+   "title": "Lyria 4: Evolving music generation into co-production",
    "summary": "",
    "source": "DeepMind",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "published": "2026-12-15",
    "tags": [
     "labs"
@@ -554,15 +555,14 @@
    ]
   },
   {
-   "id": "2d5eb7c50d8ac58e",
-   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
+   "id": "cf5dea56fd344387",
+   "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+   "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-   "published": "2026-12-24",
+   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "published": "2026-12-27",
    "tags": [
-    "industry",
-    "agents"
+    "industry"
    ]
   },
   {
@@ -613,11 +613,11 @@
    ]
   },
   {
-   "id": "ff2380d1c0771a9f",
-   "title": "Gemini Decision 2: A frontier decision model",
+   "id": "c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
    "summary": "",
    "source": "DeepMind",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "published": "2026-12-15",
    "tags": [
     "labs"
@@ -671,15 +671,15 @@
    ]
   },
   {
-   "id": "aa30d4af62232fa5",
-   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+   "id": "2b1e9dcd60c5c9c0",
+   "title": "Meet Orion: A New Superhuman Optimization Software",
+   "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-   "published": "2026-12-24",
+   "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "published": "2026-12-27",
    "tags": [
     "industry",
-    "agents"
+    "llm"
    ]
   },
   {
