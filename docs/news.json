@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28",
- "generatedAt": "2026-12-28T16:55:24+00:00",
+ "generated": "2026-12-29",
+ "generatedAt": "2026-12-29T15:12:11+00:00",
  "sourceCount": 10,
  "items": [
   {
@@ -23,17 +23,6 @@
    "published": "2026-12-23",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "7ae5d5093d752f77",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "published": "2026-12-27",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -70,6 +59,18 @@
    ]
   },
   {
+   "id": "5a3da60e49834e2d",
+   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "summary": "Who decides about the moon?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "published": "2026-12-07",
+   "tags": [
+    "newsletter",
+    "llm"
+   ]
+  },
+  {
    "id": "2bc4f3e014584764",
    "title": "Is It Still Worth Learning to Code in the Age of AI?",
    "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
@@ -82,40 +83,39 @@
    ]
   },
   {
-   "id": "aea31ecc2c9ae7f2",
-   "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
-   "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+   "id": "d5b41dcab2246740",
+   "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+   "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+   "published": "2026-12-29",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "id": "f35a86486b19b284",
+   "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+   "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45385v1",
    "published": "2026-12-28",
    "tags": [
-    "industry",
-    "agents"
-   ]
-  },
-  {
-   "id": "a766aacbb748eeb1",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.41450v1",
-   "published": "2026-12-24",
-   "tags": [
     "paper",
+    "rag",
     "llm",
-    "agents"
+    "fine-tuning"
    ]
   },
   {
-   "id": "c665e4ecf49ecf4d",
-   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-   "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing...",
+   "id": "503066114949becf",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.41428v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45387v1",
+   "published": "2026-12-28",
    "tags": [
-    "paper",
-    "llm"
+    "paper"
    ]
   },
   {
@@ -141,18 +141,6 @@
    "tags": [
     "research",
     "rag"
-   ]
-  },
-  {
-   "id": "f3e7113f70edab9f",
-   "title": "Bringing real-time security oversight to AI agents",
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "published": "2026-12-22",
-   "tags": [
-    "labs",
-    "agents"
    ]
   },
   {
@@ -191,6 +179,17 @@
    ]
   },
   {
+   "id": "5cc76b6f6547d2f5",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "summary": "What else reaches back in time besides AI?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "published": "2026-11-30",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
    "id": "2a8327019bf9a378",
    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
    "summary": "Hi, I’m Sebastian Raschka.",
@@ -203,39 +202,40 @@
    ]
   },
   {
-   "id": "5f555cb43c15d83c",
-   "title": "What Is a Decision Model? How It Works, Best Models and Limits",
-   "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost .",
+   "id": "d1fd86929d84adb4",
+   "title": "What Is a Token Factory? How It Works, Costs and Limits",
+   "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
    "published": "2026-12-28",
    "tags": [
-    "industry",
-    "llm"
+    "industry"
    ]
   },
   {
-   "id": "4826c9553bf9b7f6",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard...",
+   "id": "3561cb1df91f4c26",
+   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+   "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.41432v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45380v1",
+   "published": "2026-12-28",
    "tags": [
     "paper",
     "llm",
-    "reasoning"
+    "fine-tuning",
+    "evaluation"
    ]
   },
   {
-   "id": "b20d58f0b7705ad9",
-   "title": "Learning to Trade Efficiently with Financial World Models",
-   "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available...",
+   "id": "a6cbbaea0c954b4b",
+   "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+   "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.41421v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45376v1",
+   "published": "2026-12-28",
    "tags": [
-    "paper"
+    "paper",
+    "llm"
    ]
   },
   {
@@ -260,17 +260,6 @@
    "published": "2026-12-18",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "1b0d3f6ab7d7354b",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -311,6 +300,18 @@
    ]
   },
   {
+   "id": "3120537bb3c8bcd5",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "summary": "Could the scientific method be emergent?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+   "published": "2026-11-23",
+   "tags": [
+    "newsletter",
+    "evaluation"
+   ]
+  },
+  {
    "id": "736ec04c41408deb",
    "title": "How US and Chinese LLMs Build on Each Other",
    "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
@@ -323,37 +324,42 @@
    ]
   },
   {
-   "id": "ad0480fa3fb35ab5",
-   "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-   "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
+   "id": "aea31ecc2c9ae7f2",
+   "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-   "published": "2026-12-27",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "published": "2026-12-28",
    "tags": [
-    "industry"
+    "industry",
+    "agents"
    ]
   },
   {
-   "id": "f2faacd628e78fd0",
-   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-   "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are...",
+   "id": "9c00ffe0d40ec7ad",
+   "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+   "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.41429v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45354v1",
+   "published": "2026-12-28",
    "tags": [
     "paper",
-    "llm"
+    "rag",
+    "evaluation",
+    "serving"
    ]
   },
   {
-   "id": "99f8417df1c75068",
-   "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
-   "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+   "id": "9ccb8d2acee089f2",
+   "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+   "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.41420v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45373v1",
+   "published": "2026-12-28",
    "tags": [
-    "paper"
+    "paper",
+    "llm",
+    "fine-tuning"
    ]
   },
   {
@@ -378,17 +384,6 @@
    "published": "2026-12-18",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "486cd75f8f63632e",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -427,6 +422,17 @@
    ]
   },
   {
+   "id": "862f2dd49595bba2",
+   "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+   "summary": "Plus: CucumberVision!",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+   "published": "2026-11-16",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
    "id": "950ac38f23f2d5a7",
    "title": "Understanding Positional Embeddings in Modern LLMs",
    "summary": "The Methods Behind How LLMs Represent Token Positions",
@@ -440,36 +446,37 @@
    ]
   },
   {
-   "id": "b0857e0a92f90845",
-   "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
-   "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
+   "id": "5f555cb43c15d83c",
+   "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+   "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
-   "published": "2026-12-27",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "published": "2026-12-28",
    "tags": [
     "industry",
-    "reasoning"
+    "llm"
    ]
   },
   {
-   "id": "185fd6af3d6124aa",
-   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-   "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We...",
+   "id": "29093c7a130035cc",
+   "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+   "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.41423v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45349v1",
+   "published": "2026-12-28",
    "tags": [
     "paper",
-    "evaluation"
+    "llm",
+    "fine-tuning"
    ]
   },
   {
-   "id": "00d69389cc808f5a",
-   "title": "Distance based feature selection for microRNA-cancer classification",
-   "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant...",
+   "id": "186aaca5da9c5750",
+   "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+   "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.41404v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45361v1",
+   "published": "2026-12-28",
    "tags": [
     "paper"
    ]
@@ -494,17 +501,6 @@
    "published": "2026-12-18",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "c89a305ded372f40",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -541,6 +537,17 @@
    ]
   },
   {
+   "id": "eed50b97e7877e59",
+   "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+   "summary": "When do you think we'll have robots on the moon?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+   "published": "2026-11-09",
+   "tags": [
+    "newsletter"
+   ]
+  },
+  {
    "id": "d1a3b4fa5d93fb49",
    "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
    "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
@@ -555,39 +562,38 @@
    ]
   },
   {
-   "id": "cf5dea56fd344387",
-   "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-   "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
+   "id": "ad0480fa3fb35ab5",
+   "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+   "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
    "published": "2026-12-27",
    "tags": [
     "industry"
    ]
   },
   {
-   "id": "605a16c6dc9b8fb1",
-   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-   "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is...",
+   "id": "a882f3d9401bdb2f",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.41406v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45348v1",
+   "published": "2026-12-28",
    "tags": [
     "paper",
-    "llm",
+    "evaluation",
     "agents"
    ]
   },
   {
-   "id": "162391c662335a6e",
-   "title": "Improved Analysis of Stein Variational Gradient Descent",
-   "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population...",
+   "id": "2eb3773543726fd0",
+   "title": "A predictive framework for non-stationary change-point detection",
+   "summary": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.41400v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45359v1",
+   "published": "2026-12-28",
    "tags": [
-    "paper",
-    "serving"
+    "paper"
    ]
   },
   {
@@ -610,17 +616,6 @@
    "published": "2026-12-16",
    "tags": [
     "research"
-   ]
-  },
-  {
-   "id": "c082269cff0e940c",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
    ]
   },
   {
@@ -659,6 +654,19 @@
    ]
   },
   {
+   "id": "9091e4453210d34c",
+   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "summary": "What do LLMs think about vision models?",
+   "source": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+   "published": "2026-11-02",
+   "tags": [
+    "newsletter",
+    "llm",
+    "serving"
+   ]
+  },
+  {
    "id": "9ccfb6a6858541d5",
    "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
    "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
@@ -671,41 +679,38 @@
    ]
   },
   {
-   "id": "2b1e9dcd60c5c9c0",
-   "title": "Meet Orion: A New Superhuman Optimization Software",
-   "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
+   "id": "b0857e0a92f90845",
+   "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+   "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
    "published": "2026-12-27",
    "tags": [
     "industry",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "5e2e764049c38f1c",
+   "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+   "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45342v1",
+   "published": "2026-12-28",
+   "tags": [
+    "paper",
     "llm"
    ]
   },
   {
-   "id": "e1315ca715a9c562",
-   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.41397v1",
-   "published": "2026-12-24",
-   "tags": [
-    "paper",
-    "llm",
-    "agents"
-   ]
-  },
-  {
-   "id": "66ba06924dde22a2",
-   "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
-   "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually...",
+   "id": "7e66b5910f1f1e94",
+   "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+   "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.41338v1",
-   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.45350v1",
+   "published": "2026-12-28",
    "tags": [
     "paper",
-    "llm",
-    "serving",
     "multimodal"
    ]
   }
