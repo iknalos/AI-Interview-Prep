@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30",
- "generatedAt": "2026-12-30T14:30:19+00:00",
- "sourceCount": 9,
+ "generated": "2026-12-31",
+ "generatedAt": "2026-12-31T14:42:23+00:00",
+ "sourceCount": 10,
  "items": [
   {
    "id": "47c8b3394061b9a3",
@@ -23,6 +23,17 @@
    "published": "2026-12-23",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "7ae5d5093d752f77",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -59,51 +70,51 @@
    ]
   },
   {
-   "id": "2bc4f3e014584764",
-   "title": "Is It Still Worth Learning to Code in the Age of AI?",
-   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+   "id": "ea2319d768610080",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-   "published": "2026-12-21",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "published": "2026-12-31",
    "tags": [
     "newsletter",
-    "reasoning"
+    "llm"
    ]
   },
   {
-   "id": "e9d681eb1bf82e2d",
-   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
-   "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on...",
+   "id": "6dc264716b43c599",
+   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
-   "published": "2026-12-30",
+   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "published": "2026-12-31",
    "tags": [
     "industry",
     "agents"
    ]
   },
   {
-   "id": "5ae6c9c4764615b0",
-   "title": "Grounding Video Understanding in 4D Motion Evidence",
-   "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free...",
+   "id": "b7fe16de3afe847a",
+   "title": "Steering and certified editing with nearest prototypes",
+   "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.47136v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49148v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
-    "llm",
-    "multimodal"
+    "llm"
    ]
   },
   {
-   "id": "48e89a992c1488e5",
-   "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-   "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting...",
+   "id": "1b9c7bf1d80b931f",
+   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+   "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.47187v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49156v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
+    "rag",
     "fine-tuning"
    ]
   },
@@ -130,6 +141,18 @@
    "tags": [
     "research",
     "rag"
+   ]
+  },
+  {
+   "id": "f3e7113f70edab9f",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22",
+   "tags": [
+    "labs",
+    "agents"
    ]
   },
   {
@@ -168,53 +191,52 @@
    ]
   },
   {
-   "id": "2a8327019bf9a378",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "summary": "Hi, I’m Sebastian Raschka.",
+   "id": "2bc4f3e014584764",
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
    "published": "2026-12-21",
    "tags": [
     "newsletter",
-    "llm"
+    "reasoning"
    ]
   },
   {
-   "id": "47f585531942befe",
-   "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-   "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost .",
+   "id": "7ac4dc65714db5a0",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
-   "published": "2026-12-30",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "published": "2026-12-31",
    "tags": [
     "industry",
     "multimodal"
    ]
   },
   {
-   "id": "584788a9604537fb",
-   "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-   "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these...",
+   "id": "3302293cdb9f2dd6",
+   "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+   "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.47121v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49111v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
     "llm",
-    "serving",
-    "agents"
+    "fine-tuning",
+    "reasoning"
    ]
   },
   {
-   "id": "7e50351c26fbbd76",
-   "title": "Toner: Improving Muon and AdamW with Input Geometry",
-   "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input...",
+   "id": "eed82cfbc6d3618f",
+   "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+   "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.47176v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49149v1",
+   "published": "2026-12-30",
    "tags": [
-    "paper",
-    "llm"
+    "paper"
    ]
   },
   {
@@ -239,6 +261,17 @@
    "published": "2026-12-18",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "1b0d3f6ab7d7354b",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -279,53 +312,52 @@
    ]
   },
   {
-   "id": "736ec04c41408deb",
-   "title": "How US and Chinese LLMs Build on Each Other",
-   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "id": "2a8327019bf9a378",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "summary": "Hi, I’m Sebastian Raschka.",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "published": "2026-12-12",
+   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "published": "2026-12-21",
    "tags": [
     "newsletter",
     "llm"
    ]
   },
   {
-   "id": "6216952429ee3998",
-   "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
-   "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost .",
+   "id": "00784b501b576106",
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
-   "published": "2026-12-29",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+   "published": "2026-12-30",
    "tags": [
     "industry",
-    "multimodal"
+    "agents"
    ]
   },
   {
-   "id": "0cb3bbd7e3258256",
-   "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-   "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a...",
+   "id": "2688f4fd59482ca7",
+   "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+   "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.47105v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49102v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
     "llm",
-    "agents",
-    "multimodal"
+    "agents"
    ]
   },
   {
-   "id": "44da0d6d5790c69b",
-   "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-   "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined...",
+   "id": "8744ef274fb939d2",
+   "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+   "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.47173v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49145v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
-    "fine-tuning"
+    "llm"
    ]
   },
   {
@@ -350,6 +382,17 @@
    "published": "2026-12-18",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "486cd75f8f63632e",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -388,53 +431,50 @@
    ]
   },
   {
-   "id": "950ac38f23f2d5a7",
-   "title": "Understanding Positional Embeddings in Modern LLMs",
-   "summary": "The Methods Behind How LLMs Represent Token Positions",
+   "id": "736ec04c41408deb",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-   "published": "2026-11-15",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "published": "2026-12-12",
    "tags": [
     "newsletter",
-    "rag",
     "llm"
    ]
   },
   {
-   "id": "d5b41dcab2246740",
-   "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-   "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first...",
+   "id": "89cf52738a1b97f9",
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-   "published": "2026-12-29",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "published": "2026-12-30",
    "tags": [
-    "industry"
+    "industry",
+    "agents"
    ]
   },
   {
-   "id": "51f88d840adbf0bf",
-   "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
-   "summary": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses...",
+   "id": "98c043c19e4b7626",
+   "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+   "summary": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.47103v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49090v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
-    "rag",
-    "llm",
-    "safety"
+    "llm"
    ]
   },
   {
-   "id": "d27c3f266fc7e21c",
-   "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-   "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection...",
+   "id": "0c8bb989c7b09f33",
+   "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+   "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.47170v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49125v1",
+   "published": "2026-12-30",
    "tags": [
-    "paper",
-    "evaluation"
+    "paper"
    ]
   },
   {
@@ -457,6 +497,17 @@
    "published": "2026-12-18",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "c89a305ded372f40",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -493,54 +544,53 @@
    ]
   },
   {
-   "id": "d1a3b4fa5d93fb49",
-   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
-   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+   "id": "950ac38f23f2d5a7",
+   "title": "Understanding Positional Embeddings in Modern LLMs",
+   "summary": "The Methods Behind How LLMs Represent Token Positions",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-   "published": "2026-10-24",
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "published": "2026-11-15",
    "tags": [
     "newsletter",
-    "fine-tuning",
+    "rag",
+    "llm"
+   ]
+  },
+  {
+   "id": "e9d681eb1bf82e2d",
+   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+   "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on...",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+   "published": "2026-12-30",
+   "tags": [
+    "industry",
+    "agents"
+   ]
+  },
+  {
+   "id": "04c5358995e16f73",
+   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+   "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49083v1",
+   "published": "2026-12-30",
+   "tags": [
+    "paper",
+    "llm",
     "evaluation",
     "serving"
    ]
   },
   {
-   "id": "d1fd86929d84adb4",
-   "title": "What Is a Token Factory? How It Works, Costs and Limits",
-   "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits...",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
-   "published": "2026-12-28",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "id": "208fcfb074c7b2b5",
-   "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-   "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.47086v1",
-   "published": "2026-12-29",
-   "tags": [
-    "paper",
-    "llm",
-    "safety"
-   ]
-  },
-  {
-   "id": "95b1dd969deaa0b5",
-   "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-   "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different...",
+   "id": "2f8d20af64dc12c5",
+   "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+   "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, and Raz (RANDOM 2021) considered the fundamental problem of...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.47169v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49123v1",
+   "published": "2026-12-30",
    "tags": [
-    "paper",
-    "rag",
-    "evaluation"
+    "paper"
    ]
   },
   {
@@ -563,6 +613,17 @@
    "published": "2026-12-16",
    "tags": [
     "research"
+   ]
+  },
+  {
+   "id": "c082269cff0e940c",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "",
+   "source": "DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published": "2026-12-15",
+   "tags": [
+    "labs"
    ]
   },
   {
@@ -601,121 +662,54 @@
    ]
   },
   {
-   "id": "9ccfb6a6858541d5",
-   "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
-   "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
+   "id": "d1a3b4fa5d93fb49",
+   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
-   "published": "2026-09-29",
+   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+   "published": "2026-10-24",
    "tags": [
     "newsletter",
-    "llm"
+    "fine-tuning",
+    "evaluation",
+    "serving"
    ]
   },
   {
-   "id": "aea31ecc2c9ae7f2",
-   "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
-   "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+   "id": "47f585531942befe",
+   "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+   "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-   "published": "2026-12-28",
+   "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+   "published": "2026-12-30",
    "tags": [
     "industry",
-    "agents"
+    "multimodal"
    ]
   },
   {
-   "id": "90744706775974a0",
-   "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
-   "summary": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the...",
+   "id": "37a06a0304d43de2",
+   "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+   "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.47085v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49068v1",
+   "published": "2026-12-30",
    "tags": [
     "paper",
     "llm",
+    "serving",
     "reasoning"
    ]
   },
   {
-   "id": "640c757301d218b5",
-   "title": "Poisson Limits of Bernoulli Bandits",
-   "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli...",
+   "id": "1bf2af4cbc5f1c32",
+   "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+   "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.47167v1",
-   "published": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.49119v1",
+   "published": "2026-12-30",
    "tags": [
     "paper"
-   ]
-  },
-  {
-   "id": "161319e6b534ba7a",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "published": "2026-12-21",
-   "tags": [
-    "labs",
-    "llm"
-   ]
-  },
-  {
-   "id": "c47799078b661643",
-   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-   "summary": "Algorithms & Theory",
-   "source": "Google Research",
-   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "published": "2026-12-15",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "824bc9422260b81c",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "summary": "",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "published": "2026-12-17",
-   "tags": [
-    "open-source",
-    "fine-tuning"
-   ]
-  },
-  {
-   "id": "5889c97266021e43",
-   "title": "BAIR at NeurIPS 2026",
-   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See...",
-   "source": "BAIR",
-   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-   "published": "2026-12-04",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "7f52488a4b75ce2e",
-   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-   "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-   "published": "2026-12-14",
-   "tags": [
-    "research"
-   ]
-  },
-  {
-   "id": "44084287147f6737",
-   "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-   "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
-   "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-   "published": "2026-09-09",
-   "tags": [
-    "newsletter",
-    "llm",
-    "reasoning"
    ]
   }
  ]
