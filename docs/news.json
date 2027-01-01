@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31",
- "generatedAt": "2026-12-31T14:42:23+00:00",
+ "generated": "2027-01-01",
+ "generatedAt": "2027-01-01T15:07:16+00:00",
  "sourceCount": 10,
  "items": [
   {
@@ -37,14 +37,15 @@
    ]
   },
   {
-   "id": "a1a890e0b687450f",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "id": "5ad9c8e16bd3f669",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "published": "2026-12-21",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-30",
    "tags": [
-    "open-source"
+    "open-source",
+    "agents"
    ]
   },
   {
@@ -59,12 +60,12 @@
    ]
   },
   {
-   "id": "bb32aec20a7e73c0",
-   "title": "MIT at COP31: Progress beyond the negotiating table",
-   "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+   "id": "906af0ccad1a2d49",
+   "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-   "published": "2026-12-24",
+   "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "published": "2026-12-31",
    "tags": [
     "research"
    ]
@@ -82,40 +83,41 @@
    ]
   },
   {
-   "id": "6dc264716b43c599",
-   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
-   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared...",
+   "id": "0b41c112bc8ff830",
+   "title": "What Is a Distillation Attack? How It Works and Defenses",
+   "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail. The post What Is a Distillation Attack? How It Works and Defenses...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
-   "published": "2026-12-31",
+   "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "published": "2027-01-01",
    "tags": [
     "industry",
+    "fine-tuning"
+   ]
+  },
+  {
+   "id": "1d6137d0350546da",
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+   "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.51184v1",
+   "published": "2026-12-31",
+   "tags": [
+    "paper",
+    "llm",
+    "evaluation",
     "agents"
    ]
   },
   {
-   "id": "b7fe16de3afe847a",
-   "title": "Steering and certified editing with nearest prototypes",
-   "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.49148v1",
-   "published": "2026-12-30",
-   "tags": [
-    "paper",
-    "llm"
-   ]
-  },
-  {
-   "id": "1b9c7bf1d80b931f",
-   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-   "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a...",
+   "id": "e7d256d3e8b7f14b",
+   "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+   "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.49156v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51164v1",
+   "published": "2026-12-31",
    "tags": [
     "paper",
-    "rag",
-    "fine-tuning"
+    "serving"
    ]
   },
   {
@@ -156,15 +158,14 @@
    ]
   },
   {
-   "id": "d7185ea5b9e127b4",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "id": "a1a890e0b687450f",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "published": "2026-12-21",
    "tags": [
-    "open-source",
-    "agents"
+    "open-source"
    ]
   },
   {
@@ -180,12 +181,12 @@
    ]
   },
   {
-   "id": "db812162e11990c5",
-   "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-   "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+   "id": "bb32aec20a7e73c0",
+   "title": "MIT at COP31: Progress beyond the negotiating table",
+   "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-   "published": "2026-12-23",
+   "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+   "published": "2026-12-24",
    "tags": [
     "research"
    ]
@@ -203,38 +204,38 @@
    ]
   },
   {
-   "id": "7ac4dc65714db5a0",
-   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
-   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on...",
+   "id": "12ae03b2b92a112a",
+   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
    "published": "2026-12-31",
    "tags": [
     "industry",
+    "llm"
+   ]
+  },
+  {
+   "id": "9908da9813ead854",
+   "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+   "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce...",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.51117v1",
+   "published": "2026-12-31",
+   "tags": [
+    "paper",
+    "llm",
+    "reasoning",
     "multimodal"
    ]
   },
   {
-   "id": "3302293cdb9f2dd6",
-   "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-   "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in...",
-   "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.49111v1",
-   "published": "2026-12-30",
-   "tags": [
-    "paper",
-    "llm",
-    "fine-tuning",
-    "reasoning"
-   ]
-  },
-  {
-   "id": "eed82cfbc6d3618f",
-   "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-   "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D...",
+   "id": "f445e637102c30f5",
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+   "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.49149v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51148v1",
+   "published": "2026-12-31",
    "tags": [
     "paper"
    ]
@@ -275,17 +276,15 @@
    ]
   },
   {
-   "id": "2bce7c1a02278a90",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "id": "d7185ea5b9e127b4",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "published": "2026-12-18",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21",
    "tags": [
     "open-source",
-    "fine-tuning",
-    "agents",
-    "reasoning"
+    "agents"
    ]
   },
   {
@@ -301,12 +300,12 @@
    ]
   },
   {
-   "id": "59a41472e1617e1c",
-   "title": "MIT community members elected to the National Academy of Inventors for 2026",
-   "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+   "id": "db812162e11990c5",
+   "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+   "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-   "published": "2026-12-22",
+   "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+   "published": "2026-12-23",
    "tags": [
     "research"
    ]
@@ -324,40 +323,40 @@
    ]
   },
   {
-   "id": "00784b501b576106",
-   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
-   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
+   "id": "6dc264716b43c599",
+   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
-   "published": "2026-12-30",
+   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "published": "2026-12-31",
    "tags": [
     "industry",
     "agents"
    ]
   },
   {
-   "id": "2688f4fd59482ca7",
-   "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-   "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH...",
+   "id": "66dec62a5a95d74d",
+   "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+   "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.49102v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51113v1",
+   "published": "2026-12-31",
    "tags": [
     "paper",
-    "llm",
-    "agents"
+    "reasoning"
    ]
   },
   {
-   "id": "8744ef274fb939d2",
-   "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-   "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain...",
+   "id": "e636358ac84110e5",
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+   "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.49145v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51130v1",
+   "published": "2026-12-31",
    "tags": [
     "paper",
-    "llm"
+    "llm",
+    "reasoning"
    ]
   },
   {
@@ -396,16 +395,17 @@
    ]
   },
   {
-   "id": "826ff95d406e8277",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "id": "2bce7c1a02278a90",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "published": "2026-12-17",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18",
    "tags": [
     "open-source",
-    "llm",
-    "serving"
+    "fine-tuning",
+    "agents",
+    "reasoning"
    ]
   },
   {
@@ -420,11 +420,11 @@
    ]
   },
   {
-   "id": "2f219fe512840085",
-   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-   "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+   "id": "59a41472e1617e1c",
+   "title": "MIT community members elected to the National Academy of Inventors for 2026",
+   "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
    "published": "2026-12-22",
    "tags": [
     "research"
@@ -443,36 +443,37 @@
    ]
   },
   {
-   "id": "89cf52738a1b97f9",
-   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+   "id": "7ac4dc65714db5a0",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-   "published": "2026-12-30",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "published": "2026-12-31",
    "tags": [
     "industry",
-    "agents"
+    "multimodal"
    ]
   },
   {
-   "id": "98c043c19e4b7626",
-   "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
-   "summary": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else...",
+   "id": "cd7db7699e775889",
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.49090v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51096v1",
+   "published": "2026-12-31",
    "tags": [
     "paper",
-    "llm"
+    "llm",
+    "reasoning"
    ]
   },
   {
-   "id": "0c8bb989c7b09f33",
-   "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-   "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and...",
+   "id": "0edf6e82967144ac",
+   "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+   "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.49125v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51122v1",
+   "published": "2026-12-31",
    "tags": [
     "paper"
    ]
@@ -511,14 +512,16 @@
    ]
   },
   {
-   "id": "f4110be563fa6a85",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "id": "826ff95d406e8277",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "published": "2026-12-17",
    "tags": [
-    "open-source"
+    "open-source",
+    "llm",
+    "serving"
    ]
   },
   {
@@ -533,12 +536,12 @@
    ]
   },
   {
-   "id": "632eb9575a93c468",
-   "title": "Concerto Biosciences is tapping into the power of microbial communities",
-   "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+   "id": "2f219fe512840085",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-   "published": "2026-12-18",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "published": "2026-12-22",
    "tags": [
     "research"
    ]
@@ -557,11 +560,11 @@
    ]
   },
   {
-   "id": "e9d681eb1bf82e2d",
-   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
-   "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on...",
+   "id": "00784b501b576106",
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
    "published": "2026-12-30",
    "tags": [
     "industry",
@@ -569,12 +572,12 @@
    ]
   },
   {
-   "id": "04c5358995e16f73",
-   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-   "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a...",
+   "id": "86d21e83d47fff2d",
+   "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+   "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.49083v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51095v1",
+   "published": "2026-12-31",
    "tags": [
     "paper",
     "llm",
@@ -583,12 +586,12 @@
    ]
   },
   {
-   "id": "2f8d20af64dc12c5",
-   "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
-   "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, and Raz (RANDOM 2021) considered the fundamental problem of...",
+   "id": "dca70c5d89906dcf",
+   "title": "Modeling Longitudinal Patient States with an EHR World Model",
+   "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.49123v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51114v1",
+   "published": "2026-12-31",
    "tags": [
     "paper"
    ]
@@ -627,15 +630,14 @@
    ]
   },
   {
-   "id": "2521eacaea280db2",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "id": "f4110be563fa6a85",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "summary": "",
    "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "published": "2026-12-17",
    "tags": [
-    "open-source",
-    "evaluation"
+    "open-source"
    ]
   },
   {
@@ -651,12 +653,12 @@
    ]
   },
   {
-   "id": "4f53b7c642df2c03",
-   "title": "To adapt an AI model to a small device, keep its training notes concise",
-   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+   "id": "632eb9575a93c468",
+   "title": "Concerto Biosciences is tapping into the power of microbial communities",
+   "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
    "source": "MIT News AI",
-   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-   "published": "2026-12-17",
+   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+   "published": "2026-12-18",
    "tags": [
     "research"
    ]
@@ -676,40 +678,39 @@
    ]
   },
   {
-   "id": "47f585531942befe",
-   "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-   "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost .",
+   "id": "89cf52738a1b97f9",
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
    "published": "2026-12-30",
    "tags": [
     "industry",
-    "multimodal"
+    "agents"
    ]
   },
   {
-   "id": "37a06a0304d43de2",
-   "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
-   "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip...",
+   "id": "8b3be4a298939692",
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "summary": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based controller (BW-$δ$Sync)...",
    "source": "arXiv cs.CL",
-   "url": "https://arxiv.org/abs/2612.49068v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51079v1",
+   "published": "2026-12-31",
    "tags": [
     "paper",
-    "llm",
-    "serving",
-    "reasoning"
+    "agents"
    ]
   },
   {
-   "id": "1bf2af4cbc5f1c32",
-   "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-   "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which...",
+   "id": "e1175696632d9731",
+   "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+   "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most...",
    "source": "arXiv cs.LG",
-   "url": "https://arxiv.org/abs/2612.49119v1",
-   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.51103v1",
+   "published": "2026-12-31",
    "tags": [
-    "paper"
+    "paper",
+    "llm"
    ]
   }
  ]
