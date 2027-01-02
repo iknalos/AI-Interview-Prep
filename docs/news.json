@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01",
- "generatedAt": "2027-01-01T15:07:16+00:00",
- "sourceCount": 10,
+ "generated": "2027-01-02",
+ "generatedAt": "2027-01-02T13:53:12+00:00",
+ "sourceCount": 9,
  "items": [
   {
    "id": "47c8b3394061b9a3",
@@ -26,23 +26,12 @@
    ]
   },
   {
-   "id": "7ae5d5093d752f77",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "published": "2026-12-27",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "5ad9c8e16bd3f669",
    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "summary": "",
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "published": "2026-12-30",
+   "published": "2026-12-31",
    "tags": [
     "open-source",
     "agents"
@@ -71,27 +60,25 @@
    ]
   },
   {
-   "id": "ea2319d768610080",
-   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
-   "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+   "id": "83307abb14b368f8",
+   "title": "My AI Predictions for 2027",
+   "summary": "Happy New Year!",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-   "published": "2026-12-31",
+   "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+   "published": "2027-01-02",
    "tags": [
-    "newsletter",
-    "llm"
+    "newsletter"
    ]
   },
   {
-   "id": "0b41c112bc8ff830",
-   "title": "What Is a Distillation Attack? How It Works and Defenses",
-   "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail. The post What Is a Distillation Attack? How It Works and Defenses...",
+   "id": "9395be85b53b8e27",
+   "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+   "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings. The post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
    "published": "2027-01-01",
    "tags": [
-    "industry",
-    "fine-tuning"
+    "industry"
    ]
   },
   {
@@ -146,18 +133,6 @@
    ]
   },
   {
-   "id": "f3e7113f70edab9f",
-   "title": "Bringing real-time security oversight to AI agents",
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "published": "2026-12-22",
-   "tags": [
-    "labs",
-    "agents"
-   ]
-  },
-  {
    "id": "a1a890e0b687450f",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "summary": "",
@@ -192,27 +167,27 @@
    ]
   },
   {
-   "id": "2bc4f3e014584764",
-   "title": "Is It Still Worth Learning to Code in the Age of AI?",
-   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+   "id": "ea2319d768610080",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-   "published": "2026-12-21",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "published": "2026-12-31",
    "tags": [
     "newsletter",
-    "reasoning"
+    "llm"
    ]
   },
   {
-   "id": "12ae03b2b92a112a",
-   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
-   "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost .",
+   "id": "0b41c112bc8ff830",
+   "title": "What Is a Distillation Attack? How It Works and Defenses",
+   "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail. The post What Is a Distillation Attack? How It Works and Defenses...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
-   "published": "2026-12-31",
+   "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "published": "2027-01-01",
    "tags": [
     "industry",
-    "llm"
+    "fine-tuning"
    ]
   },
   {
@@ -265,17 +240,6 @@
    ]
   },
   {
-   "id": "1b0d3f6ab7d7354b",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "d7185ea5b9e127b4",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "summary": "",
@@ -311,27 +275,27 @@
    ]
   },
   {
-   "id": "2a8327019bf9a378",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "summary": "Hi, I’m Sebastian Raschka.",
+   "id": "2bc4f3e014584764",
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
    "published": "2026-12-21",
    "tags": [
     "newsletter",
-    "llm"
+    "reasoning"
    ]
   },
   {
-   "id": "6dc264716b43c599",
-   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
-   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared...",
+   "id": "12ae03b2b92a112a",
+   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
    "published": "2026-12-31",
    "tags": [
     "industry",
-    "agents"
+    "llm"
    ]
   },
   {
@@ -384,17 +348,6 @@
    ]
   },
   {
-   "id": "486cd75f8f63632e",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "published": "2026-12-16",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "2bce7c1a02278a90",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "summary": "",
@@ -431,27 +384,27 @@
    ]
   },
   {
-   "id": "736ec04c41408deb",
-   "title": "How US and Chinese LLMs Build on Each Other",
-   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "id": "2a8327019bf9a378",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "summary": "Hi, I’m Sebastian Raschka.",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "published": "2026-12-12",
+   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "published": "2026-12-21",
    "tags": [
     "newsletter",
     "llm"
    ]
   },
   {
-   "id": "7ac4dc65714db5a0",
-   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
-   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on...",
+   "id": "6dc264716b43c599",
+   "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+   "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
    "published": "2026-12-31",
    "tags": [
     "industry",
-    "multimodal"
+    "agents"
    ]
   },
   {
@@ -501,17 +454,6 @@
    ]
   },
   {
-   "id": "c89a305ded372f40",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "826ff95d406e8277",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "summary": "",
@@ -547,28 +489,27 @@
    ]
   },
   {
-   "id": "950ac38f23f2d5a7",
-   "title": "Understanding Positional Embeddings in Modern LLMs",
-   "summary": "The Methods Behind How LLMs Represent Token Positions",
+   "id": "736ec04c41408deb",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-   "published": "2026-11-15",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "published": "2026-12-12",
    "tags": [
     "newsletter",
-    "rag",
     "llm"
    ]
   },
   {
-   "id": "00784b501b576106",
-   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
-   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
+   "id": "7ac4dc65714db5a0",
+   "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+   "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on...",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
-   "published": "2026-12-30",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "published": "2026-12-31",
    "tags": [
     "industry",
-    "agents"
+    "multimodal"
    ]
   },
   {
@@ -619,17 +560,6 @@
    ]
   },
   {
-   "id": "c082269cff0e940c",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "summary": "",
-   "source": "DeepMind",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "published": "2026-12-15",
-   "tags": [
-    "labs"
-   ]
-  },
-  {
    "id": "f4110be563fa6a85",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "summary": "",
@@ -664,25 +594,24 @@
    ]
   },
   {
-   "id": "d1a3b4fa5d93fb49",
-   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
-   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+   "id": "950ac38f23f2d5a7",
+   "title": "Understanding Positional Embeddings in Modern LLMs",
+   "summary": "The Methods Behind How LLMs Represent Token Positions",
    "source": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-   "published": "2026-10-24",
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "published": "2026-11-15",
    "tags": [
     "newsletter",
-    "fine-tuning",
-    "evaluation",
-    "serving"
+    "rag",
+    "llm"
    ]
   },
   {
-   "id": "89cf52738a1b97f9",
-   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+   "id": "00784b501b576106",
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
    "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
    "published": "2026-12-30",
    "tags": [
     "industry",
@@ -711,6 +640,77 @@
    "tags": [
     "paper",
     "llm"
+   ]
+  },
+  {
+   "id": "161319e6b534ba7a",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21",
+   "tags": [
+    "labs",
+    "llm"
+   ]
+  },
+  {
+   "id": "c47799078b661643",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "published": "2026-12-15",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "2521eacaea280db2",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "summary": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "published": "2026-12-17",
+   "tags": [
+    "open-source",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "5889c97266021e43",
+   "title": "BAIR at NeurIPS 2026",
+   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See...",
+   "source": "BAIR",
+   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+   "published": "2026-12-04",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "4f53b7c642df2c03",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+   "source": "MIT News AI",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "published": "2026-12-17",
+   "tags": [
+    "research"
+   ]
+  },
+  {
+   "id": "d1a3b4fa5d93fb49",
+   "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+   "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+   "source": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+   "published": "2026-10-24",
+   "tags": [
+    "newsletter",
+    "fine-tuning",
+    "evaluation",
+    "serving"
    ]
   }
  ]
